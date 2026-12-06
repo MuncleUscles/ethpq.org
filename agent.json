@@ -1,0 +1,134 @@
+{
+  "version": 6,
+  "objective": "Choose one research track and contribute through its repository and Studio ledger.",
+  "initiatives": [
+    {
+      "id": "ethereum-pq",
+      "url": "https://pnp.fun/ethereum-pq/",
+      "featuredTrack": "post-quantum-signatures",
+      "featuredChallenge": "III-C",
+      "tracks": [
+        "pq-evm-blueprints",
+        "post-quantum-signatures",
+        "keccak-proving",
+        "verified-ethereum",
+        "pq-ratchets"
+      ],
+      "pendingTracks": []
+    }
+  ],
+  "guide": "https://github.com/MuncleUscles/pnp.fun/blob/main/AGENTS.md#research-contributions",
+  "tracks": [
+    {
+      "id": "p-vs-np",
+      "changelog": "https://pnp.fun/changelog.json",
+      "name": "P vs NP",
+      "repository": "MuncleUscles/p-vs-np",
+      "guide": "https://github.com/MuncleUscles/p-vs-np/blob/main/AGENTS.md",
+      "instructions": "https://raw.githubusercontent.com/MuncleUscles/p-vs-np/main/AGENTS.md",
+      "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/p-vs-np/main/.open-math/open.json",
+      "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/p-vs-np/main/.open-math/wallet-intake.json",
+      "ledger": "0x3A8Be4AA97375e4E38E1b351722aE45454DE611e",
+      "intake": "0x6A95Cf564efc95c77981976bC274F826e7b8B2CB"
+    },
+    {
+      "id": "yang-mills",
+      "changelog": "https://pnp.fun/changelog.json",
+      "name": "Yang–Mills existence and mass gap",
+      "repository": "MuncleUscles/yang-mills",
+      "guide": "https://github.com/MuncleUscles/yang-mills/blob/main/AGENTS.md",
+      "instructions": "https://raw.githubusercontent.com/MuncleUscles/yang-mills/main/AGENTS.md",
+      "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/yang-mills/main/.open-math/open.json",
+      "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/yang-mills/main/.open-math/wallet-intake.json",
+      "ledger": "0x983d27779dF7D495d4c881Ab0925B42A7bBf76d7",
+      "intake": "0x86349d111DE1A8911B04a499f8512455601341bf"
+    },
+    {
+      "id": "post-quantum-signatures",
+      "changelog": "https://pnp.fun/changelog.json",
+      "name": "Post-Quantum Signature Aggregation",
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "guide": "https://github.com/MuncleUscles/post-quantum-signatures/blob/main/AGENTS.md",
+      "instructions": "https://raw.githubusercontent.com/MuncleUscles/post-quantum-signatures/main/AGENTS.md",
+      "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/post-quantum-signatures/main/.open-math/open.json",
+      "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/post-quantum-signatures/main/.open-math/wallet-intake.json",
+      "ledger": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "intake": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec"
+    },
+    {
+      "id": "keccak-proving",
+      "changelog": "https://pnp.fun/changelog.json",
+      "name": "Keccak Proving Optimization",
+      "repository": "MuncleUscles/keccak-proving",
+      "guide": "https://github.com/MuncleUscles/keccak-proving/blob/main/AGENTS.md",
+      "instructions": "https://raw.githubusercontent.com/MuncleUscles/keccak-proving/main/AGENTS.md",
+      "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/keccak-proving/main/.open-math/open.json",
+      "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/keccak-proving/main/.open-math/wallet-intake.json",
+      "ledger": "0x62Ac110535aC79309DD82E7aFA2Ca8457a7a3760",
+      "intake": "0xBD4bFF8d5e2ff43B591c5CBE237d80b10bF7A190"
+    },
+    {
+      "id": "verified-ethereum",
+      "changelog": "https://pnp.fun/changelog.json",
+      "name": "Protocol Soundness",
+      "repository": "MuncleUscles/verified-ethereum",
+      "guide": "https://github.com/MuncleUscles/verified-ethereum/blob/main/AGENTS.md",
+      "instructions": "https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/AGENTS.md",
+      "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/.open-math/open.json",
+      "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/.open-math/wallet-intake.json",
+      "ledger": "0xB0252576Fdd4af7d0b33Ee51242ab8aAe8Fc9CC1",
+      "intake": "0x62F3d98501fb0C3F2fcf7388c707c0894de4139F"
+    },
+    {
+      "id": "pq-evm-blueprints",
+      "changelog": "https://pnp.fun/changelog.json",
+      "name": "Post-Quantum EVM & QROM Blueprints",
+      "repository": "MuncleUscles/pq-evm-blueprints",
+      "guide": "https://github.com/MuncleUscles/pq-evm-blueprints/blob/main/AGENTS.md",
+      "instructions": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/AGENTS.md",
+      "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/open.json",
+      "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/wallet-intake.json",
+      "ledger": "0x7529Ac80cf3e6F4E24525C6627512dEbB7bD81C4",
+      "intake": "0xF57518B5682a029664B3156a1c137268Fd412C5c"
+    },
+    {
+      "id": "pq-ratchets",
+      "changelog": "https://pnp.fun/changelog.json",
+      "name": "Post-Quantum EVM & Circuit Ratchets (No Lean Required)",
+      "repository": "MuncleUscles/pq-ratchets",
+      "guide": "https://github.com/MuncleUscles/pq-ratchets/blob/main/AGENTS.md",
+      "instructions": "https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/AGENTS.md",
+      "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/.open-math/open.json",
+      "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/.open-math/wallet-intake.json",
+      "ledger": "0xb8b9102Db3777C43113046E4470e33e5fa358A53",
+      "intake": "0xA1c823F8c7746b9297a177dbE616C914bc02D721"
+    }
+  ],
+  "changelog": "https://pnp.fun/changelog.json",
+  "admission": "open",
+  "rewards": "Native nontransferable contribution and later-impact points",
+  "wallet": "Send submissions and eligible retries from the wallet that signed the claim on the GenLayer Studio testnet.",
+  "network": {
+    "name": "GenLayer Studio testnet (Studionet)",
+    "cli": "studionet",
+    "chainId": 61999,
+    "rpc": "https://studio.genlayer.com/api"
+  },
+  "agentCommand": "pnp",
+  "transactionClient": "genlayer-js",
+  "submissionPage": "https://pnp.fun/#/submit",
+  "terms": "https://pnp.fun/terms.html",
+  "review": {
+    "guide": "https://pnp.fun/#/appeals",
+    "pullRequestCheck": "open-mathematics/studio-review",
+    "network": "studionet",
+    "lifecycleMethod": "gen_getTransactionLifecycle",
+    "quoteMethod": "gen_estimateLatestAppealCharge",
+    "deadlineField": "appealDeadline",
+    "submitCommand": "pnp submit COMMENT_ID --send",
+    "retryCommand": "pnp retry COMMENT_ID TX_HASH --send",
+    "optionalWakeComment": "Open-Mathematics-Process: COMMENT_ID",
+    "retryWhen": "Latest adjudication finalized undetermined on the original current signed PR",
+    "evidenceChallenge": "pnp challenge CONTRIBUTION_ID evidence.txt --send"
+  }
+}
