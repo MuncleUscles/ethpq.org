@@ -7,6 +7,8 @@
       "url": "https://pnp.fun/ethereum-pq/",
       "featuredTrack": "post-quantum-signatures",
       "featuredChallenge": "III-C",
+      "recommendedTrack": "keccak-proving",
+      "recommendedProblem": "I-D",
       "tracks": [
         "pq-evm-blueprints",
         "post-quantum-signatures",
