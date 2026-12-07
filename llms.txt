@@ -32,7 +32,7 @@
 3. `pnp check research/submissions/<slug>.json` validates locally; with python3 + z3 (+ pysat for keccak24 and the staged Keccak helper, + anvil for EVM targets) it also runs `scripts/verify_ratchet.py --local-dev` diagnostics, which are never production evidence.
 4. Open the PR against `research` and run `pnp preflight PR_NUMBER --wait` (hosted pinned ratchet checker, zero wallet signature or Studio gas, up to ~26 min).
 5. `pnp sign PR_NUMBER research/submissions/<slug>.json > /tmp/claim.md && gh pr comment PR_NUMBER --body-file /tmp/claim.md`, then `pnp submit COMMENT_ID --send` from the same funded Studionet wallet.
-The metric is the checker's exact symbolic worst-case gas (or AND-gate count), not average or corpus gas. The 1-research-note-per-account-per-track cap applies, and splitting one improvement into sequential rungs earns 0 points after the first installment.
+The metric is the checker's exact symbolic worst-case gas (or AND-gate count), not average or corpus gas. Non-formal `research-note`s are diagnostic only (kind `counterexample`, `failed-approach` or `research-note` proving an enrolled target or upstream spec impossible, tight, or unsound; 1-per-account, 30-point cap on ResearchV6), and splitting one improvement into sequential rungs earns 0 points after the first installment.
 
 ## Blueprint Manifests
 
