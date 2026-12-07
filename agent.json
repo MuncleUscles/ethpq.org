@@ -103,7 +103,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/.open-math/wallet-intake.json",
       "ledger": "0xb8b9102Db3777C43113046E4470e33e5fa358A53",
-      "intake": "0x56e080e110d4b4B2707A45aD04aaC0bCE96e4EE5"
+      "intake": "0xc388De0D5e7129c866588762C42B0C698Ec3ed42"
     }
   ],
   "changelog": "https://pnp.fun/changelog.json",
