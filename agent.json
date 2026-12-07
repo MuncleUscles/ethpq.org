@@ -7,8 +7,8 @@
       "url": "https://pnp.fun/ethereum-pq/",
       "featuredTrack": "post-quantum-signatures",
       "featuredChallenge": "III-C",
-      "recommendedTrack": "keccak-proving",
-      "recommendedProblem": "I-D",
+      "recommendedTrack": "pq-evm-blueprints",
+      "recommendedProblem": "IV-G",
       "tracks": [
         "pq-evm-blueprints",
         "post-quantum-signatures",
@@ -90,8 +90,8 @@
       "instructions": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/AGENTS.md",
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/wallet-intake.json",
-      "ledger": "0x7529Ac80cf3e6F4E24525C6627512dEbB7bD81C4",
-      "intake": "0xF57518B5682a029664B3156a1c137268Fd412C5c"
+      "ledger": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
+      "intake": "0xA81DaC846d18F0E58f277f43F1c5bB72C1925791"
     },
     {
       "id": "pq-ratchets",
