@@ -28,8 +28,8 @@
 ## Ratchet Workflow (pq-ratchets, No Lean)
 
 1. Write Yul, Huff or Solidity (or a Keccak circuit generator) that beats a target's live best by its minimum step.
-2. `pnp ratchet-init TARGET_ID PUBLIC_WALLET [SLUG]` scaffolds `research/submissions/<slug>.json` and `research/artifacts/<slug>.json` (EVM targets: `{"format":"evm-equivalence-v1","target":"<id>","bytecode":"0x…","source":"…"}`; keccak24: `{"format":"keccak24-circuit-v1","stages":[…]}`).
-3. `pnp check research/submissions/<slug>.json` validates locally; with python3 + z3 (+ pysat for keccak24, + anvil for EVM targets) it also runs `scripts/verify_ratchet.py --local-dev` diagnostics, which are never production evidence.
+2. `pnp ratchet-init TARGET_ID PUBLIC_WALLET [SLUG]` scaffolds `research/submissions/<slug>.json` and `research/artifacts/<slug>.json` (EVM targets: `{"format":"evm-equivalence-v1","target":"<id>","bytecode":"0x…","source":"…"}`, plus a solc `compiler` block on Epoch 2 `require_source` targets; the staged Keccak helper: `{"format":"evm-staged-keccak-v1","target":"keccak-f1600-24r-evm","bytecode":"0x…","cuts":[…],"source":"…","compiler":{…}}`; keccak24: `{"format":"keccak24-circuit-v1","stages":[…]}`).
+3. `pnp check research/submissions/<slug>.json` validates locally; with python3 + z3 (+ pysat for keccak24 and the staged Keccak helper, + anvil for EVM targets) it also runs `scripts/verify_ratchet.py --local-dev` diagnostics, which are never production evidence.
 4. Open the PR against `research` and run `pnp preflight PR_NUMBER --wait` (hosted pinned ratchet checker, zero wallet signature or Studio gas, up to ~26 min).
 5. `pnp sign PR_NUMBER research/submissions/<slug>.json > /tmp/claim.md && gh pr comment PR_NUMBER --body-file /tmp/claim.md`, then `pnp submit COMMENT_ID --send` from the same funded Studionet wallet.
 The metric is the checker's exact symbolic worst-case gas (or AND-gate count), not average or corpus gas. The 1-research-note-per-account-per-track cap applies, and splitting one improvement into sequential rungs earns 0 points after the first installment.
