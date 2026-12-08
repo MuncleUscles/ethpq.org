@@ -8,7 +8,7 @@
       "featuredTrack": "post-quantum-signatures",
       "featuredChallenge": "III-C",
       "recommendedTrack": "pq-evm-blueprints",
-      "recommendedProblem": "IV-G",
+      "recommendedProblem": "IV-H",
       "tracks": [
         "pq-evm-blueprints",
         "post-quantum-signatures",
