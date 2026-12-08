@@ -55,7 +55,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/post-quantum-signatures/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/post-quantum-signatures/main/.open-math/wallet-intake.json",
       "ledger": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "intake": "0x687Fcd8a8634A994cbbAC5239d10102b22DeFBca"
+      "intake": "0x1698018875C76Da471dcE886AAa880A43c5f673E"
     },
     {
       "id": "keccak-proving",
@@ -67,7 +67,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/keccak-proving/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/keccak-proving/main/.open-math/wallet-intake.json",
       "ledger": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "intake": "0xD6a96B71AF3bb527fD57301518F5BA54Ad6f7313"
+      "intake": "0x1e86347b9258CEe6C6265b913Ba6efDD52295A1D"
     },
     {
       "id": "verified-ethereum",
@@ -79,7 +79,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/.open-math/wallet-intake.json",
       "ledger": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "intake": "0xE86b18755F6F582F5418dad60B967F30099f4b45"
+      "intake": "0x77B919Ac4500c66d6630EC9a44C15A7EB58C5610"
     },
     {
       "id": "pq-evm-blueprints",
@@ -91,7 +91,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/wallet-intake.json",
       "ledger": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
-      "intake": "0x8AeE9FD03cb764b40df837be8237980D6BADbd3A"
+      "intake": "0xE5dA3b88186f714bb1E4C232dFAcd318b755f5e9"
     },
     {
       "id": "pq-ratchets",
