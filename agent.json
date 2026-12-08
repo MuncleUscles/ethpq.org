@@ -54,8 +54,8 @@
       "instructions": "https://raw.githubusercontent.com/MuncleUscles/post-quantum-signatures/main/AGENTS.md",
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/post-quantum-signatures/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/post-quantum-signatures/main/.open-math/wallet-intake.json",
-      "ledger": "0xEC885d69e74De9509938aAa732d1675161299E58",
-      "intake": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec"
+      "ledger": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "intake": "0x687Fcd8a8634A994cbbAC5239d10102b22DeFBca"
     },
     {
       "id": "keccak-proving",
@@ -67,7 +67,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/keccak-proving/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/keccak-proving/main/.open-math/wallet-intake.json",
       "ledger": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "intake": "0xa14BcBC731D48537d4286E64241C1Bf352c3A2dC"
+      "intake": "0xD6a96B71AF3bb527fD57301518F5BA54Ad6f7313"
     },
     {
       "id": "verified-ethereum",
@@ -78,8 +78,8 @@
       "instructions": "https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/AGENTS.md",
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/.open-math/wallet-intake.json",
-      "ledger": "0xB0252576Fdd4af7d0b33Ee51242ab8aAe8Fc9CC1",
-      "intake": "0x62F3d98501fb0C3F2fcf7388c707c0894de4139F"
+      "ledger": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "intake": "0xFF3A7Cf03A838b7D5813415dB35f42ACf0f996fC"
     },
     {
       "id": "pq-evm-blueprints",
@@ -91,7 +91,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/wallet-intake.json",
       "ledger": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
-      "intake": "0xA81DaC846d18F0E58f277f43F1c5bB72C1925791"
+      "intake": "0x37D1Ed1e28db588989ED6eD10E5A9a0c8403b117"
     },
     {
       "id": "pq-ratchets",
