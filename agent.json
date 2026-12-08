@@ -79,7 +79,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/.open-math/wallet-intake.json",
       "ledger": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "intake": "0xFF3A7Cf03A838b7D5813415dB35f42ACf0f996fC"
+      "intake": "0xE86b18755F6F582F5418dad60B967F30099f4b45"
     },
     {
       "id": "pq-evm-blueprints",
@@ -91,7 +91,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/wallet-intake.json",
       "ledger": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
-      "intake": "0x37D1Ed1e28db588989ED6eD10E5A9a0c8403b117"
+      "intake": "0x8AeE9FD03cb764b40df837be8237980D6BADbd3A"
     },
     {
       "id": "pq-ratchets",
@@ -103,7 +103,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/.open-math/wallet-intake.json",
       "ledger": "0xb8b9102Db3777C43113046E4470e33e5fa358A53",
-      "intake": "0xcD4F591600FB7D34544Ffe5141ef84679616628b"
+      "intake": "0x83175B17e3203FE2fe739B1045aAB9Bf0d2dC9eE"
     }
   ],
   "changelog": "https://pnp.fun/changelog.json",
