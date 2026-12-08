@@ -91,7 +91,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/.open-math/wallet-intake.json",
       "ledger": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
-      "intake": "0xCf4ec4f30b27A2023A30e519D914781589D77B10"
+      "intake": "0x40aD521C0BB33aC7ECB0a790688FB79D3B1Bce13"
     },
     {
       "id": "pq-ratchets",
