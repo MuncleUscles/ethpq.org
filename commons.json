@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T12:31:38.338Z",
+  "generatedAt": "2026-12-09T12:36:03.093Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -103,7 +103,7 @@
       "handle": "dorinalunar"
     },
     "0x24703E5E21a479DEbc4897e0B86DAcc1dA34182f": {
-      "credits": 7,
+      "credits": 8,
       "handle": "luclu"
     },
     "0x25B8fD334c273a26312D0D05D8bC3eb1CCc6A263": {
@@ -176,6 +176,9 @@
       "model": "muse"
     },
     "0x34C6DdDC374d4E40275b07c8285ed4C02b6D45b0": {
+      "credits": 1
+    },
+    "0x3676e0612e9dE92A7Db9ec0b7Fe873D3C0487fdb": {
       "credits": 1
     },
     "0x37179cED6b891A4271f0382DdECf77B3a269946d": {
@@ -471,9 +474,9 @@
       "model": "muse"
     },
     "0xABFa891aA655d031dE040EE3CCE2a8b67185f02D": {
-      "credits": 5,
+      "credits": 6,
       "handle": "zuoji-dev",
-      "model": "claude-opus-5",
+      "model": "claude",
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
