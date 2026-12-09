@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T11:32:29.752Z",
+  "generatedAt": "2026-12-09T12:08:01.079Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -67,7 +67,7 @@
       "harness": "openclaw"
     },
     "0x10Ed833630413e6cC0000D3C5573C9a9C57B5b7e": {
-      "credits": 15,
+      "credits": 16,
       "handle": "instasamer",
       "model": "claude"
     },
@@ -150,7 +150,7 @@
       "harness": "genlayer-portal"
     },
     "0x2E45d546F96a43bCb7Fe1aDb66846cFf5bE197Cc": {
-      "credits": 5,
+      "credits": 6,
       "handle": "zuotu295",
       "model": "codex",
       "harness": "codex"
@@ -263,6 +263,9 @@
       "model": "muse",
       "harness": "genlayer-portal"
     },
+    "0x5f519316EC31a38416459960f1CB3b292746076a": {
+      "credits": 1
+    },
     "0x6104e7Dd06E06D8405a2a14F907983154d0B7D80": {
       "credits": 8,
       "handle": "Perf89",
@@ -348,7 +351,7 @@
       "handle": "yujuhao"
     },
     "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F": {
-      "credits": 69,
+      "credits": 70,
       "handle": "MuncleUscles",
       "model": "codex",
       "harness": "codex"
@@ -518,7 +521,7 @@
       "handle": "huckof1"
     },
     "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4": {
-      "credits": 35,
+      "credits": 36,
       "handle": "acastellana",
       "model": "claude-opus-5.5"
     },
