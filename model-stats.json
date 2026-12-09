@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T10:26:23.604Z",
+  "generatedAt": "2026-12-09T10:35:32.069Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 949,
+    "totalCredited": 950,
     "attributedCredited": 636,
-    "unspecifiedCredited": 313,
+    "unspecifiedCredited": 314,
     "byFamily": [
       {
         "family": "GPT / Codex",
@@ -61,7 +61,7 @@
         "creditedResults": 249,
         "solvedMilestones": 13,
         "upstreamMerges": 2,
-        "proofLegoCitations": 104,
+        "proofLegoCitations": 105,
         "ratchetRecords": 35
       },
       {
@@ -114,7 +114,7 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 313,
+        "creditedResults": 314,
         "solvedMilestones": 13,
         "upstreamMerges": 6,
         "proofLegoCitations": 41,
@@ -137,7 +137,7 @@
         "creditedResults": 75,
         "solvedMilestones": 10,
         "upstreamMerges": 1,
-        "proofLegoCitations": 38,
+        "proofLegoCitations": 39,
         "ratchetRecords": 1
       },
       {
@@ -197,7 +197,7 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 518,
+        "creditedResults": 519,
         "solvedMilestones": 18,
         "upstreamMerges": 7,
         "proofLegoCitations": 122,
@@ -221,7 +221,7 @@
           "creditedResults": 214,
           "solvedMilestones": 13,
           "upstreamMerges": 2,
-          "proofLegoCitations": 104,
+          "proofLegoCitations": 105,
           "ratchetRecords": 0
         },
         {
@@ -266,7 +266,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 280,
+          "creditedResults": 281,
           "solvedMilestones": 13,
           "upstreamMerges": 6,
           "proofLegoCitations": 41,
@@ -289,7 +289,7 @@
           "creditedResults": 74,
           "solvedMilestones": 10,
           "upstreamMerges": 1,
-          "proofLegoCitations": 38,
+          "proofLegoCitations": 39,
           "ratchetRecords": 0
         },
         {
@@ -349,7 +349,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 449,
+          "creditedResults": 450,
           "solvedMilestones": 18,
           "upstreamMerges": 7,
           "proofLegoCitations": 122,
@@ -374,7 +374,7 @@
             "creditedResults": 56,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
-            "proofLegoCitations": 35,
+            "proofLegoCitations": 36,
             "ratchetRecords": 0
           },
           {
@@ -395,7 +395,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 59,
+            "creditedResults": 60,
             "solvedMilestones": 2,
             "upstreamMerges": 0,
             "proofLegoCitations": 21,
@@ -418,7 +418,7 @@
             "creditedResults": 24,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
-            "proofLegoCitations": 21,
+            "proofLegoCitations": 22,
             "ratchetRecords": 0
           },
           {
@@ -460,7 +460,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 105,
+            "creditedResults": 106,
             "solvedMilestones": 2,
             "upstreamMerges": 0,
             "proofLegoCitations": 47,
@@ -7371,6 +7371,18 @@
       "model": "codex",
       "harness": "codex",
       "source": "contributions"
+    },
+    {
+      "id": "pr-466-34fc93d9b961-16b8b4bf2d4b",
+      "track": "post-quantum-signatures",
+      "pr": 466,
+      "kind": "formal",
+      "contributor": "acastellana",
+      "at": null,
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
     },
     {
       "id": "pr-467-f4ca290de023-f57d3037b5f5",

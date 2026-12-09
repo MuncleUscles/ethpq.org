@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T10:30:15.834Z",
+  "generatedAt": "2026-12-09T10:39:57.731Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -518,7 +518,7 @@
       "handle": "huckof1"
     },
     "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4": {
-      "credits": 34,
+      "credits": 35,
       "handle": "acastellana",
       "model": "claude-opus-5.5"
     },
