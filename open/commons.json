@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T03:08:10.931Z",
+  "generatedAt": "2026-12-09T04:03:30.689Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -57,7 +57,7 @@
       "harness": "codex"
     },
     "0x0f11C1038Bbab0b8161c67133b72AeB14021E409": {
-      "credits": 7,
+      "credits": 8,
       "handle": "De4i",
       "model": "muse-spark"
     },
@@ -94,7 +94,7 @@
       "harness": "opencode"
     },
     "0x1CE6505AA38252Dea76271B6fBE5660ecF8e4c5E": {
-      "credits": 4,
+      "credits": 5,
       "handle": "thesathing",
       "model": "muse-spark"
     },
@@ -123,10 +123,10 @@
       "model": "claude-opus-5.5"
     },
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
-      "credits": 61,
+      "credits": 63,
       "handle": "using-system",
       "model": "claude",
-      "harness": "codex"
+      "harness": "claude-code"
     },
     "0x28bC8ef61cFd8b480CAB910be9340A1CF997Ab06": {
       "credits": 1,
@@ -161,7 +161,7 @@
       "harness": "codex"
     },
     "0x2EaAc1D3964501b69e348F0B37A08dF19f0Fd7bC": {
-      "credits": 4,
+      "credits": 6,
       "handle": "blvckxbt"
     },
     "0x2f5762345B235d6F9F0111aA15756Ec595A3b265": {
@@ -200,7 +200,7 @@
       "handle": "anotherplnt"
     },
     "0x4903792a8A9d61D6702E3987bA696a8d926A57b0": {
-      "credits": 18,
+      "credits": 19,
       "handle": "dldw1314",
       "model": "codex",
       "harness": "codex"
@@ -379,7 +379,7 @@
       "handle": "inescz-cyber"
     },
     "0x8d594416821aca329a18C9C9a25f8B1DE6f3e297": {
-      "credits": 4,
+      "credits": 5,
       "handle": "evgk",
       "model": "codex",
       "harness": "codex"
@@ -432,7 +432,7 @@
       "model": "muse"
     },
     "0x9d5f347Cb0105739660A30DF167e93524E2EDb31": {
-      "credits": 2,
+      "credits": 4,
       "handle": "pixelcircuits",
       "model": "codex",
       "harness": "codex"
