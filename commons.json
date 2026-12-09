@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T13:16:50.598Z",
+  "generatedAt": "2026-12-09T14:05:58.620Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -24,7 +24,7 @@
       "handle": "alie121"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 10,
+      "credits": 11,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -356,7 +356,7 @@
       "handle": "yujuhao"
     },
     "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F": {
-      "credits": 71,
+      "credits": 72,
       "handle": "MuncleUscles",
       "model": "codex",
       "harness": "codex"
@@ -611,7 +611,7 @@
       "model": "claude-opus-5.5"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 23,
+      "credits": 24,
       "handle": "playfaculty",
       "model": "codex",
       "harness": "codex"
@@ -692,7 +692,7 @@
       "model": "muse-spark"
     },
     "0xf3C292732BDcb60C83aFf4624aF65d1e89C42696": {
-      "credits": 26,
+      "credits": 27,
       "handle": "hrishikeshio"
     },
     "0xf439896a9011A5adAb1F555Aa725a7568c986fF5": {
