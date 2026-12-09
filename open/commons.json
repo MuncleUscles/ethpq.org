@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T21:33:54.694Z",
+  "generatedAt": "2026-12-09T21:42:38.627Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -94,7 +94,7 @@
       "harness": "opencode"
     },
     "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
-      "credits": 3,
+      "credits": 4,
       "handle": "misaka-eth",
       "model": "claude-opus-5-5",
       "harness": "openclaw"
