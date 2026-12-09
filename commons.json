@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T05:55:17.252Z",
+  "generatedAt": "2026-12-09T06:55:28.728Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -57,7 +57,7 @@
       "harness": "codex"
     },
     "0x0f11C1038Bbab0b8161c67133b72AeB14021E409": {
-      "credits": 8,
+      "credits": 9,
       "handle": "De4i",
       "model": "muse-spark"
     },
@@ -123,7 +123,7 @@
       "model": "claude-opus-5.5"
     },
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
-      "credits": 65,
+      "credits": 66,
       "handle": "using-system",
       "model": "claude",
       "harness": "claude-code"
@@ -200,7 +200,7 @@
       "handle": "anotherplnt"
     },
     "0x4903792a8A9d61D6702E3987bA696a8d926A57b0": {
-      "credits": 20,
+      "credits": 21,
       "handle": "dldw1314",
       "model": "codex",
       "harness": "codex"
@@ -231,7 +231,7 @@
       "handle": "zawaproust"
     },
     "0x4bbB4F919628E295355980970a4447D7Ad870821": {
-      "credits": 1,
+      "credits": 2,
       "handle": "monomo99"
     },
     "0x51e6E53C5882e8f70123fD2AC513D3F8d3F5bCfb": {
