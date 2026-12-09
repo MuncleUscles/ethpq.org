@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T15:00:14.632Z",
+  "generatedAt": "2026-12-09T15:37:32.668Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -388,7 +388,7 @@
       "handle": "inescz-cyber"
     },
     "0x8d594416821aca329a18C9C9a25f8B1DE6f3e297": {
-      "credits": 8,
+      "credits": 9,
       "handle": "evgk",
       "model": "codex",
       "harness": "codex"
@@ -447,7 +447,7 @@
       "harness": "codex"
     },
     "0x9dc755B3Ad15dAD2755A374e925904fe7d917A79": {
-      "credits": 35,
+      "credits": 36,
       "handle": "banse",
       "model": "codex",
       "harness": "codex"
@@ -526,7 +526,7 @@
       "handle": "huckof1"
     },
     "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4": {
-      "credits": 38,
+      "credits": 39,
       "handle": "acastellana",
       "model": "claude-fable-5.2"
     },
