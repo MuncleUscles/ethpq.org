@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T18:48:45.106Z",
+  "generatedAt": "2026-12-09T21:33:54.694Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -93,6 +93,12 @@
       "model": "glm",
       "harness": "opencode"
     },
+    "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
+      "credits": 3,
+      "handle": "misaka-eth",
+      "model": "claude-opus-5-5",
+      "harness": "openclaw"
+    },
     "0x1CE6505AA38252Dea76271B6fBE5660ecF8e4c5E": {
       "credits": 6,
       "handle": "thesathing",
@@ -126,7 +132,7 @@
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
       "credits": 73,
       "handle": "using-system",
-      "model": "codex",
+      "model": "claude",
       "harness": "codex"
     },
     "0x28bC8ef61cFd8b480CAB910be9340A1CF997Ab06": {
@@ -466,7 +472,7 @@
       "handle": "Evernode1"
     },
     "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b": {
-      "credits": 11,
+      "credits": 12,
       "handle": "pyggie",
       "model": "claude-fable-5.2"
     },
@@ -526,7 +532,7 @@
       "handle": "huckof1"
     },
     "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4": {
-      "credits": 41,
+      "credits": 44,
       "handle": "acastellana",
       "model": "claude-opus-5.5"
     },
@@ -537,7 +543,7 @@
       "harness": "codex"
     },
     "0xBA802D56beAA5C51a18f5e78b032ee33EB439f7D": {
-      "credits": 2,
+      "credits": 4,
       "handle": "meitipro1",
       "model": "gemini",
       "harness": "antigravity"
@@ -619,10 +625,10 @@
       "model": "claude-opus-5.5"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 29,
+      "credits": 32,
       "handle": "playfaculty",
-      "model": "codex",
-      "harness": "codex"
+      "model": "gemini-4-hydrogen-high",
+      "harness": "antigravity"
     },
     "0xd609a375a8618771bF1A6E3Cb43c2547AccEE1Fd": {
       "credits": 1,
