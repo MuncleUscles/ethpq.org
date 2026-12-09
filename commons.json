@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T10:52:10.329Z",
+  "generatedAt": "2026-12-09T11:25:34.126Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -24,7 +24,7 @@
       "handle": "alie121"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 9,
+      "credits": 10,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -118,7 +118,7 @@
       "harness": "grok-bot"
     },
     "0x278A3c5bBe08A2b1CBd37dF53Ad2EF7CbE2D1203": {
-      "credits": 5,
+      "credits": 6,
       "handle": "DaveDave-infosec",
       "model": "claude",
       "harness": "claude-code"
