@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T01:54:39.223Z",
+  "generatedAt": "2026-12-09T02:08:40.847Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 892,
+    "totalCredited": 893,
     "attributedCredited": 595,
-    "unspecifiedCredited": 297,
+    "unspecifiedCredited": 298,
     "byFamily": [
       {
         "family": "GPT / Codex",
@@ -114,11 +114,11 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 297,
+        "creditedResults": 298,
         "solvedMilestones": 13,
         "upstreamMerges": 6,
         "proofLegoCitations": 38,
-        "ratchetRecords": 26
+        "ratchetRecords": 27
       }
     ],
     "byHarness": [
@@ -197,11 +197,11 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 488,
+        "creditedResults": 489,
         "solvedMilestones": 18,
         "upstreamMerges": 7,
         "proofLegoCitations": 111,
-        "ratchetRecords": 60
+        "ratchetRecords": 61
       }
     ]
   },
@@ -1604,7 +1604,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 52828,
-            "best": 35866,
+            "best": 35275,
             "minStep": 530,
             "status": "closed",
             "records": [
@@ -1643,6 +1643,18 @@
                 "model": "claude-opus-5.5",
                 "harness": null,
                 "source": "contributions"
+              },
+              {
+                "pr": 159,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/159",
+                "contributor": "0xbugx2",
+                "at": "2026-12-09T02:06:10.306Z",
+                "value": 35275,
+                "delta": 591,
+                "family": "Unspecified",
+                "model": null,
+                "harness": null,
+                "source": "none"
               }
             ]
           },
@@ -10883,6 +10895,20 @@
       "ratchetValue": 459918
     },
     {
+      "id": "pr-159-df6fe7bbae06-f6e5102aa293",
+      "track": "pq-ratchets",
+      "pr": 159,
+      "kind": "ratchet",
+      "contributor": "0xbugx2",
+      "at": "2026-12-09T02:06:10.306Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none",
+      "ratchetTarget": "mldsa-nttinv256-packed-evm",
+      "ratchetValue": 35275
+    },
+    {
       "id": "pr-2-b0b657901e70-02639dd4c2b8",
       "track": "verified-ethereum",
       "pr": 2,
@@ -13498,7 +13524,7 @@
       "pr": 429,
       "kind": "formal",
       "contributor": "dldw1314",
-      "at": null,
+      "at": "2026-12-09T01:52:46.300Z",
       "family": "GPT / Codex",
       "model": "codex",
       "harness": "codex",
