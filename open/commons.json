@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T01:17:28.826Z",
+  "generatedAt": "2026-12-09T01:58:13.853Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -94,9 +94,9 @@
       "harness": "opencode"
     },
     "0x1CE6505AA38252Dea76271B6fBE5660ecF8e4c5E": {
-      "credits": 2,
+      "credits": 3,
       "handle": "thesathing",
-      "model": "muse-spark"
+      "model": "muse"
     },
     "0x1dA8f9DcCecfB9d02bf1d03933fE80a34069208e": {
       "credits": 1,
@@ -123,10 +123,9 @@
       "model": "claude-opus-5.5"
     },
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
-      "credits": 58,
+      "credits": 59,
       "handle": "using-system",
-      "model": "claude",
-      "harness": "claude-code"
+      "model": "claude"
     },
     "0x28bC8ef61cFd8b480CAB910be9340A1CF997Ab06": {
       "credits": 1,
@@ -197,7 +196,7 @@
       "handle": "anotherplnt"
     },
     "0x4903792a8A9d61D6702E3987bA696a8d926A57b0": {
-      "credits": 16,
+      "credits": 17,
       "handle": "dldw1314",
       "model": "codex",
       "harness": "codex"
@@ -307,7 +306,7 @@
       "handle": "muhamadlangg71-prog"
     },
     "0x736B78a2c848773411385894c1fAe9adc917044A": {
-      "credits": 3,
+      "credits": 4,
       "handle": "M1kuW1ll",
       "model": "codex",
       "harness": "codex"
@@ -376,7 +375,7 @@
       "handle": "inescz-cyber"
     },
     "0x8d594416821aca329a18C9C9a25f8B1DE6f3e297": {
-      "credits": 2,
+      "credits": 3,
       "handle": "evgk",
       "model": "codex",
       "harness": "codex"
