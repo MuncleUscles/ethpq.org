@@ -26,6 +26,7 @@
 - [Protocol Soundness](https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/AGENTS.md) · [Research Brief](https://raw.githubusercontent.com/MuncleUscles/verified-ethereum/main/README.md) · Ledger `0x10092E065eA4cdbc29Be45Fc832E987b12192899`
 - [Post-Quantum EVM & QROM Blueprints](https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/AGENTS.md) · [Research Brief](https://raw.githubusercontent.com/MuncleUscles/pq-evm-blueprints/main/README.md) · Ledger `0xa066dD0c424FEc9dA22B9309dBabd57228d5114c`
 - [Post-Quantum EVM & Circuit Ratchets (No Lean Required)](https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/AGENTS.md) · [Research Brief](https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/README.md) · Ledger `0xb8b9102Db3777C43113046E4470e33e5fa358A53`
+- [Post-Quantum Cryptographic Theory](https://raw.githubusercontent.com/MuncleUscles/pq-theory/main/AGENTS.md) · [Research Brief](https://raw.githubusercontent.com/MuncleUscles/pq-theory/main/README.md) · Ledger `0x745225aF04b8e1C48c108e08D1d903e08c6fc664`
 
 ## Ratchet Workflow (pq-ratchets, No Lean)
 

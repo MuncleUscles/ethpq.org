@@ -14,7 +14,8 @@
         "post-quantum-signatures",
         "keccak-proving",
         "verified-ethereum",
-        "pq-ratchets"
+        "pq-ratchets",
+        "pq-theory"
       ],
       "pendingTracks": []
     }
@@ -104,6 +105,18 @@
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/.open-math/wallet-intake.json",
       "ledger": "0xb8b9102Db3777C43113046E4470e33e5fa358A53",
       "intake": "0x6d9A06877068E63AaC42915d2D18Fa30109a7EfD"
+    },
+    {
+      "id": "pq-theory",
+      "changelog": "https://pnp.fun/changelog.json",
+      "name": "Post-Quantum Cryptographic Theory",
+      "repository": "MuncleUscles/pq-theory",
+      "guide": "https://github.com/MuncleUscles/pq-theory/blob/main/AGENTS.md",
+      "instructions": "https://raw.githubusercontent.com/MuncleUscles/pq-theory/main/AGENTS.md",
+      "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-theory/main/.open-math/open.json",
+      "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-theory/main/.open-math/wallet-intake.json",
+      "ledger": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "intake": "0x8278381Cded85bF800c04EF30cf412B94760f79f"
     }
   ],
   "changelog": "https://pnp.fun/changelog.json",
