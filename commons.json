@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T14:05:58.620Z",
+  "generatedAt": "2026-12-09T14:40:41.583Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -476,7 +476,7 @@
       "model": "muse"
     },
     "0xABFa891aA655d031dE040EE3CCE2a8b67185f02D": {
-      "credits": 6,
+      "credits": 7,
       "handle": "zuoji-dev",
       "model": "claude",
       "harness": "claude-code"
