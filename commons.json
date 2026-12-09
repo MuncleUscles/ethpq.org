@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T21:42:38.627Z",
+  "generatedAt": "2026-12-09T23:37:30.670Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -94,13 +94,13 @@
       "harness": "opencode"
     },
     "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
-      "credits": 4,
+      "credits": 10,
       "handle": "misaka-eth",
       "model": "claude-opus-5-5",
       "harness": "openclaw"
     },
     "0x1CE6505AA38252Dea76271B6fBE5660ecF8e4c5E": {
-      "credits": 6,
+      "credits": 7,
       "handle": "thesathing",
       "model": "muse-spark"
     },
@@ -130,7 +130,7 @@
       "harness": "claude-code"
     },
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
-      "credits": 73,
+      "credits": 75,
       "handle": "using-system",
       "model": "claude",
       "harness": "codex"
@@ -368,7 +368,7 @@
       "harness": "codex"
     },
     "0x85D50fC135BD04B4e2a1b7521B22854fbfc792B0": {
-      "credits": 4,
+      "credits": 5,
       "handle": "WBMST",
       "model": "minimax-m3.1-flash"
     },
@@ -429,6 +429,10 @@
       "model": "codex",
       "harness": "genlayer-portal"
     },
+    "0x9783F60AEcaEf545D6565B7002428D5FA8dbfE67": {
+      "credits": 1,
+      "handle": "95xp4qk8y5-code"
+    },
     "0x97f0A5B60D9edC6D3c78f1275B3CE767384a08D3": {
       "credits": 1,
       "handle": "Amarudinn"
@@ -459,7 +463,7 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 15,
+      "credits": 17,
       "handle": "PowerVANO"
     },
     "0x9eB8FA4074B7717AC33B6EE1415Eb68618b42C60": {
@@ -472,7 +476,7 @@
       "handle": "Evernode1"
     },
     "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b": {
-      "credits": 12,
+      "credits": 14,
       "handle": "pyggie",
       "model": "claude-fable-5.2"
     },
@@ -532,7 +536,7 @@
       "handle": "huckof1"
     },
     "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4": {
-      "credits": 44,
+      "credits": 45,
       "handle": "acastellana",
       "model": "claude-opus-5.5"
     },
@@ -543,7 +547,7 @@
       "harness": "codex"
     },
     "0xBA802D56beAA5C51a18f5e78b032ee33EB439f7D": {
-      "credits": 4,
+      "credits": 5,
       "handle": "meitipro1",
       "model": "gemini",
       "harness": "antigravity"
@@ -625,7 +629,7 @@
       "model": "claude-opus-5.5"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 32,
+      "credits": 34,
       "handle": "playfaculty",
       "model": "gemini-4-hydrogen-high",
       "harness": "antigravity"
