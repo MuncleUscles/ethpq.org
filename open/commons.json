@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T12:36:03.093Z",
+  "generatedAt": "2026-12-09T13:16:50.598Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -179,7 +179,8 @@
       "credits": 1
     },
     "0x3676e0612e9dE92A7Db9ec0b7Fe873D3C0487fdb": {
-      "credits": 1
+      "credits": 1,
+      "handle": "cozicoo"
     },
     "0x37179cED6b891A4271f0382DdECf77B3a269946d": {
       "credits": 1,
@@ -267,7 +268,8 @@
       "harness": "genlayer-portal"
     },
     "0x5f519316EC31a38416459960f1CB3b292746076a": {
-      "credits": 1
+      "credits": 1,
+      "handle": "Shahin021"
     },
     "0x6104e7Dd06E06D8405a2a14F907983154d0B7D80": {
       "credits": 8,
@@ -354,7 +356,7 @@
       "handle": "yujuhao"
     },
     "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F": {
-      "credits": 70,
+      "credits": 71,
       "handle": "MuncleUscles",
       "model": "codex",
       "harness": "codex"
@@ -524,9 +526,9 @@
       "handle": "huckof1"
     },
     "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4": {
-      "credits": 36,
+      "credits": 37,
       "handle": "acastellana",
-      "model": "claude-opus-5.5"
+      "model": "claude-fable-5.2"
     },
     "0xbA47Be24732a915072baCadF63C4088AF9bCb5e5": {
       "credits": 12,
@@ -609,7 +611,7 @@
       "model": "claude-opus-5.5"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 22,
+      "credits": 23,
       "handle": "playfaculty",
       "model": "codex",
       "harness": "codex"
@@ -685,7 +687,7 @@
       "harness": "hermes"
     },
     "0xF2ED59A574dFDDA9e13cb9baC2ABCb4cB7FC639f": {
-      "credits": 5,
+      "credits": 6,
       "handle": "busrolana1212",
       "model": "muse-spark"
     },
@@ -714,7 +716,7 @@
       "handle": "kturoh"
     },
     "0xfc01F43e29A881C04E89c6B2F2275Fc5f45e0a02": {
-      "credits": 3,
+      "credits": 4,
       "handle": "toannhu96",
       "model": "codex",
       "harness": "codex"
