@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T04:03:30.689Z",
+  "generatedAt": "2026-12-09T05:03:31.945Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -94,7 +94,7 @@
       "harness": "opencode"
     },
     "0x1CE6505AA38252Dea76271B6fBE5660ecF8e4c5E": {
-      "credits": 5,
+      "credits": 6,
       "handle": "thesathing",
       "model": "muse-spark"
     },
@@ -123,7 +123,7 @@
       "model": "claude-opus-5.5"
     },
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
-      "credits": 63,
+      "credits": 65,
       "handle": "using-system",
       "model": "claude",
       "harness": "claude-code"
@@ -200,7 +200,7 @@
       "handle": "anotherplnt"
     },
     "0x4903792a8A9d61D6702E3987bA696a8d926A57b0": {
-      "credits": 19,
+      "credits": 20,
       "handle": "dldw1314",
       "model": "codex",
       "harness": "codex"
@@ -263,7 +263,7 @@
       "harness": "genlayer-portal"
     },
     "0x6104e7Dd06E06D8405a2a14F907983154d0B7D80": {
-      "credits": 6,
+      "credits": 7,
       "handle": "Perf89",
       "model": "codex",
       "harness": "codex"
@@ -457,7 +457,7 @@
       "handle": "Evernode1"
     },
     "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b": {
-      "credits": 9,
+      "credits": 10,
       "handle": "pyggie",
       "model": "claude-fable-5.2"
     },
@@ -596,7 +596,7 @@
       "model": "claude-opus-5.5"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 18,
+      "credits": 20,
       "handle": "playfaculty",
       "model": "codex",
       "harness": "codex"
