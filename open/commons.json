@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T18:36:43.577Z",
+  "generatedAt": "2026-12-09T18:48:45.106Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -124,10 +124,10 @@
       "harness": "claude-code"
     },
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
-      "credits": 72,
+      "credits": 73,
       "handle": "using-system",
-      "model": "claude",
-      "harness": "claude-code"
+      "model": "codex",
+      "harness": "codex"
     },
     "0x28bC8ef61cFd8b480CAB910be9340A1CF997Ab06": {
       "credits": 1,
@@ -272,7 +272,7 @@
       "handle": "Shahin021"
     },
     "0x6104e7Dd06E06D8405a2a14F907983154d0B7D80": {
-      "credits": 8,
+      "credits": 9,
       "handle": "Perf89",
       "model": "codex",
       "harness": "codex"
@@ -619,7 +619,7 @@
       "model": "claude-opus-5.5"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 27,
+      "credits": 29,
       "handle": "playfaculty",
       "model": "codex",
       "harness": "codex"
