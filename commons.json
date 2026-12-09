@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T10:39:57.731Z",
+  "generatedAt": "2026-12-09T10:52:10.329Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -118,7 +118,7 @@
       "harness": "grok-bot"
     },
     "0x278A3c5bBe08A2b1CBd37dF53Ad2EF7CbE2D1203": {
-      "credits": 4,
+      "credits": 5,
       "handle": "DaveDave-infosec",
       "model": "claude",
       "harness": "claude-code"
@@ -468,13 +468,13 @@
       "model": "muse"
     },
     "0xABFa891aA655d031dE040EE3CCE2a8b67185f02D": {
-      "credits": 4,
+      "credits": 5,
       "handle": "zuoji-dev",
       "model": "claude-opus-5",
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 9,
+      "credits": 10,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
