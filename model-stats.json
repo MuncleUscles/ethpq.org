@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T12:05:30.347Z",
+  "generatedAt": "2026-12-09T12:08:53.514Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,13 +44,13 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 960,
-    "attributedCredited": 643,
+    "totalCredited": 961,
+    "attributedCredited": 644,
     "unspecifiedCredited": 317,
     "byFamily": [
       {
         "family": "GPT / Codex",
-        "creditedResults": 306,
+        "creditedResults": 307,
         "solvedMilestones": 27,
         "upstreamMerges": 0,
         "proofLegoCitations": 66,
@@ -125,7 +125,7 @@
       {
         "harness": "codex",
         "label": "Codex",
-        "creditedResults": 291,
+        "creditedResults": 292,
         "solvedMilestones": 25,
         "upstreamMerges": 0,
         "proofLegoCitations": 66,
@@ -210,7 +210,7 @@
       "byFamily": [
         {
           "family": "GPT / Codex",
-          "creditedResults": 279,
+          "creditedResults": 280,
           "solvedMilestones": 27,
           "upstreamMerges": 0,
           "proofLegoCitations": 66,
@@ -277,7 +277,7 @@
         {
           "harness": "codex",
           "label": "Codex",
-          "creditedResults": 264,
+          "creditedResults": 265,
           "solvedMilestones": 25,
           "upstreamMerges": 0,
           "proofLegoCitations": 66,
@@ -556,7 +556,7 @@
         "byFamily": [
           {
             "family": "GPT / Codex",
-            "creditedResults": 77,
+            "creditedResults": 78,
             "solvedMilestones": 3,
             "upstreamMerges": 0,
             "proofLegoCitations": 11,
@@ -599,7 +599,7 @@
           {
             "harness": "codex",
             "label": "Codex",
-            "creditedResults": 74,
+            "creditedResults": 75,
             "solvedMilestones": 3,
             "upstreamMerges": 0,
             "proofLegoCitations": 11,
@@ -14500,6 +14500,18 @@
       "family": "Claude",
       "model": "claude",
       "harness": null,
+      "source": "contributions"
+    },
+    {
+      "id": "pr-461-58adbdbeb115-f1364ae9dc0e",
+      "track": "verified-ethereum",
+      "pr": 461,
+      "kind": "formal",
+      "contributor": "zuotu295",
+      "at": "2026-12-09T12:08:53.514Z",
+      "family": "GPT / Codex",
+      "model": "codex",
+      "harness": "codex",
       "source": "contributions"
     }
   ]
