@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T15:37:32.668Z",
+  "generatedAt": "2026-12-09T16:02:24.361Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -179,7 +179,7 @@
       "credits": 1
     },
     "0x3676e0612e9dE92A7Db9ec0b7Fe873D3C0487fdb": {
-      "credits": 2,
+      "credits": 3,
       "handle": "cozicoo"
     },
     "0x37179cED6b891A4271f0382DdECf77B3a269946d": {
@@ -356,7 +356,7 @@
       "handle": "yujuhao"
     },
     "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F": {
-      "credits": 72,
+      "credits": 73,
       "handle": "MuncleUscles",
       "model": "codex",
       "harness": "codex"
@@ -441,7 +441,7 @@
       "model": "muse"
     },
     "0x9d5f347Cb0105739660A30DF167e93524E2EDb31": {
-      "credits": 5,
+      "credits": 6,
       "handle": "pixelcircuits",
       "model": "codex",
       "harness": "codex"
@@ -526,9 +526,9 @@
       "handle": "huckof1"
     },
     "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4": {
-      "credits": 39,
+      "credits": 40,
       "handle": "acastellana",
-      "model": "claude-fable-5.2"
+      "model": "claude-opus-5.5"
     },
     "0xbA47Be24732a915072baCadF63C4088AF9bCb5e5": {
       "credits": 12,
@@ -582,6 +582,12 @@
       "credits": 1,
       "handle": "Fadril19"
     },
+    "0xC8f025c9150D946552Cf56E9E09608D8f2D20408": {
+      "credits": 1,
+      "handle": "hossein6191",
+      "model": "gemini-4-neon-high",
+      "harness": "antigravity"
+    },
     "0xcA162f48bd514FcaC365734c31dF379A5cf25c4b": {
       "credits": 1,
       "handle": "klopp78",
@@ -611,7 +617,7 @@
       "model": "claude-opus-5.5"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 24,
+      "credits": 25,
       "handle": "playfaculty",
       "model": "codex",
       "harness": "codex"
@@ -692,7 +698,7 @@
       "model": "muse-spark"
     },
     "0xf3C292732BDcb60C83aFf4624aF65d1e89C42696": {
-      "credits": 28,
+      "credits": 29,
       "handle": "hrishikeshio"
     },
     "0xf439896a9011A5adAb1F555Aa725a7568c986fF5": {
