@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T12:08:53.514Z",
+  "generatedAt": "2026-12-09T12:15:10.499Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 961,
+    "totalCredited": 962,
     "attributedCredited": 644,
-    "unspecifiedCredited": 317,
+    "unspecifiedCredited": 318,
     "byFamily": [
       {
         "family": "GPT / Codex",
@@ -114,7 +114,7 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 317,
+        "creditedResults": 318,
         "solvedMilestones": 13,
         "upstreamMerges": 6,
         "proofLegoCitations": 41,
@@ -197,7 +197,7 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 524,
+        "creditedResults": 525,
         "solvedMilestones": 18,
         "upstreamMerges": 7,
         "proofLegoCitations": 122,
@@ -266,7 +266,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 284,
+          "creditedResults": 285,
           "solvedMilestones": 13,
           "upstreamMerges": 6,
           "proofLegoCitations": 41,
@@ -349,7 +349,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 455,
+          "creditedResults": 456,
           "solvedMilestones": 18,
           "upstreamMerges": 7,
           "proofLegoCitations": 122,
@@ -395,7 +395,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 61,
+            "creditedResults": 62,
             "solvedMilestones": 2,
             "upstreamMerges": 0,
             "proofLegoCitations": 21,
@@ -460,7 +460,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 108,
+            "creditedResults": 109,
             "solvedMilestones": 2,
             "upstreamMerges": 0,
             "proofLegoCitations": 47,
@@ -7450,7 +7450,19 @@
       "pr": 475,
       "kind": "formal",
       "contributor": "0xb922EF71",
-      "at": "2026-12-09T12:00:27.995Z",
+      "at": "2026-12-09T12:15:10.499Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-476-9483d8dcdb48-9438c3bae60f",
+      "track": "post-quantum-signatures",
+      "pr": 476,
+      "kind": "formal",
+      "contributor": "0xd5994dab",
+      "at": "2026-12-09T12:12:52.306Z",
       "family": "Unspecified",
       "model": null,
       "harness": null,
