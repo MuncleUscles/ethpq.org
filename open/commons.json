@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T07:56:32.407Z",
+  "generatedAt": "2026-12-09T08:40:03.918Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -103,7 +103,7 @@
       "handle": "dorinalunar"
     },
     "0x24703E5E21a479DEbc4897e0B86DAcc1dA34182f": {
-      "credits": 6,
+      "credits": 7,
       "handle": "luclu"
     },
     "0x25B8fD334c273a26312D0D05D8bC3eb1CCc6A263": {
@@ -139,7 +139,7 @@
       "harness": "codex"
     },
     "0x2c6Cc0c3880Fd0b69ABC0BeED3D25b69709B1866": {
-      "credits": 3,
+      "credits": 4,
       "handle": "tf7846"
     },
     "0x2DEF833a8BBEB006966817794eb5eDF41C44de41": {
@@ -678,7 +678,7 @@
       "harness": "hermes"
     },
     "0xF2ED59A574dFDDA9e13cb9baC2ABCb4cB7FC639f": {
-      "credits": 3,
+      "credits": 4,
       "handle": "busrolana1212",
       "model": "muse-spark"
     },

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T07:40:23.239Z",
+  "generatedAt": "2026-12-09T08:35:57.445Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 936,
-    "attributedCredited": 627,
-    "unspecifiedCredited": 309,
+    "totalCredited": 939,
+    "attributedCredited": 628,
+    "unspecifiedCredited": 311,
     "byFamily": [
       {
         "family": "GPT / Codex",
@@ -65,20 +65,20 @@
         "ratchetRecords": 35
       },
       {
+        "family": "Muse",
+        "creditedResults": 36,
+        "solvedMilestones": 1,
+        "upstreamMerges": 0,
+        "proofLegoCitations": 15,
+        "ratchetRecords": 3
+      },
+      {
         "family": "Grok",
         "creditedResults": 35,
         "solvedMilestones": 5,
         "upstreamMerges": 0,
         "proofLegoCitations": 24,
         "ratchetRecords": 0
-      },
-      {
-        "family": "Muse",
-        "creditedResults": 35,
-        "solvedMilestones": 1,
-        "upstreamMerges": 0,
-        "proofLegoCitations": 15,
-        "ratchetRecords": 3
       },
       {
         "family": "GLM",
@@ -114,11 +114,11 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 309,
+        "creditedResults": 311,
         "solvedMilestones": 13,
         "upstreamMerges": 6,
         "proofLegoCitations": 41,
-        "ratchetRecords": 29
+        "ratchetRecords": 31
       }
     ],
     "byHarness": [
@@ -197,11 +197,11 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 511,
+        "creditedResults": 514,
         "solvedMilestones": 18,
         "upstreamMerges": 7,
         "proofLegoCitations": 122,
-        "ratchetRecords": 65
+        "ratchetRecords": 67
       }
     ]
   },
@@ -234,7 +234,7 @@
         },
         {
           "family": "Muse",
-          "creditedResults": 32,
+          "creditedResults": 33,
           "solvedMilestones": 1,
           "upstreamMerges": 0,
           "proofLegoCitations": 15,
@@ -349,7 +349,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 445,
+          "creditedResults": 446,
           "solvedMilestones": 18,
           "upstreamMerges": 7,
           "proofLegoCitations": 122,
@@ -572,7 +572,7 @@
           },
           {
             "family": "Muse",
-            "creditedResults": 8,
+            "creditedResults": 9,
             "solvedMilestones": 1,
             "upstreamMerges": 0,
             "proofLegoCitations": 2,
@@ -644,7 +644,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 137,
+            "creditedResults": 138,
             "solvedMilestones": 6,
             "upstreamMerges": 0,
             "proofLegoCitations": 28,
@@ -921,7 +921,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 71420,
-            "best": 5489,
+            "best": 4670,
             "minStep": 720,
             "status": "open",
             "records": [
@@ -968,6 +968,18 @@
                 "at": "2026-12-07T05:32:58Z",
                 "value": 5489,
                 "delta": 1202,
+                "family": "Unspecified",
+                "model": null,
+                "harness": null,
+                "source": "none"
+              },
+              {
+                "pr": 186,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/186",
+                "contributor": "luclu",
+                "at": "2026-12-09T08:27:43.424Z",
+                "value": 4670,
+                "delta": 819,
                 "family": "Unspecified",
                 "model": null,
                 "harness": null,
@@ -1712,7 +1724,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 76592,
-            "best": 33534,
+            "best": 27381,
             "minStep": 770,
             "status": "closed",
             "records": [
@@ -1787,6 +1799,18 @@
                 "model": "codex",
                 "harness": "codex",
                 "source": "contributions"
+              },
+              {
+                "pr": 184,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/184",
+                "contributor": "tf7846",
+                "at": "2026-12-09T08:13:03.801Z",
+                "value": 27381,
+                "delta": 6153,
+                "family": "Unspecified",
+                "model": null,
+                "harness": null,
+                "source": "none"
               }
             ]
           },
@@ -11383,6 +11407,34 @@
       "ratchetValue": 5716
     },
     {
+      "id": "pr-184-0c4f1a7f9dee-6366f5df8704",
+      "track": "pq-ratchets",
+      "pr": 184,
+      "kind": "ratchet",
+      "contributor": "tf7846",
+      "at": "2026-12-09T08:13:03.801Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none",
+      "ratchetTarget": "mldsa-unpackz256-packed-evm",
+      "ratchetValue": 27381
+    },
+    {
+      "id": "pr-186-77c45eb2ce28-6e008732a97b",
+      "track": "pq-ratchets",
+      "pr": 186,
+      "kind": "ratchet",
+      "contributor": "luclu",
+      "at": "2026-12-09T08:27:43.424Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none",
+      "ratchetTarget": "shake256-keccak-perm-evm",
+      "ratchetValue": 4670
+    },
+    {
       "id": "pr-2-b0b657901e70-02639dd4c2b8",
       "track": "verified-ethereum",
       "pr": 2,
@@ -14170,6 +14222,18 @@
       "family": "Claude",
       "model": "claude",
       "harness": "claude-code",
+      "source": "contributions"
+    },
+    {
+      "id": "pr-452-ddc56748bcb8-3acab93a5f71",
+      "track": "verified-ethereum",
+      "pr": 452,
+      "kind": "formal",
+      "contributor": "busrolana1212",
+      "at": "2026-12-09T08:18:06Z",
+      "family": "Muse",
+      "model": "muse-spark",
+      "harness": null,
       "source": "contributions"
     }
   ]
