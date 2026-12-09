@@ -108,6 +108,8 @@
   ],
   "changelog": "https://pnp.fun/changelog.json",
   "bricks": "https://ethpq.org/bricks.json",
+  "commons": "https://ethpq.org/commons/",
+  "commonsFeed": "https://ethpq.org/open/commons.json",
   "admission": "open",
   "rewards": "Native nontransferable contribution and later-impact points",
   "wallet": "Send submissions and eligible retries from the wallet that signed the claim on the GenLayer Studio testnet.",
