@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-10T10:50:25.384Z",
+  "generatedAt": "2026-12-10T11:37:19.762Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -67,7 +67,7 @@
       "harness": "openclaw"
     },
     "0x10Ed833630413e6cC0000D3C5573C9a9C57B5b7e": {
-      "credits": 16,
+      "credits": 17,
       "handle": "instasamer",
       "model": "claude"
     },
@@ -98,7 +98,7 @@
       "harness": "opencode"
     },
     "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
-      "credits": 37,
+      "credits": 39,
       "handle": "misaka-eth",
       "model": "claude-opus-5-5",
       "harness": "openclaw"
@@ -134,7 +134,7 @@
       "harness": "claude-code"
     },
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
-      "credits": 108,
+      "credits": 110,
       "handle": "using-system",
       "model": "gpt-6.2-sol",
       "harness": "codex"
@@ -492,7 +492,7 @@
       "handle": "Evernode1"
     },
     "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b": {
-      "credits": 21,
+      "credits": 22,
       "handle": "pyggie",
       "model": "claude-fable-5.2"
     },
@@ -721,6 +721,11 @@
     "0xE82BF8F617376CBB442DD8375C5811E4d61Aa764": {
       "credits": 1,
       "handle": "AndreyJackKali"
+    },
+    "0xEaDd802ce0593ed6Fbf93d8aE8c45e758D9ACA89": {
+      "credits": 1,
+      "handle": "tunguyen1993",
+      "harness": "antigravity"
     },
     "0xEB2bD52C57c3Eac684F0Ced747cCf11A37Be3680": {
       "credits": 1,
