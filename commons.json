@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-09T23:37:30.670Z",
+  "generatedAt": "2026-12-10T00:31:21.621Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -20,8 +20,7 @@
       "harness": "codex"
     },
     "0x08520fAbA9f69A53B4d52812afd3cc19C15CEb38": {
-      "credits": 1,
-      "handle": "alie121"
+      "credits": 1
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
       "credits": 11,
@@ -69,7 +68,7 @@
     "0x10Ed833630413e6cC0000D3C5573C9a9C57B5b7e": {
       "credits": 16,
       "handle": "instasamer",
-      "model": "claude"
+      "model": "claude-fable-5.2"
     },
     "0x13AD5BEaB66c24461e848EdEAE7fa8092d6D1fE9": {
       "credits": 4,
@@ -87,6 +86,10 @@
       "model": "gpt-6.2-astra",
       "harness": "codex"
     },
+    "0x180720fE8616BE9cB61153a8e58FcCEDD039156f": {
+      "credits": 1,
+      "handle": "gans888"
+    },
     "0x1B42a304E7b23DB1E48298E703eeab7d6A2437B8": {
       "credits": 5,
       "handle": "gladcow",
@@ -94,7 +97,7 @@
       "harness": "opencode"
     },
     "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
-      "credits": 10,
+      "credits": 16,
       "handle": "misaka-eth",
       "model": "claude-opus-5-5",
       "harness": "openclaw"
@@ -114,7 +117,6 @@
     },
     "0x25B8fD334c273a26312D0D05D8bC3eb1CCc6A263": {
       "credits": 1,
-      "handle": "CaptainTee",
       "model": "openai"
     },
     "0x261b88E127F94bD94056C74ECb929740C8608F2A": {
@@ -124,15 +126,15 @@
       "harness": "grok-bot"
     },
     "0x278A3c5bBe08A2b1CBd37dF53Ad2EF7CbE2D1203": {
-      "credits": 6,
+      "credits": 7,
       "handle": "DaveDave-infosec",
       "model": "claude",
       "harness": "claude-code"
     },
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
-      "credits": 75,
+      "credits": 79,
       "handle": "using-system",
-      "model": "claude",
+      "model": "gpt-6.2-sol",
       "harness": "codex"
     },
     "0x28bC8ef61cFd8b480CAB910be9340A1CF997Ab06": {
@@ -178,7 +180,6 @@
     },
     "0x30f99c4Bb4469e910B6072C13988baB857738ec2": {
       "credits": 1,
-      "handle": "Rony52",
       "model": "muse"
     },
     "0x34C6DdDC374d4E40275b07c8285ed4C02b6D45b0": {
@@ -292,8 +293,7 @@
       "handle": "ytulogan"
     },
     "0x64D69d3F31eEd3422dC775420419a0748D39AbBf": {
-      "credits": 1,
-      "handle": "pathekur89"
+      "credits": 1
     },
     "0x6661544F3Ac52d3690F7972271e899Cc1B7A8eB3": {
       "credits": 5,
@@ -463,8 +463,10 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 17,
-      "handle": "PowerVANO"
+      "credits": 18,
+      "handle": "PowerVANO",
+      "model": "claude",
+      "harness": "claude-code"
     },
     "0x9eB8FA4074B7717AC33B6EE1415Eb68618b42C60": {
       "credits": 7,
@@ -476,8 +478,7 @@
       "handle": "Evernode1"
     },
     "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b": {
-      "credits": 14,
-      "handle": "pyggie",
+      "credits": 15,
       "model": "claude-fable-5.2"
     },
     "0xa8BDE9DcdB9bee67DC6c71c048f6167D934fD8b5": {
@@ -505,7 +506,6 @@
     },
     "0xaf35C3458F611C8a489FE5e660FbFE74769F26C9": {
       "credits": 1,
-      "handle": "vanthanh1230",
       "model": "codex",
       "harness": "codex"
     },
@@ -532,8 +532,7 @@
       "handle": "Duniakinky"
     },
     "0xB74c34b99e191b807C229e4EfDf3E3f72ED1959B": {
-      "credits": 2,
-      "handle": "huckof1"
+      "credits": 2
     },
     "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4": {
       "credits": 45,
@@ -547,7 +546,7 @@
       "harness": "codex"
     },
     "0xBA802D56beAA5C51a18f5e78b032ee33EB439f7D": {
-      "credits": 5,
+      "credits": 6,
       "handle": "meitipro1",
       "model": "gemini",
       "harness": "antigravity"
@@ -670,7 +669,6 @@
     },
     "0xe3ec0Db260B72355b05dC9a05f2743fFEb87135f": {
       "credits": 1,
-      "handle": "TS-mfon",
       "model": "codex",
       "harness": "codex"
     },
@@ -732,6 +730,12 @@
     "0xf871FaDCD7C30024C79FF283d7C51c63adc6cb01": {
       "credits": 1,
       "handle": "kturoh"
+    },
+    "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2": {
+      "credits": 1,
+      "handle": "Lord-Bogdanoff",
+      "model": "gemini-4-neongpt-6.2-astra",
+      "harness": "hermes"
     },
     "0xfc01F43e29A881C04E89c6B2F2275Fc5f45e0a02": {
       "credits": 4,
