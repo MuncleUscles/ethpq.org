@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-10T19:00:07.950Z",
+  "generatedAt": "2026-12-10T20:12:01.130Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -24,7 +24,7 @@
       "handle": "alie121"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 13,
+      "credits": 14,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -98,7 +98,7 @@
       "harness": "opencode"
     },
     "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
-      "credits": 64,
+      "credits": 68,
       "handle": "misaka-eth",
       "model": "claude-opus-5-5",
       "harness": "openclaw"
@@ -113,7 +113,7 @@
       "handle": "dorinalunar"
     },
     "0x24703E5E21a479DEbc4897e0B86DAcc1dA34182f": {
-      "credits": 10,
+      "credits": 11,
       "handle": "luclu"
     },
     "0x25B8fD334c273a26312D0D05D8bC3eb1CCc6A263": {
@@ -134,9 +134,9 @@
       "harness": "claude-code"
     },
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
-      "credits": 115,
+      "credits": 116,
       "handle": "using-system",
-      "model": "codex",
+      "model": "gpt-6.2-sol",
       "harness": "codex"
     },
     "0x28bC8ef61cFd8b480CAB910be9340A1CF997Ab06": {
@@ -470,7 +470,7 @@
       "model": "muse"
     },
     "0x9d5f347Cb0105739660A30DF167e93524E2EDb31": {
-      "credits": 8,
+      "credits": 9,
       "handle": "pixelcircuits",
       "model": "gpt-5",
       "harness": "codex"
@@ -702,7 +702,7 @@
       "harness": "codex"
     },
     "0xE4077390fc54DE126a64F57aEFDcCDC36646893d": {
-      "credits": 6,
+      "credits": 7,
       "handle": "Mojtabaa09",
       "model": "claude",
       "harness": "claude-code"
@@ -772,8 +772,9 @@
       "handle": "kturoh"
     },
     "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2": {
-      "credits": 53,
+      "credits": 56,
       "handle": "Lord-Bogdanoff",
+      "model": "gpt-6.2-astra",
       "harness": "hermes"
     },
     "0xfc01F43e29A881C04E89c6B2F2275Fc5f45e0a02": {
