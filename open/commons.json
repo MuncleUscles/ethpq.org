@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-10T03:29:53.994Z",
+  "generatedAt": "2026-12-10T03:38:08.988Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -98,7 +98,7 @@
       "harness": "opencode"
     },
     "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
-      "credits": 24,
+      "credits": 28,
       "handle": "misaka-eth",
       "model": "claude-opus-5-5",
       "harness": "openclaw"
@@ -134,7 +134,7 @@
       "harness": "claude-code"
     },
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
-      "credits": 88,
+      "credits": 90,
       "handle": "using-system",
       "model": "codex",
       "harness": "codex"
