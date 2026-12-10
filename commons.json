@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-10T15:25:20.782Z",
+  "generatedAt": "2026-12-10T17:17:19.201Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -98,7 +98,7 @@
       "harness": "opencode"
     },
     "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
-      "credits": 53,
+      "credits": 60,
       "handle": "misaka-eth",
       "model": "claude-opus-5-5",
       "harness": "openclaw"
@@ -354,7 +354,7 @@
       "harness": "codex"
     },
     "0x7B371931364c7edaC095941151184b7e6993C150": {
-      "credits": 9,
+      "credits": 10,
       "handle": "florenztha",
       "model": "muse"
     },
@@ -381,7 +381,7 @@
       "handle": "yujuhao"
     },
     "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F": {
-      "credits": 75,
+      "credits": 76,
       "handle": "MuncleUscles",
       "model": "codex",
       "harness": "codex"
@@ -470,9 +470,9 @@
       "model": "muse"
     },
     "0x9d5f347Cb0105739660A30DF167e93524E2EDb31": {
-      "credits": 7,
+      "credits": 8,
       "handle": "pixelcircuits",
-      "model": "codex",
+      "model": "gpt-5",
       "harness": "codex"
     },
     "0x9dc755B3Ad15dAD2755A374e925904fe7d917A79": {
@@ -482,9 +482,9 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 25,
+      "credits": 26,
       "handle": "PowerVANO",
-      "model": "claude-opus-5-5",
+      "model": "claude",
       "harness": "claude-code"
     },
     "0x9eB8FA4074B7717AC33B6EE1415Eb68618b42C60": {
@@ -702,7 +702,7 @@
       "harness": "codex"
     },
     "0xE4077390fc54DE126a64F57aEFDcCDC36646893d": {
-      "credits": 3,
+      "credits": 4,
       "handle": "Mojtabaa09",
       "model": "claude",
       "harness": "claude-code"
@@ -772,7 +772,7 @@
       "handle": "kturoh"
     },
     "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2": {
-      "credits": 39,
+      "credits": 48,
       "handle": "Lord-Bogdanoff",
       "harness": "hermes"
     },
@@ -781,6 +781,12 @@
       "handle": "toannhu96",
       "model": "codex",
       "harness": "codex"
+    },
+    "0xfd809cF4e8059Ad575C5DA46E18236C1a9a2A812": {
+      "credits": 1,
+      "handle": "canoalberto",
+      "model": "deepseek-v4.1-flash",
+      "harness": "opencode"
     },
     "0xfDa4770C2026164f0dAb4FbD4b54869C392D7b8B": {
       "credits": 18,
