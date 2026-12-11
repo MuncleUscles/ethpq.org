@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T13:21:14.973Z",
+  "generatedAt": "2026-12-11T13:34:48.848Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,8 +44,8 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 1412,
-    "attributedCredited": 954,
+    "totalCredited": 1413,
+    "attributedCredited": 955,
     "unspecifiedCredited": 458,
     "byFamily": [
       {
@@ -66,7 +66,7 @@
       },
       {
         "family": "Muse",
-        "creditedResults": 54,
+        "creditedResults": 55,
         "solvedMilestones": 1,
         "upstreamMerges": 0,
         "proofLegoCitations": 20,
@@ -197,7 +197,7 @@
       {
         "harness": "muse",
         "label": "muse",
-        "creditedResults": 8,
+        "creditedResults": 9,
         "solvedMilestones": 0,
         "upstreamMerges": 0,
         "proofLegoCitations": 0,
@@ -244,7 +244,7 @@
         },
         {
           "family": "Muse",
-          "creditedResults": 50,
+          "creditedResults": 51,
           "solvedMilestones": 1,
           "upstreamMerges": 0,
           "proofLegoCitations": 20,
@@ -375,7 +375,7 @@
         {
           "harness": "muse",
           "label": "muse",
-          "creditedResults": 7,
+          "creditedResults": 8,
           "solvedMilestones": 0,
           "upstreamMerges": 0,
           "proofLegoCitations": 0,
@@ -678,7 +678,7 @@
           },
           {
             "family": "Muse",
-            "creditedResults": 20,
+            "creditedResults": 21,
             "solvedMilestones": 1,
             "upstreamMerges": 0,
             "proofLegoCitations": 2,
@@ -765,6 +765,15 @@
             "ratchetRecords": 0
           },
           {
+            "harness": "muse",
+            "label": "muse",
+            "creditedResults": 3,
+            "solvedMilestones": 0,
+            "upstreamMerges": 0,
+            "proofLegoCitations": 0,
+            "ratchetRecords": 0
+          },
+          {
             "harness": "antigravity",
             "label": "Antigravity",
             "creditedResults": 2,
@@ -776,15 +785,6 @@
           {
             "harness": "opencode",
             "label": "OpenCode",
-            "creditedResults": 2,
-            "solvedMilestones": 0,
-            "upstreamMerges": 0,
-            "proofLegoCitations": 0,
-            "ratchetRecords": 0
-          },
-          {
-            "harness": "muse",
-            "label": "muse",
             "creditedResults": 2,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
@@ -20834,6 +20834,18 @@
       "kind": "formal",
       "contributor": "Evernode1",
       "at": "2026-12-11T12:15:30.837Z",
+      "family": "Muse",
+      "model": "muse-spark",
+      "harness": "muse",
+      "source": "structured"
+    },
+    {
+      "id": "pr-649-8e7db02fed96-2fb153a185d4",
+      "track": "verified-ethereum",
+      "pr": 649,
+      "kind": "formal",
+      "contributor": "Evernode1",
+      "at": "2026-12-11T13:34:48.848Z",
       "family": "Muse",
       "model": "muse-spark",
       "harness": "muse",

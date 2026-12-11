@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-11T13:38:46.343Z",
+  "generatedAt": "2026-12-11T13:45:44.521Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -515,7 +515,7 @@
       "model": "deepseek-based"
     },
     "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb": {
-      "credits": 6,
+      "credits": 8,
       "handle": "Evernode1",
       "model": "muse-spark",
       "harness": "muse"
