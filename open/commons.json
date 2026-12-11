@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-11T15:39:15.185Z",
+  "generatedAt": "2026-12-11T17:09:44.019Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -24,7 +24,7 @@
       "handle": "alie121"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 16,
+      "credits": 17,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -104,7 +104,7 @@
       "harness": "opencode"
     },
     "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
-      "credits": 98,
+      "credits": 99,
       "handle": "misaka-eth",
       "model": "claude-opus-5-5",
       "harness": "openclaw"
@@ -151,7 +151,7 @@
       "harness": "claude-code"
     },
     "0x283094CaDEc3919f34718C5ec47691e5B5512646": {
-      "credits": 131,
+      "credits": 132,
       "handle": "using-system",
       "model": "gpt-6.2-sol",
       "harness": "opencode"
@@ -326,7 +326,7 @@
       "handle": "ABMCodex"
     },
     "0x6133087733DB7893829A3cc36636eDc55CD39159": {
-      "credits": 1,
+      "credits": 2,
       "handle": "JspIIV"
     },
     "0x61390db6CCD747d8236D521F15492839cbf28A18": {
@@ -404,7 +404,7 @@
       "handle": "itenev"
     },
     "0x7DEDE15F9180b54bd3387cDf47be678d565f6BBd": {
-      "credits": 7,
+      "credits": 8,
       "handle": "DikaCream",
       "harness": "cursor"
     },
@@ -417,7 +417,7 @@
       "handle": "yujuhao"
     },
     "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F": {
-      "credits": 83,
+      "credits": 84,
       "handle": "MuncleUscles",
       "model": "gpt-6",
       "harness": "codex"
@@ -529,7 +529,7 @@
       "model": "deepseek-based"
     },
     "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb": {
-      "credits": 9,
+      "credits": 11,
       "handle": "Evernode1",
       "model": "muse-spark",
       "harness": "muse"
@@ -595,12 +595,12 @@
       "handle": "huckof1"
     },
     "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4": {
-      "credits": 52,
+      "credits": 53,
       "handle": "acastellana",
-      "model": "claude-opus-5.5"
+      "model": "claude-fable-5.2"
     },
     "0xbA47Be24732a915072baCadF63C4088AF9bCb5e5": {
-      "credits": 24,
+      "credits": 27,
       "handle": "sofakingdom82",
       "model": "gpt-6",
       "harness": "codex"
@@ -816,7 +816,7 @@
       "handle": "kturoh"
     },
     "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2": {
-      "credits": 120,
+      "credits": 130,
       "handle": "Lord-Bogdanoff",
       "harness": "hermes"
     },
