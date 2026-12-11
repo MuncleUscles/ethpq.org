@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-11T11:06:43.589Z",
+  "generatedAt": "2026-12-11T11:54:32.761Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -125,7 +125,7 @@
       "harness": "claude-code"
     },
     "0x24703E5E21a479DEbc4897e0B86DAcc1dA34182f": {
-      "credits": 14,
+      "credits": 15,
       "handle": "luclu"
     },
     "0x25B8fD334c273a26312D0D05D8bC3eb1CCc6A263": {
@@ -363,6 +363,9 @@
       "credits": 1,
       "handle": "calmanzeng"
     },
+    "0x7938801e593FFfab846179728591fcaaAE546fc6": {
+      "credits": 1
+    },
     "0x7b1EB8533B6a8a2FaE101a782C13984BD9cE4d75": {
       "credits": 11,
       "handle": "gqzy1",
@@ -580,7 +583,7 @@
       "model": "claude-fable-5.2"
     },
     "0xbA47Be24732a915072baCadF63C4088AF9bCb5e5": {
-      "credits": 20,
+      "credits": 21,
       "handle": "sofakingdom82",
       "model": "gpt-6",
       "harness": "codex"
@@ -610,9 +613,9 @@
       "model": "muse"
     },
     "0xC2a384BAcFb119344FE85E72b493FC7A0cBBFaEa": {
-      "credits": 3,
+      "credits": 4,
       "handle": "dhozil",
-      "model": "codex",
+      "model": "gpt-6.1-sol",
       "harness": "codex"
     },
     "0xC4Fe284a18fE66C17864F9Ee9B879278A61b7fc2": {
@@ -634,13 +637,13 @@
       "handle": "Fadril19"
     },
     "0xC8f025c9150D946552Cf56E9E09608D8f2D20408": {
-      "credits": 1,
+      "credits": 3,
       "handle": "hossein6191",
       "model": "gemini-4-neon-high",
       "harness": "antigravity"
     },
     "0xcA162f48bd514FcaC365734c31dF379A5cf25c4b": {
-      "credits": 1,
+      "credits": 2,
       "handle": "klopp78",
       "model": "codex",
       "harness": "codex"
