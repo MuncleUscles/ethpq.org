@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T14:48:05.447Z",
+  "generatedAt": "2026-12-11T14:50:48.525Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -10146,7 +10146,7 @@
       "pr": 624,
       "kind": "formal",
       "contributor": "thesathing",
-      "at": "2026-12-11T14:17:50Z",
+      "at": "2026-12-11T14:50:48.525Z",
       "family": "Unspecified",
       "model": null,
       "harness": null,
