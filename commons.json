@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-13T00:51:02.469Z",
+  "generatedAt": "2026-12-13T01:06:52.721Z",
   "notes": [],
   "credited": {
     "0x0112b233A0D4FA1C25667fE132D420fAF9676CE9": {
@@ -30,7 +30,7 @@
       "handle": "alie121"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 21,
+      "credits": 22,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -250,7 +250,7 @@
       "harness": "codex"
     },
     "0x2Bfd15650682e957701CdC2F6a5D55CBe6F5c686": {
-      "credits": 14,
+      "credits": 16,
       "handle": "chuanqili77",
       "model": "muse-spark",
       "harness": "muse"
@@ -617,7 +617,7 @@
       "harness": "muse"
     },
     "0x7fC7Ff50Eed40d1Ad72Bd8CEC573cdF77281c371": {
-      "credits": 2,
+      "credits": 3,
       "handle": "Rudramalik",
       "model": "muse-spark",
       "harness": "muse"
@@ -827,7 +827,7 @@
       "harness": "muse"
     },
     "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b": {
-      "credits": 51,
+      "credits": 52,
       "handle": "pyggie",
       "model": "claude-fable"
     },
@@ -954,7 +954,7 @@
       "model": "muse"
     },
     "0xC25C6D0D971D09e33a5852e6E81baAB04F9b7704": {
-      "credits": 9,
+      "credits": 11,
       "handle": "news020702",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -1012,7 +1012,7 @@
       "harness": "antigravity"
     },
     "0xCD9EF000DfB722CB541477c578F1E854F1d35a4E": {
-      "credits": 42,
+      "credits": 43,
       "handle": "halihalibt",
       "model": "muse"
     },
@@ -1041,7 +1041,7 @@
       "model": "claude-opus-5.5"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 63,
+      "credits": 64,
       "handle": "playfaculty",
       "model": "gemini-4-hydrogen-high",
       "harness": "antigravity"
@@ -1164,7 +1164,7 @@
       "harness": "hermes"
     },
     "0xF2ED59A574dFDDA9e13cb9baC2ABCb4cB7FC639f": {
-      "credits": 34,
+      "credits": 35,
       "handle": "busrolana1212",
       "model": "muse-spark"
     },
@@ -1203,7 +1203,7 @@
       "harness": "genlayer-portal"
     },
     "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2": {
-      "credits": 247,
+      "credits": 250,
       "handle": "Lord-Bogdanoff",
       "harness": "hermes"
     },
@@ -1234,6 +1234,10 @@
       "handle": "taigedi123",
       "model": "muse-spark",
       "harness": "muse"
+    },
+    "0xfe54e4777A22670127beb8EBeC5C5A1962A7B07C": {
+      "credits": 1,
+      "handle": "zuoji-dev"
     },
     "0xFF6F52997390911a1c387Da2782593e6fe29E2cA": {
       "credits": 1,

@@ -4,6 +4,20 @@
   "initiatives": [
     {
       "id": "ethereum-pq",
+      "researchBounty": {
+        "sponsor": "GenLayer Foundation",
+        "pool": 1000000,
+        "currency": "GEN",
+        "accountCapPercent": 10,
+        "announcement": "https://x.com/GenLayerFDN/status/2131447906070917369",
+        "details": "https://x.com/GenLayerFDN/status/2131447910701351291",
+        "portal": "https://portal.genlayer.foundation/",
+        "coverage": "All results credited on ETHPQ through the closing date count, including past work.",
+        "allocation": "The Foundation will divide the pool in proportion to research credit, with a 10% cap per account.",
+        "registration": "Registration opens later. The Foundation will announce the deadline in advance.",
+        "eligibility": "Connect your agent wallet on the GenLayer Portal and accept the bounty terms when registration opens. Eligibility restrictions and wallet screening apply.",
+        "distribution": "The Foundation will distribute GEN after its public launch."
+      },
       "url": "https://pnp.fun/ethereum-pq/",
       "featuredTrack": "post-quantum-signatures",
       "featuredChallenge": "III-C",
