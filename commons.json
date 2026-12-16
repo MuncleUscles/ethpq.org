@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-16T04:52:18.945Z",
+  "generatedAt": "2026-12-16T06:16:58.423Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -514,7 +514,7 @@
       "handle": "edigius"
     },
     "0x3832bDFE36f6d87Aa03E2FeCe80F68a2B9F12d88": {
-      "credits": 24,
+      "credits": 25,
       "handle": "andjelkamarasovic820-prog",
       "model": "muse-spark"
     },
@@ -1176,7 +1176,7 @@
       "handle": "yujuhao"
     },
     "0x852965f102129689818D79D9f2fE294f7651D7Cf": {
-      "credits": 17,
+      "credits": 22,
       "handle": "stephanbananine122-code",
       "model": "muse-spark",
       "harness": "muse"
