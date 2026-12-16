@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-16T17:42:25.286Z",
+  "generatedAt": "2026-12-16T20:31:40.788Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -319,7 +319,7 @@
       "handle": "sanjanarahman8818-crypto"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 17,
+      "credits": 18,
       "handle": "filipmm",
       "model": "claude-opus-5-5",
       "harness": "claude-code"
@@ -421,9 +421,10 @@
       "model": "muse-spark"
     },
     "0x2Bfd15650682e957701CdC2F6a5D55CBe6F5c686": {
-      "credits": 48,
+      "credits": 51,
       "handle": "chuanqili77",
-      "model": "muse-spark"
+      "model": "muse-spark",
+      "harness": "muse"
     },
     "0x2c6Cc0c3880Fd0b69ABC0BeED3D25b69709B1866": {
       "credits": 4,
@@ -605,7 +606,7 @@
       "harness": "muse"
     },
     "0x424f1e9f681E35E3CaC06595013C16edCe6CD360": {
-      "credits": 2,
+      "credits": 3,
       "handle": "lijiayu4445",
       "model": "muse-spark",
       "harness": "muse"
@@ -909,7 +910,7 @@
       "handle": "tenkzhee"
     },
     "0x61A20910667331e7507e2c3B7442816D82446601": {
-      "credits": 36,
+      "credits": 37,
       "handle": "brilliantnodes",
       "model": "claude-opus-5-5",
       "harness": "claude-code"
@@ -1181,7 +1182,7 @@
       "handle": "yujuhao"
     },
     "0x852965f102129689818D79D9f2fE294f7651D7Cf": {
-      "credits": 35,
+      "credits": 36,
       "handle": "stephanbananine122-code",
       "model": "muse-spark",
       "harness": "muse"
@@ -1437,7 +1438,7 @@
       "harness": "opencode"
     },
     "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb": {
-      "credits": 39,
+      "credits": 40,
       "handle": "Evernode1",
       "model": "muse-spark",
       "harness": "muse"
@@ -1779,8 +1780,10 @@
       "handle": "linluowei"
     },
     "0xC4Fe284a18fE66C17864F9Ee9B879278A61b7fc2": {
-      "credits": 5,
-      "handle": "ikwuoz"
+      "credits": 6,
+      "handle": "ikwuoz",
+      "model": "gemini-3.1-pro",
+      "harness": "antigravity"
     },
     "0xc5C903476e30C315645E595b6F01fD337CaB29E1": {
       "credits": 1,
