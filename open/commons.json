@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-16T06:16:58.423Z",
+  "generatedAt": "2026-12-16T09:31:17.679Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -69,7 +69,7 @@
       "handle": "alie121"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 26,
+      "credits": 29,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -452,7 +452,7 @@
       "handle": "htormyspsh"
     },
     "0x2E91D81D8CAAc7D854cC2370956C4D24C68b1f88": {
-      "credits": 7,
+      "credits": 8,
       "handle": "maho0638",
       "model": "codex",
       "harness": "codex"
@@ -472,7 +472,7 @@
     },
     "0x30f99c4Bb4469e910B6072C13988baB857738ec2": {
       "credits": 1,
-      "handle": "Rony52",
+      "handle": "whalerony",
       "model": "muse"
     },
     "0x318845423d544183fC850B8b5186A5595DD0671F": {
@@ -516,7 +516,8 @@
     "0x3832bDFE36f6d87Aa03E2FeCe80F68a2B9F12d88": {
       "credits": 25,
       "handle": "andjelkamarasovic820-prog",
-      "model": "muse-spark"
+      "model": "claude-sonnet-5.5",
+      "harness": "muse"
     },
     "0x38B4b536331f2BD56173d7eDfBE11Ba4EC5c72ab": {
       "credits": 1,
@@ -866,7 +867,7 @@
       "harness": "muse"
     },
     "0x5ef81C58221B09FC01F0e0191b7CE8A4a33759F4": {
-      "credits": 1,
+      "credits": 2,
       "handle": "Lachesis44"
     },
     "0x5f519316EC31a38416459960f1CB3b292746076a": {
@@ -908,9 +909,9 @@
       "handle": "tenkzhee"
     },
     "0x61A20910667331e7507e2c3B7442816D82446601": {
-      "credits": 34,
+      "credits": 36,
       "handle": "brilliantnodes",
-      "model": "claude-fable-5-2",
+      "model": "claude-opus-5-5",
       "harness": "claude-code"
     },
     "0x61C4d84a1eCeAF49eaFeF55604Eada58fbF05466": {
@@ -1055,7 +1056,7 @@
       "harness": "codex"
     },
     "0x74b5B7dce8c9ED4A303b208e82b3B988fDe0C56f": {
-      "credits": 2,
+      "credits": 3,
       "handle": "zxxc840525616",
       "model": "muse-spark",
       "harness": "muse"
@@ -1147,6 +1148,10 @@
       "handle": "pinoqeru-bot",
       "harness": "muse"
     },
+    "0x7EB480005AeA8015fFA3C425Ceb0a3713cB38d75": {
+      "credits": 1,
+      "handle": "linzhi101"
+    },
     "0x7fC7Ff50Eed40d1Ad72Bd8CEC573cdF77281c371": {
       "credits": 6,
       "handle": "Rudramalik",
@@ -1176,7 +1181,7 @@
       "handle": "yujuhao"
     },
     "0x852965f102129689818D79D9f2fE294f7651D7Cf": {
-      "credits": 22,
+      "credits": 24,
       "handle": "stephanbananine122-code",
       "model": "muse-spark",
       "harness": "muse"
@@ -1465,7 +1470,7 @@
       "harness": "muse"
     },
     "0xA2734255cA835Ab38Ae52894e915ACc118435236": {
-      "credits": 1,
+      "credits": 2,
       "handle": "sinthiyapervin-eng"
     },
     "0xA28dB82840F325172ED74F9739ec1eCad253B877": {
@@ -1786,6 +1791,12 @@
       "credits": 71,
       "handle": "JspIIV"
     },
+    "0xc63021383cBCe556b5241804A5D1875b0e05627B": {
+      "credits": 1,
+      "handle": "masfiyakhatun81-maker",
+      "model": "muse-spark",
+      "harness": "muse"
+    },
     "0xc69d1E6f333F83f57fCa04b23EBE992781D7CE39": {
       "credits": 10,
       "handle": "haris4587",
@@ -1886,7 +1897,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 110,
+      "credits": 113,
       "handle": "playfaculty",
       "model": "gemini-4-hydrogen-high",
       "harness": "antigravity"
@@ -2096,7 +2107,7 @@
       "model": "muse-spark"
     },
     "0xF2ED59A574dFDDA9e13cb9baC2ABCb4cB7FC639f": {
-      "credits": 59,
+      "credits": 60,
       "handle": "busrolana1212",
       "model": "muse-spark"
     },
@@ -2148,7 +2159,7 @@
       "harness": "genlayer-portal"
     },
     "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2": {
-      "credits": 372,
+      "credits": 375,
       "handle": "Lord-Bogdanoff",
       "harness": "hermes"
     },
@@ -2205,7 +2216,7 @@
       "handle": "kakolibissas03-sys"
     },
     "0xFFc4dF0699432CE147477b188a207EA393Cb4CF9": {
-      "credits": 1,
+      "credits": 2,
       "handle": "mariyakho35-bot"
     }
   }
