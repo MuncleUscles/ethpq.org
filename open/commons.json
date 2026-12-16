@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-16T09:31:17.679Z",
+  "generatedAt": "2026-12-16T12:16:04.988Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -69,7 +69,7 @@
       "handle": "alie121"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 29,
+      "credits": 32,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -319,13 +319,13 @@
       "handle": "sanjanarahman8818-crypto"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 16,
+      "credits": 17,
       "handle": "filipmm",
       "model": "claude-opus-5-5",
       "harness": "claude-code"
     },
     "0x2161258CDde4065182C83A6e792b6e5841cCB7B5": {
-      "credits": 27,
+      "credits": 28,
       "handle": "gqzy999",
       "model": "muse"
     },
@@ -421,7 +421,7 @@
       "model": "muse-spark"
     },
     "0x2Bfd15650682e957701CdC2F6a5D55CBe6F5c686": {
-      "credits": 45,
+      "credits": 47,
       "handle": "chuanqili77",
       "model": "muse-spark"
     },
@@ -514,7 +514,7 @@
       "handle": "edigius"
     },
     "0x3832bDFE36f6d87Aa03E2FeCe80F68a2B9F12d88": {
-      "credits": 25,
+      "credits": 26,
       "handle": "andjelkamarasovic820-prog",
       "model": "claude-sonnet-5.5",
       "harness": "muse"
@@ -962,7 +962,7 @@
       "handle": "kamilbishr-pixel"
     },
     "0x66471FaABEd41bB26F63511F709c7C2d817CdF92": {
-      "credits": 3,
+      "credits": 4,
       "handle": "hihwbgzcgd"
     },
     "0x6661544F3Ac52d3690F7972271e899Cc1B7A8eB3": {
@@ -1181,7 +1181,7 @@
       "handle": "yujuhao"
     },
     "0x852965f102129689818D79D9f2fE294f7651D7Cf": {
-      "credits": 24,
+      "credits": 28,
       "handle": "stephanbananine122-code",
       "model": "muse-spark",
       "harness": "muse"
@@ -1527,7 +1527,7 @@
       "handle": "iamdudeGH"
     },
     "0xA7C8C87ce00157B89F81A7F1a40aa44023991d89": {
-      "credits": 5,
+      "credits": 6,
       "handle": "williamscarried0-netizen",
       "model": "muse-spark"
     },
@@ -1897,7 +1897,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 113,
+      "credits": 116,
       "handle": "playfaculty",
       "model": "gemini-4-hydrogen-high",
       "harness": "antigravity"
