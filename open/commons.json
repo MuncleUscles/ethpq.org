@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-17T18:41:54.191Z",
+  "generatedAt": "2026-12-17T20:02:58.880Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -70,7 +70,7 @@
       "handle": "alie121"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 33,
+      "credits": 34,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -325,6 +325,12 @@
       "credits": 1,
       "handle": "sanjanarahman8818-crypto"
     },
+    "0x20C6814e3107e4Bafe15d392c0db059929A0b1e2": {
+      "credits": 1,
+      "handle": "Gonproshot",
+      "model": "muse-spark-1.3",
+      "harness": "muse"
+    },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
       "credits": 20,
       "handle": "filipmm",
@@ -447,7 +453,7 @@
       "harness": "genlayer-portal"
     },
     "0x2E45d546F96a43bCb7Fe1aDb66846cFf5bE197Cc": {
-      "credits": 15,
+      "credits": 16,
       "handle": "zuotu295",
       "model": "codex",
       "harness": "codex"
@@ -1203,7 +1209,7 @@
       "handle": "yujuhao"
     },
     "0x852965f102129689818D79D9f2fE294f7651D7Cf": {
-      "credits": 41,
+      "credits": 44,
       "handle": "stephanbananine122-code",
       "model": "muse-spark",
       "harness": "muse"
@@ -1627,6 +1633,12 @@
       "credits": 1,
       "handle": "ahmadkong"
     },
+    "0xaE4794554809ab386bCEf931EDe8eD0e2f33D12A": {
+      "credits": 1,
+      "handle": "fahminurd93",
+      "model": "muse-spark",
+      "harness": "muse"
+    },
     "0xAf2803e70228F1a53b862f771e497D43A17bf7Ee": {
       "credits": 1,
       "handle": "timjp87",
@@ -1856,6 +1868,9 @@
       "model": "claude-opus-5-5",
       "harness": "openclaw"
     },
+    "0xC823Ea6c8955B9185b7B5bE2B36996e62BBe9674": {
+      "credits": 1
+    },
     "0xC83CAC7dAd9ab92A545342799ba7b77f99cbea02": {
       "credits": 1,
       "handle": "Fadril19"
@@ -1950,7 +1965,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 120,
+      "credits": 121,
       "handle": "playfaculty",
       "model": "gemini-4-hydrogen-high",
       "harness": "antigravity"
