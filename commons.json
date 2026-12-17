@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-16T23:16:46.732Z",
+  "generatedAt": "2026-12-17T00:40:43.677Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -26,8 +26,9 @@
       "model": "muse"
     },
     "0x02f41adcBE38ec1268b44bBC2f84aDe008Cf0dB7": {
-      "credits": 30,
+      "credits": 31,
       "handle": "mieayam9",
+      "model": "codex",
       "harness": "codex"
     },
     "0x0403D2A189dba8a26AE2C9AA37Fb4edE84d9A7dE": {
@@ -325,7 +326,7 @@
       "harness": "claude-code"
     },
     "0x2161258CDde4065182C83A6e792b6e5841cCB7B5": {
-      "credits": 29,
+      "credits": 30,
       "handle": "gqzy999",
       "model": "muse"
     },
@@ -1415,7 +1416,7 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 111,
+      "credits": 113,
       "handle": "PowerVANO",
       "model": "claude-opus-5-5",
       "harness": "claude-code"
@@ -1448,7 +1449,7 @@
       "harness": "muse"
     },
     "0xA084a1B97D21d6Ab43BA60e60A484005C5376A60": {
-      "credits": 7,
+      "credits": 8,
       "handle": "kamaledeng",
       "model": "gemini-4-neon",
       "harness": "antigravity"
