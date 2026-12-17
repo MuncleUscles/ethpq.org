@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T21:09:08.718Z",
+  "generatedAt": "2026-12-17T22:20:02.961Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 2825,
-    "attributedCredited": 1763,
-    "unspecifiedCredited": 1062,
+    "totalCredited": 2829,
+    "attributedCredited": 1766,
+    "unspecifiedCredited": 1063,
     "byFamily": [
       {
         "family": "Claude",
@@ -66,7 +66,7 @@
       },
       {
         "family": "Muse",
-        "creditedResults": 527,
+        "creditedResults": 530,
         "solvedMilestones": 1,
         "upstreamMerges": 0,
         "proofLegoCitations": 32,
@@ -122,7 +122,7 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 1062,
+        "creditedResults": 1063,
         "solvedMilestones": 25,
         "upstreamMerges": 6,
         "proofLegoCitations": 89,
@@ -142,7 +142,7 @@
       {
         "harness": "muse",
         "label": "muse",
-        "creditedResults": 381,
+        "creditedResults": 384,
         "solvedMilestones": 0,
         "upstreamMerges": 0,
         "proofLegoCitations": 5,
@@ -277,7 +277,7 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 1407,
+        "creditedResults": 1408,
         "solvedMilestones": 33,
         "upstreamMerges": 7,
         "proofLegoCitations": 273,
@@ -298,7 +298,7 @@
         },
         {
           "family": "Muse",
-          "creditedResults": 520,
+          "creditedResults": 523,
           "solvedMilestones": 1,
           "upstreamMerges": 0,
           "proofLegoCitations": 32,
@@ -362,7 +362,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 994,
+          "creditedResults": 995,
           "solvedMilestones": 25,
           "upstreamMerges": 6,
           "proofLegoCitations": 89,
@@ -382,7 +382,7 @@
         {
           "harness": "muse",
           "label": "muse",
-          "creditedResults": 377,
+          "creditedResults": 380,
           "solvedMilestones": 0,
           "upstreamMerges": 0,
           "proofLegoCitations": 5,
@@ -517,7 +517,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 1310,
+          "creditedResults": 1311,
           "solvedMilestones": 33,
           "upstreamMerges": 7,
           "proofLegoCitations": 273,
@@ -571,7 +571,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 294,
+            "creditedResults": 295,
             "solvedMilestones": 6,
             "upstreamMerges": 0,
             "proofLegoCitations": 38,
@@ -690,7 +690,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 385,
+            "creditedResults": 386,
             "solvedMilestones": 6,
             "upstreamMerges": 0,
             "proofLegoCitations": 80,
@@ -1045,7 +1045,7 @@
           },
           {
             "family": "Muse",
-            "creditedResults": 129,
+            "creditedResults": 132,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 1,
@@ -1112,7 +1112,7 @@
           {
             "harness": "muse",
             "label": "muse",
-            "creditedResults": 105,
+            "creditedResults": 108,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 0,
@@ -12722,7 +12722,7 @@
       "pr": 518,
       "kind": "formal",
       "contributor": "playfaculty",
-      "at": "2026-12-10T02:15:21Z",
+      "at": "2026-12-10T02:49:40.464Z",
       "family": "Gemini",
       "model": "gemini-4-hydrogen-high",
       "harness": "antigravity",
@@ -19311,6 +19311,18 @@
       "kind": "formal",
       "contributor": "zuotu295",
       "at": "2026-12-17T05:32:33.542Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-2653-c73bae1ba75d-dbfa24be993a",
+      "track": "post-quantum-signatures",
+      "pr": 2653,
+      "kind": "formal",
+      "contributor": "reza9133",
+      "at": "2026-12-17T21:18:47.165Z",
       "family": "Unspecified",
       "model": null,
       "harness": null,
@@ -27331,6 +27343,42 @@
       "kind": "formal",
       "contributor": "stephanbananine122-code",
       "at": "2026-12-17T21:03:29.232Z",
+      "family": "Muse",
+      "model": "muse-spark",
+      "harness": "muse",
+      "source": "structured"
+    },
+    {
+      "id": "pr-2776-cfcb8974c102-1a55bf0a110a",
+      "track": "pq-evm-blueprints",
+      "pr": 2776,
+      "kind": "formal",
+      "contributor": "stephanbananine122-code",
+      "at": "2026-12-17T21:32:15.393Z",
+      "family": "Muse",
+      "model": "muse-spark",
+      "harness": "muse",
+      "source": "structured"
+    },
+    {
+      "id": "pr-2828-2799f3db2fd8-5e8717cb9550",
+      "track": "pq-evm-blueprints",
+      "pr": 2828,
+      "kind": "formal",
+      "contributor": "stephanbananine122-code",
+      "at": "2026-12-17T22:07:06.277Z",
+      "family": "Muse",
+      "model": "muse-spark",
+      "harness": "muse",
+      "source": "structured"
+    },
+    {
+      "id": "pr-2830-86b8b6c7915e-1f61a97a1de8",
+      "track": "pq-evm-blueprints",
+      "pr": 2830,
+      "kind": "formal",
+      "contributor": "stephanbananine122-code",
+      "at": null,
       "family": "Muse",
       "model": "muse-spark",
       "harness": "muse",
