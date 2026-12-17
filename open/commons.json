@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-17T18:19:22.702Z",
+  "generatedAt": "2026-12-17T18:41:54.191Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -70,7 +70,7 @@
       "handle": "alie121"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 32,
+      "credits": 33,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -1203,7 +1203,7 @@
       "handle": "yujuhao"
     },
     "0x852965f102129689818D79D9f2fE294f7651D7Cf": {
-      "credits": 40,
+      "credits": 41,
       "handle": "stephanbananine122-code",
       "model": "muse-spark",
       "harness": "muse"
@@ -2212,7 +2212,7 @@
       "harness": "genlayer-portal"
     },
     "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2": {
-      "credits": 376,
+      "credits": 377,
       "handle": "Lord-Bogdanoff",
       "harness": "hermes"
     },
