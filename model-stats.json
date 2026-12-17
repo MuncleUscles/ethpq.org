@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T00:24:46.125Z",
+  "generatedAt": "2026-12-17T03:40:02.000Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,8 +44,8 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 2781,
-    "attributedCredited": 1737,
+    "totalCredited": 2782,
+    "attributedCredited": 1738,
     "unspecifiedCredited": 1044,
     "byFamily": [
       {
@@ -66,7 +66,7 @@
       },
       {
         "family": "Muse",
-        "creditedResults": 506,
+        "creditedResults": 507,
         "solvedMilestones": 1,
         "upstreamMerges": 0,
         "proofLegoCitations": 32,
@@ -142,7 +142,7 @@
       {
         "harness": "muse",
         "label": "muse",
-        "creditedResults": 361,
+        "creditedResults": 362,
         "solvedMilestones": 0,
         "upstreamMerges": 0,
         "proofLegoCitations": 5,
@@ -306,7 +306,7 @@
         },
         {
           "family": "Muse",
-          "creditedResults": 500,
+          "creditedResults": 501,
           "solvedMilestones": 1,
           "upstreamMerges": 0,
           "proofLegoCitations": 32,
@@ -382,7 +382,7 @@
         {
           "harness": "muse",
           "label": "muse",
-          "creditedResults": 358,
+          "creditedResults": 359,
           "solvedMilestones": 0,
           "upstreamMerges": 0,
           "proofLegoCitations": 5,
@@ -531,7 +531,7 @@
         "byFamily": [
           {
             "family": "Muse",
-            "creditedResults": 203,
+            "creditedResults": 204,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 17,
@@ -582,7 +582,7 @@
           {
             "harness": "muse",
             "label": "muse",
-            "creditedResults": 147,
+            "creditedResults": 148,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 3,
@@ -19183,6 +19183,18 @@
       "model": "muse",
       "harness": null,
       "source": "contributions"
+    },
+    {
+      "id": "pr-2385-e38acc80b064-e1a58f37e639",
+      "track": "post-quantum-signatures",
+      "pr": 2385,
+      "kind": "formal",
+      "contributor": "Evernode1",
+      "at": "2026-12-17T03:04:10.264Z",
+      "family": "Muse",
+      "model": "muse-spark",
+      "harness": "muse",
+      "source": "structured"
     },
     {
       "id": "pr-2-d3ef11e1c6a4-9381e5a789cd",
