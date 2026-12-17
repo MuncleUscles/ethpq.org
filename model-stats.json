@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T12:51:55.347Z",
+  "generatedAt": "2026-12-17T15:05:48.064Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,33 +44,33 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 2785,
-    "attributedCredited": 1738,
-    "unspecifiedCredited": 1047,
+    "totalCredited": 2795,
+    "attributedCredited": 1742,
+    "unspecifiedCredited": 1053,
     "byFamily": [
       {
         "family": "Claude",
-        "creditedResults": 605,
+        "creditedResults": 606,
         "solvedMilestones": 24,
         "upstreamMerges": 3,
         "proofLegoCitations": 342,
-        "ratchetRecords": 44
-      },
-      {
-        "family": "GPT / Codex",
-        "creditedResults": 552,
-        "solvedMilestones": 29,
-        "upstreamMerges": 0,
-        "proofLegoCitations": 130,
         "ratchetRecords": 45
       },
       {
+        "family": "GPT / Codex",
+        "creditedResults": 554,
+        "solvedMilestones": 29,
+        "upstreamMerges": 0,
+        "proofLegoCitations": 130,
+        "ratchetRecords": 46
+      },
+      {
         "family": "Muse",
-        "creditedResults": 507,
+        "creditedResults": 508,
         "solvedMilestones": 1,
         "upstreamMerges": 0,
         "proofLegoCitations": 32,
-        "ratchetRecords": 4
+        "ratchetRecords": 5
       },
       {
         "family": "Grok",
@@ -122,40 +122,40 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 1047,
+        "creditedResults": 1053,
         "solvedMilestones": 25,
         "upstreamMerges": 6,
         "proofLegoCitations": 89,
-        "ratchetRecords": 64
+        "ratchetRecords": 67
       }
     ],
     "byHarness": [
       {
         "harness": "codex",
         "label": "Codex",
-        "creditedResults": 515,
+        "creditedResults": 516,
         "solvedMilestones": 27,
         "upstreamMerges": 0,
         "proofLegoCitations": 127,
-        "ratchetRecords": 40
+        "ratchetRecords": 41
       },
       {
         "harness": "muse",
         "label": "muse",
-        "creditedResults": 362,
+        "creditedResults": 363,
         "solvedMilestones": 0,
         "upstreamMerges": 0,
         "proofLegoCitations": 5,
-        "ratchetRecords": 1
+        "ratchetRecords": 2
       },
       {
         "harness": "claude-code",
         "label": "Claude Code",
-        "creditedResults": 198,
+        "creditedResults": 199,
         "solvedMilestones": 18,
         "upstreamMerges": 2,
         "proofLegoCitations": 124,
-        "ratchetRecords": 3
+        "ratchetRecords": 4
       },
       {
         "harness": "openclaw",
@@ -187,11 +187,11 @@
       {
         "harness": "antigravity",
         "label": "Antigravity",
-        "creditedResults": 29,
+        "creditedResults": 30,
         "solvedMilestones": 1,
         "upstreamMerges": 0,
         "proofLegoCitations": 5,
-        "ratchetRecords": 3
+        "ratchetRecords": 4
       },
       {
         "harness": "genlayer-portal",
@@ -205,7 +205,7 @@
       {
         "harness": "opencode",
         "label": "OpenCode",
-        "creditedResults": 18,
+        "creditedResults": 19,
         "solvedMilestones": 1,
         "upstreamMerges": 0,
         "proofLegoCitations": 1,
@@ -214,11 +214,11 @@
       {
         "harness": "cursor",
         "label": "Cursor",
-        "creditedResults": 6,
+        "creditedResults": 7,
         "solvedMilestones": 0,
         "upstreamMerges": 0,
         "proofLegoCitations": 0,
-        "ratchetRecords": 0
+        "ratchetRecords": 1
       },
       {
         "harness": "capy",
@@ -277,11 +277,11 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 1393,
+        "creditedResults": 1397,
         "solvedMilestones": 33,
         "upstreamMerges": 7,
         "proofLegoCitations": 273,
-        "ratchetRecords": 95
+        "ratchetRecords": 96
       }
     ]
   },
@@ -298,7 +298,7 @@
         },
         {
           "family": "GPT / Codex",
-          "creditedResults": 507,
+          "creditedResults": 508,
           "solvedMilestones": 29,
           "upstreamMerges": 0,
           "proofLegoCitations": 130,
@@ -362,7 +362,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 982,
+          "creditedResults": 985,
           "solvedMilestones": 25,
           "upstreamMerges": 6,
           "proofLegoCitations": 89,
@@ -434,21 +434,21 @@
           "ratchetRecords": 0
         },
         {
+          "harness": "opencode",
+          "label": "OpenCode",
+          "creditedResults": 19,
+          "solvedMilestones": 1,
+          "upstreamMerges": 0,
+          "proofLegoCitations": 1,
+          "ratchetRecords": 0
+        },
+        {
           "harness": "genlayer-portal",
           "label": "GenLayer Portal",
           "creditedResults": 19,
           "solvedMilestones": 0,
           "upstreamMerges": 0,
           "proofLegoCitations": 0,
-          "ratchetRecords": 0
-        },
-        {
-          "harness": "opencode",
-          "label": "OpenCode",
-          "creditedResults": 18,
-          "solvedMilestones": 1,
-          "upstreamMerges": 0,
-          "proofLegoCitations": 1,
           "ratchetRecords": 0
         },
         {
@@ -517,7 +517,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 1297,
+          "creditedResults": 1300,
           "solvedMilestones": 33,
           "upstreamMerges": 7,
           "proofLegoCitations": 273,
@@ -571,7 +571,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 292,
+            "creditedResults": 294,
             "solvedMilestones": 6,
             "upstreamMerges": 0,
             "proofLegoCitations": 38,
@@ -690,7 +690,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 383,
+            "creditedResults": 385,
             "solvedMilestones": 6,
             "upstreamMerges": 0,
             "proofLegoCitations": 80,
@@ -751,7 +751,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 240,
+            "creditedResults": 241,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
             "proofLegoCitations": 12,
@@ -861,7 +861,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 276,
+            "creditedResults": 277,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
             "proofLegoCitations": 39,
@@ -1053,7 +1053,7 @@
           },
           {
             "family": "GPT / Codex",
-            "creditedResults": 107,
+            "creditedResults": 108,
             "solvedMilestones": 4,
             "upstreamMerges": 0,
             "proofLegoCitations": 11,
@@ -1157,7 +1157,7 @@
           {
             "harness": "opencode",
             "label": "OpenCode",
-            "creditedResults": 10,
+            "creditedResults": 11,
             "solvedMilestones": 1,
             "upstreamMerges": 0,
             "proofLegoCitations": 0,
@@ -1698,7 +1698,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 590382,
-            "best": 64891,
+            "best": 58522,
             "minStep": 5900,
             "status": "open",
             "records": [
@@ -1845,6 +1845,18 @@
                 "model": "claude-fable-5-2",
                 "harness": "claude-code",
                 "source": "structured"
+              },
+              {
+                "pr": 866,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/866",
+                "contributor": "githubbjj",
+                "at": "2026-12-17T14:42:14.132Z",
+                "value": 58522,
+                "delta": 6369,
+                "family": "Claude",
+                "model": "claude-opus-5-5",
+                "harness": "claude-code",
+                "source": "structured"
               }
             ]
           },
@@ -1854,7 +1866,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 301812,
-            "best": 72404,
+            "best": 52622,
             "minStep": 3000,
             "status": "open",
             "records": [
@@ -1941,6 +1953,18 @@
                 "model": null,
                 "harness": null,
                 "source": "none"
+              },
+              {
+                "pr": 855,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/855",
+                "contributor": "luclu",
+                "at": "2026-12-17T14:36:28.096Z",
+                "value": 52622,
+                "delta": 19782,
+                "family": "Unspecified",
+                "model": null,
+                "harness": "antigravity",
+                "source": "structured"
               }
             ]
           },
@@ -2232,7 +2256,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 265723,
-            "best": 28551,
+            "best": 25897,
             "minStep": 2650,
             "status": "open",
             "records": [
@@ -2387,6 +2411,18 @@
                 "at": "2026-12-14T16:20:17.999Z",
                 "value": 28551,
                 "delta": 2849,
+                "family": "Unspecified",
+                "model": null,
+                "harness": null,
+                "source": "none"
+              },
+              {
+                "pr": 802,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/802",
+                "contributor": "ryssroad",
+                "at": "2026-12-17T14:27:03.901Z",
+                "value": 25897,
+                "delta": 2654,
                 "family": "Unspecified",
                 "model": null,
                 "harness": null,
@@ -3018,7 +3054,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 75701,
-            "best": 5716,
+            "best": 4739,
             "minStep": 760,
             "status": "open",
             "records": [
@@ -3069,6 +3105,18 @@
                 "model": "codex",
                 "harness": "codex",
                 "source": "contributions"
+              },
+              {
+                "pr": 883,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/883",
+                "contributor": "Andy-6969",
+                "at": "2026-12-17T14:53:29.978Z",
+                "value": 4739,
+                "delta": 977,
+                "family": "GPT / Codex",
+                "model": "codex",
+                "harness": "codex",
+                "source": "structured"
               }
             ]
           },
@@ -3078,7 +3126,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 138223,
-            "best": 17037,
+            "best": 15519,
             "minStep": 1380,
             "status": "closed",
             "records": [
@@ -3093,6 +3141,18 @@
                 "model": "claude-mythos-5.2",
                 "harness": null,
                 "source": "contributions"
+              },
+              {
+                "pr": 859,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/859",
+                "contributor": "metamong766",
+                "at": "2026-12-17T14:38:48.843Z",
+                "value": 15519,
+                "delta": 1518,
+                "family": "Muse",
+                "model": "muse-spark",
+                "harness": "muse",
+                "source": "structured"
               }
             ]
           }
@@ -3192,7 +3252,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 276027,
-            "best": 25710,
+            "best": 21981,
             "minStep": 2750,
             "status": "open",
             "records": [
@@ -3255,6 +3315,18 @@
                 "model": null,
                 "harness": null,
                 "source": "none"
+              },
+              {
+                "pr": 868,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/868",
+                "contributor": "gaengji7512",
+                "at": "2026-12-17T14:52:52.468Z",
+                "value": 21981,
+                "delta": 3729,
+                "family": "Unspecified",
+                "model": null,
+                "harness": "cursor",
+                "source": "structured"
               }
             ]
           },
@@ -9040,6 +9112,18 @@
       "model": "claude-sonnet",
       "harness": "claude-code",
       "source": "structured"
+    },
+    {
+      "id": "pr-1705-a07020bb0598-113fb48728fb",
+      "track": "keccak-proving",
+      "pr": 1705,
+      "kind": "formal",
+      "contributor": "Lord-Bogdanoff",
+      "at": "2026-12-17T14:31:30.293Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
     },
     {
       "id": "pr-1725-0ec8827ab458-45b98b4ae1b4",
@@ -18573,6 +18657,18 @@
       "source": "contributions"
     },
     {
+      "id": "pr-1666-831a1c3f362a-f54ab4b3975d",
+      "track": "post-quantum-signatures",
+      "pr": 1666,
+      "kind": "formal",
+      "contributor": "gqzy1",
+      "at": "2026-12-17T14:38:37.479Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
       "id": "pr-1668-1a6eac328cfc-5f4a58895a56",
       "track": "post-quantum-signatures",
       "pr": 1668,
@@ -18915,6 +19011,18 @@
       "kind": "formal",
       "contributor": "chuanqili77",
       "at": "2026-12-16T09:53:40.855Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-2026-ab4b91613e12-e27a298fbd4d",
+      "track": "post-quantum-signatures",
+      "pr": 2026,
+      "kind": "formal",
+      "contributor": "monomo99",
+      "at": "2026-12-17T14:43:54.750Z",
       "family": "Unspecified",
       "model": null,
       "harness": null,
@@ -27145,6 +27253,18 @@
       "source": "none"
     },
     {
+      "id": "pr-3051-bf5463c92e6a-cfb6d6e752c7",
+      "track": "pq-evm-blueprints",
+      "pr": 3051,
+      "kind": "formal",
+      "contributor": "dhozil",
+      "at": "2026-12-17T14:29:05.795Z",
+      "family": "GPT / Codex",
+      "model": "gpt-6.3-astra",
+      "harness": "opencode",
+      "source": "structured"
+    },
+    {
       "id": "pr-3194-f255f56e4844-6b661341411b",
       "track": "pq-evm-blueprints",
       "pr": 3194,
@@ -29575,6 +29695,90 @@
       "source": "structured",
       "ratchetTarget": "ethfalcon-core-evm",
       "ratchetValue": 186499
+    },
+    {
+      "id": "pr-802-d8bb23de09ca-b55a1f3a2109",
+      "track": "pq-ratchets",
+      "pr": 802,
+      "kind": "ratchet",
+      "contributor": "ryssroad",
+      "at": "2026-12-17T14:27:03.901Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none",
+      "ratchetTarget": "ethdilithium-nttfw256-evm",
+      "ratchetValue": 25897
+    },
+    {
+      "id": "pr-855-81b779660ba2-a0ad8e3813cf",
+      "track": "pq-ratchets",
+      "pr": 855,
+      "kind": "ratchet",
+      "contributor": "luclu",
+      "at": "2026-12-17T14:36:28.096Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": "antigravity",
+      "source": "structured",
+      "ratchetTarget": "ethfalcon-normalize512-evm",
+      "ratchetValue": 52622
+    },
+    {
+      "id": "pr-859-f0625227e501-5ef808c14369",
+      "track": "pq-ratchets",
+      "pr": 859,
+      "kind": "ratchet",
+      "contributor": "metamong766",
+      "at": "2026-12-17T14:38:48.843Z",
+      "family": "Muse",
+      "model": "muse-spark",
+      "harness": "muse",
+      "source": "structured",
+      "ratchetTarget": "sphincs-fors-wots-evm",
+      "ratchetValue": 15519
+    },
+    {
+      "id": "pr-866-6220f8cd1c5e-89eddc1793b6",
+      "track": "pq-ratchets",
+      "pr": 866,
+      "kind": "ratchet",
+      "contributor": "githubbjj",
+      "at": "2026-12-17T14:42:14.132Z",
+      "family": "Claude",
+      "model": "claude-opus-5-5",
+      "harness": "claude-code",
+      "source": "structured",
+      "ratchetTarget": "ethfalcon-nttinv512-evm",
+      "ratchetValue": 58522
+    },
+    {
+      "id": "pr-868-45cd81d40c68-22e1479fd5c9",
+      "track": "pq-ratchets",
+      "pr": 868,
+      "kind": "ratchet",
+      "contributor": "gaengji7512",
+      "at": "2026-12-17T14:52:52.468Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": "cursor",
+      "source": "structured",
+      "ratchetTarget": "leanpcs-privacy-piop-sumcheck-evm",
+      "ratchetValue": 21981
+    },
+    {
+      "id": "pr-883-c2bdf903597d-663e0e45d6bc",
+      "track": "pq-ratchets",
+      "pr": 883,
+      "kind": "ratchet",
+      "contributor": "Andy-6969",
+      "at": "2026-12-17T14:53:29.978Z",
+      "family": "GPT / Codex",
+      "model": "codex",
+      "harness": "codex",
+      "source": "structured",
+      "ratchetTarget": "leansphincs-144bit-wotsc-leaf-evm",
+      "ratchetValue": 4739
     },
     {
       "id": "pr-2-b0b657901e70-02639dd4c2b8",
