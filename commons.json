@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-17T20:02:58.880Z",
+  "generatedAt": "2026-12-17T21:24:17.156Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -1124,7 +1124,7 @@
       "harness": "muse"
     },
     "0x7b1EB8533B6a8a2FaE101a782C13984BD9cE4d75": {
-      "credits": 50,
+      "credits": 51,
       "handle": "gqzy1",
       "model": "muse-spark",
       "harness": "muse"
@@ -1209,7 +1209,7 @@
       "handle": "yujuhao"
     },
     "0x852965f102129689818D79D9f2fE294f7651D7Cf": {
-      "credits": 44,
+      "credits": 47,
       "handle": "stephanbananine122-code",
       "model": "muse-spark",
       "harness": "muse"
@@ -1475,7 +1475,7 @@
       "harness": "muse"
     },
     "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb": {
-      "credits": 41,
+      "credits": 42,
       "handle": "Evernode1",
       "model": "muse-spark",
       "harness": "muse"
