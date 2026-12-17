@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T03:40:02.000Z",
+  "generatedAt": "2026-12-17T06:25:33.126Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 2782,
+    "totalCredited": 2785,
     "attributedCredited": 1738,
-    "unspecifiedCredited": 1044,
+    "unspecifiedCredited": 1047,
     "byFamily": [
       {
         "family": "Claude",
@@ -122,7 +122,7 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 1044,
+        "creditedResults": 1047,
         "solvedMilestones": 25,
         "upstreamMerges": 6,
         "proofLegoCitations": 89,
@@ -277,7 +277,7 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 1390,
+        "creditedResults": 1393,
         "solvedMilestones": 33,
         "upstreamMerges": 7,
         "proofLegoCitations": 273,
@@ -362,7 +362,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 979,
+          "creditedResults": 982,
           "solvedMilestones": 25,
           "upstreamMerges": 6,
           "proofLegoCitations": 89,
@@ -517,7 +517,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 1294,
+          "creditedResults": 1297,
           "solvedMilestones": 33,
           "upstreamMerges": 7,
           "proofLegoCitations": 273,
@@ -571,7 +571,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 291,
+            "creditedResults": 292,
             "solvedMilestones": 6,
             "upstreamMerges": 0,
             "proofLegoCitations": 38,
@@ -690,7 +690,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 382,
+            "creditedResults": 383,
             "solvedMilestones": 6,
             "upstreamMerges": 0,
             "proofLegoCitations": 80,
@@ -1101,7 +1101,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 215,
+            "creditedResults": 217,
             "solvedMilestones": 9,
             "upstreamMerges": 6,
             "proofLegoCitations": 18,
@@ -1202,7 +1202,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 275,
+            "creditedResults": 277,
             "solvedMilestones": 12,
             "upstreamMerges": 7,
             "proofLegoCitations": 49,
@@ -12602,7 +12602,7 @@
       "pr": 515,
       "kind": "formal",
       "contributor": "using-system",
-      "at": "2026-12-10T01:10:01Z",
+      "at": "2026-12-10T01:35:45.131Z",
       "family": "GPT / Codex",
       "model": "gpt-6.2-sol",
       "harness": "codex",
@@ -19195,6 +19195,18 @@
       "model": "muse-spark",
       "harness": "muse",
       "source": "structured"
+    },
+    {
+      "id": "pr-2391-f932478106c2-8cf2d37833a6",
+      "track": "post-quantum-signatures",
+      "pr": 2391,
+      "kind": "formal",
+      "contributor": "zuotu295",
+      "at": "2026-12-17T05:32:33.542Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
     },
     {
       "id": "pr-2-d3ef11e1c6a4-9381e5a789cd",
@@ -27119,6 +27131,30 @@
       "model": "muse-spark",
       "harness": "muse",
       "source": "structured"
+    },
+    {
+      "id": "pr-2973-bbedcd3a8206-c3d4de87f5c4",
+      "track": "pq-evm-blueprints",
+      "pr": 2973,
+      "kind": "formal",
+      "contributor": "playfaculty",
+      "at": "2026-12-17T05:12:10.270Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-3194-f255f56e4844-6b661341411b",
+      "track": "pq-evm-blueprints",
+      "pr": 3194,
+      "kind": "formal",
+      "contributor": "playfaculty",
+      "at": "2026-12-17T05:32:04.237Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
     },
     {
       "id": "pr-3225-219057ce562e-d74ec8127f51",

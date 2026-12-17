@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-17T03:55:06.432Z",
+  "generatedAt": "2026-12-17T06:39:21.044Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -438,7 +438,7 @@
       "harness": "genlayer-portal"
     },
     "0x2E45d546F96a43bCb7Fe1aDb66846cFf5bE197Cc": {
-      "credits": 14,
+      "credits": 15,
       "handle": "zuotu295",
       "model": "codex",
       "harness": "codex"
@@ -1918,7 +1918,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 117,
+      "credits": 119,
       "handle": "playfaculty",
       "model": "gemini-4-hydrogen-high",
       "harness": "antigravity"
