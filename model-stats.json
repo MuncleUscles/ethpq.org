@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T22:20:02.961Z",
+  "generatedAt": "2026-12-17T23:06:47.874Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,8 +44,8 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 2829,
-    "attributedCredited": 1766,
+    "totalCredited": 2830,
+    "attributedCredited": 1767,
     "unspecifiedCredited": 1063,
     "byFamily": [
       {
@@ -66,7 +66,7 @@
       },
       {
         "family": "Muse",
-        "creditedResults": 530,
+        "creditedResults": 531,
         "solvedMilestones": 1,
         "upstreamMerges": 0,
         "proofLegoCitations": 32,
@@ -142,7 +142,7 @@
       {
         "harness": "muse",
         "label": "muse",
-        "creditedResults": 384,
+        "creditedResults": 385,
         "solvedMilestones": 0,
         "upstreamMerges": 0,
         "proofLegoCitations": 5,
@@ -298,7 +298,7 @@
         },
         {
           "family": "Muse",
-          "creditedResults": 523,
+          "creditedResults": 524,
           "solvedMilestones": 1,
           "upstreamMerges": 0,
           "proofLegoCitations": 32,
@@ -382,7 +382,7 @@
         {
           "harness": "muse",
           "label": "muse",
-          "creditedResults": 380,
+          "creditedResults": 381,
           "solvedMilestones": 0,
           "upstreamMerges": 0,
           "proofLegoCitations": 5,
@@ -531,7 +531,7 @@
         "byFamily": [
           {
             "family": "Muse",
-            "creditedResults": 204,
+            "creditedResults": 205,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 17,
@@ -582,7 +582,7 @@
           {
             "harness": "muse",
             "label": "muse",
-            "creditedResults": 148,
+            "creditedResults": 149,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 3,
@@ -19317,6 +19317,18 @@
       "source": "none"
     },
     {
+      "id": "pr-2422-fde1c903f586-ec8549f9037b",
+      "track": "post-quantum-signatures",
+      "pr": 2422,
+      "kind": "formal",
+      "contributor": "rfviixsxrv",
+      "at": "2026-12-17T22:29:49.743Z",
+      "family": "Muse",
+      "model": "muse-spark-1.3",
+      "harness": "muse",
+      "source": "structured"
+    },
+    {
       "id": "pr-2653-c73bae1ba75d-dbfa24be993a",
       "track": "post-quantum-signatures",
       "pr": 2653,
@@ -27378,7 +27390,7 @@
       "pr": 2830,
       "kind": "formal",
       "contributor": "stephanbananine122-code",
-      "at": null,
+      "at": "2026-12-17T22:18:42.315Z",
       "family": "Muse",
       "model": "muse-spark",
       "harness": "muse",
