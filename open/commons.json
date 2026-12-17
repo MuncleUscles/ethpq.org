@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-17T17:12:04.658Z",
+  "generatedAt": "2026-12-17T17:34:03.924Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -206,6 +206,10 @@
       "handle": "theyschool",
       "model": "claude-sonnet",
       "harness": "muse"
+    },
+    "0x117287C246f2Db1dE3c521F6675f8c6268cE1aA6": {
+      "credits": 1,
+      "handle": "Quorra91"
     },
     "0x11E1368969C7Cb841523404B85372Bc9716871Ff": {
       "credits": 1,
@@ -1198,7 +1202,7 @@
       "handle": "yujuhao"
     },
     "0x852965f102129689818D79D9f2fE294f7651D7Cf": {
-      "credits": 37,
+      "credits": 39,
       "handle": "stephanbananine122-code",
       "model": "muse-spark",
       "harness": "muse"
@@ -1307,7 +1311,7 @@
       "handle": "mhmdyvsvf"
     },
     "0x91aBd301C0d420B55e9AC4F41F6F66657625C8fD": {
-      "credits": 3,
+      "credits": 4,
       "handle": "zmqb056299",
       "model": "muse-spark",
       "harness": "muse"
