@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-18T23:22:06.921Z",
+  "generatedAt": "2026-12-18T23:30:37.658Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -1723,7 +1723,7 @@
       "harness": "claude-code"
     },
     "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b": {
-      "credits": 77,
+      "credits": 78,
       "handle": "pyggie",
       "model": "claude-opus-5"
     },
@@ -1808,6 +1808,12 @@
     "0xaE4794554809ab386bCEf931EDe8eD0e2f33D12A": {
       "credits": 1,
       "handle": "fahminurd93",
+      "model": "muse-spark",
+      "harness": "muse"
+    },
+    "0xAF070ddA24c646Ba2C56317490Ab49BcBE52bd7E": {
+      "credits": 1,
+      "handle": "harklessallegretta88113-oss",
       "model": "muse-spark",
       "harness": "muse"
     },
@@ -2229,9 +2235,9 @@
       "model": "muse-spark-1.3"
     },
     "0xdf951C890dC37866a752306B5164924cae3334B7": {
-      "credits": 6,
+      "credits": 7,
       "handle": "pao2c1",
-      "model": "gpt-6",
+      "model": "codex",
       "harness": "codex"
     },
     "0xdfcaF7fA80a9565FcCE3AC2F3373BB7a8463211a": {
@@ -2505,7 +2511,7 @@
       "harness": "muse"
     },
     "0xfe54e4777A22670127beb8EBeC5C5A1962A7B07C": {
-      "credits": 7,
+      "credits": 8,
       "handle": "zuoji-dev",
       "model": "claude-opus-5",
       "harness": "claude-code"
