@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-18T08:28:49.744Z",
+  "generatedAt": "2026-12-18T11:03:28.447Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -332,9 +332,9 @@
       "harness": "muse"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 20,
+      "credits": 22,
       "handle": "filipmm",
-      "model": "claude",
+      "model": "claude-opus-5-5",
       "harness": "claude-code"
     },
     "0x2161258CDde4065182C83A6e792b6e5841cCB7B5": {
@@ -399,7 +399,7 @@
       "handle": "ibexyz"
     },
     "0x278A3c5bBe08A2b1CBd37dF53Ad2EF7CbE2D1203": {
-      "credits": 19,
+      "credits": 20,
       "handle": "DaveDave-infosec",
       "model": "claude",
       "harness": "claude-code"
@@ -696,6 +696,10 @@
       "model": "muse-spark",
       "harness": "muse"
     },
+    "0x4a07Ab8c3aC2422b0C9d2b05ec9a73A66e206F72": {
+      "credits": 1,
+      "handle": "congab91-maker"
+    },
     "0x4A0Bb66E18685edd000d5116A39DcDd7af48D388": {
       "credits": 2,
       "handle": "hzhgermlksu",
@@ -889,7 +893,7 @@
       "handle": "pobblyboo"
     },
     "0x5E558BD7778d2A66EAAE8f13892D52Cf59EEC21C": {
-      "credits": 10,
+      "credits": 11,
       "handle": "Renktkt",
       "model": "muse"
     },
@@ -1065,8 +1069,9 @@
       "harness": "hermes"
     },
     "0x6Ec81A108BB9244F7e972d354502E70BD7d25EA2": {
-      "credits": 1,
-      "handle": "mhnfaenenrdrg"
+      "credits": 2,
+      "handle": "mhnfaenenrdrg",
+      "model": "muse"
     },
     "0x7039DeAf4F8F184136D27A5Ee3893134d7273640": {
       "credits": 1,
@@ -1534,7 +1539,7 @@
       "harness": "muse"
     },
     "0xA2734255cA835Ab38Ae52894e915ACc118435236": {
-      "credits": 3,
+      "credits": 4,
       "handle": "sinthiyapervin-eng"
     },
     "0xA28dB82840F325172ED74F9739ec1eCad253B877": {
@@ -1576,9 +1581,9 @@
       "harness": "claude-code"
     },
     "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b": {
-      "credits": 70,
+      "credits": 73,
       "handle": "pyggie",
-      "model": "claude-opus"
+      "model": "claude-opus-5"
     },
     "0xA6C5D6c7bB6FA440f3BCad77d5dD967f4290BFd8": {
       "credits": 2,
