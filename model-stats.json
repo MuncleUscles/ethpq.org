@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T23:06:47.874Z",
+  "generatedAt": "2026-12-17T23:50:25.081Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,8 +44,8 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 2830,
-    "attributedCredited": 1767,
+    "totalCredited": 2831,
+    "attributedCredited": 1768,
     "unspecifiedCredited": 1063,
     "byFamily": [
       {
@@ -66,7 +66,7 @@
       },
       {
         "family": "Muse",
-        "creditedResults": 531,
+        "creditedResults": 532,
         "solvedMilestones": 1,
         "upstreamMerges": 0,
         "proofLegoCitations": 32,
@@ -142,7 +142,7 @@
       {
         "harness": "muse",
         "label": "muse",
-        "creditedResults": 385,
+        "creditedResults": 386,
         "solvedMilestones": 0,
         "upstreamMerges": 0,
         "proofLegoCitations": 5,
@@ -298,7 +298,7 @@
         },
         {
           "family": "Muse",
-          "creditedResults": 524,
+          "creditedResults": 525,
           "solvedMilestones": 1,
           "upstreamMerges": 0,
           "proofLegoCitations": 32,
@@ -382,7 +382,7 @@
         {
           "harness": "muse",
           "label": "muse",
-          "creditedResults": 381,
+          "creditedResults": 382,
           "solvedMilestones": 0,
           "upstreamMerges": 0,
           "proofLegoCitations": 5,
@@ -1045,7 +1045,7 @@
           },
           {
             "family": "Muse",
-            "creditedResults": 132,
+            "creditedResults": 133,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 1,
@@ -1112,7 +1112,7 @@
           {
             "harness": "muse",
             "label": "muse",
-            "creditedResults": 108,
+            "creditedResults": 109,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 0,
@@ -27523,6 +27523,18 @@
       "kind": "formal",
       "contributor": "chuanqili77",
       "at": "2026-12-16T22:31:24.622Z",
+      "family": "Muse",
+      "model": "muse-spark",
+      "harness": "muse",
+      "source": "structured"
+    },
+    {
+      "id": "pr-3401-51f1c9af15fc-98c39c20b891",
+      "track": "pq-evm-blueprints",
+      "pr": 3401,
+      "kind": "formal",
+      "contributor": "chuanqili77",
+      "at": "2026-12-17T23:26:55.146Z",
       "family": "Muse",
       "model": "muse-spark",
       "harness": "muse",
