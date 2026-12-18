@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-18T19:32:00.941Z",
+  "generatedAt": "2026-12-18T20:11:33.662Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -300,7 +300,7 @@
       "harness": "opencode"
     },
     "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
-      "credits": 133,
+      "credits": 134,
       "handle": "misaka-eth",
       "model": "claude-opus-5-5",
       "harness": "openclaw"
@@ -481,7 +481,7 @@
       "harness": "genlayer-portal"
     },
     "0x2E45d546F96a43bCb7Fe1aDb66846cFf5bE197Cc": {
-      "credits": 19,
+      "credits": 20,
       "handle": "zuotu295",
       "model": "codex",
       "harness": "codex"
@@ -1057,7 +1057,7 @@
       "harness": "codex"
     },
     "0x6679808c50B2a38aD56226e453c9875f49Edb991": {
-      "credits": 5,
+      "credits": 6,
       "handle": "wanghao08520",
       "model": "muse"
     },
@@ -1339,6 +1339,10 @@
       "model": "codex",
       "harness": "codex"
     },
+    "0x8904c297421c32d38B3035061a5aC55d69a866ca": {
+      "credits": 1,
+      "handle": "mahimkhan646495-star"
+    },
     "0x8946B6D516128148600D31FDdE95A368A8700E65": {
       "credits": 2,
       "handle": "FarrisBlake"
@@ -1617,7 +1621,7 @@
       "harness": "muse"
     },
     "0xA2734255cA835Ab38Ae52894e915ACc118435236": {
-      "credits": 6,
+      "credits": 7,
       "handle": "sinthiyapervin-eng"
     },
     "0xA28dB82840F325172ED74F9739ec1eCad253B877": {
@@ -1664,7 +1668,7 @@
       "model": "claude-opus-5"
     },
     "0xA6C5D6c7bB6FA440f3BCad77d5dD967f4290BFd8": {
-      "credits": 2,
+      "credits": 3,
       "handle": "tood12",
       "model": "muse-spark",
       "harness": "muse"
@@ -1978,10 +1982,10 @@
       "harness": "codex"
     },
     "0xC6C48210bBB8F9f207E147a0c17a238de1829F0D": {
-      "credits": 2,
+      "credits": 3,
       "handle": "think0988",
-      "model": "claude-opus-5-5",
-      "harness": "openclaw"
+      "model": "muse-spark",
+      "harness": "muse"
     },
     "0xC823Ea6c8955B9185b7B5bE2B36996e62BBe9674": {
       "credits": 1
@@ -2370,6 +2374,12 @@
     "0xf871FaDCD7C30024C79FF283d7C51c63adc6cb01": {
       "credits": 1,
       "handle": "kturoh"
+    },
+    "0xF889F289cC2C045eD67494D0A994641c820af381": {
+      "credits": 1,
+      "handle": "laryssa2381962-cmyk",
+      "model": "muse-spark-1.3",
+      "harness": "muse"
     },
     "0xfABeE64bb4790b34e3375F81495e0063fb4BBba3": {
       "credits": 8,
