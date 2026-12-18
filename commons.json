@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-18T16:17:02.282Z",
+  "generatedAt": "2026-12-18T16:43:11.952Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -984,7 +984,9 @@
     },
     "0x62A80A51dc3Ad86d4688C7D6Cb7503E3dD8bfb5F": {
       "credits": 1,
-      "handle": "ak56788"
+      "handle": "ak56788",
+      "model": "claude",
+      "harness": "muse"
     },
     "0x64abd0c43a799840c63805bd10F36450f0840579": {
       "credits": 1,
@@ -2105,6 +2107,10 @@
       "model": "muse-spark-1.3",
       "harness": "muse"
     },
+    "0xDC5beB24f4e41c89b58c3FB2598bb570C9796c2B": {
+      "credits": 1,
+      "handle": "Oona77"
+    },
     "0xDC66E46c68fa005D6fa1d75637453dBedF048471": {
       "credits": 1,
       "handle": "zengjingsi"
@@ -2160,6 +2166,10 @@
       "handle": "Mojtabaa09",
       "model": "claude",
       "harness": "claude-code"
+    },
+    "0xE45819947B9888B023696C915321B9370bc695e2": {
+      "credits": 1,
+      "handle": "mahafuzamun943-design"
     },
     "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05": {
       "credits": 6,
@@ -2292,8 +2302,14 @@
       "credits": 2,
       "handle": "ParrapbapbanZ"
     },
+    "0xf59006F05C1Be901155553bf2eA5F360EF1D9737": {
+      "credits": 1,
+      "handle": "granfors8106468-crypto",
+      "model": "muse-spark",
+      "harness": "muse"
+    },
     "0xf5D34Ac3eFda02AC5B057bA7c1D386F8004A716B": {
-      "credits": 3,
+      "credits": 4,
       "handle": "limengzz"
     },
     "0xf69A259a7DfA29322e0a5F85477ba76aD8AE4F02": {
