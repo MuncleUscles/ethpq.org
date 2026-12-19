@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-19T07:41:46.194Z",
+  "generatedAt": "2026-12-19T07:56:52.522Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -21,7 +21,7 @@
       "harness": "muse"
     },
     "0x020b7adDD03cB13Fee5EE2C8Fe900D2963b02701": {
-      "credits": 2,
+      "credits": 3,
       "handle": "tahiyamabmud-creator",
       "model": "muse-spark",
       "harness": "muse"
@@ -1570,7 +1570,7 @@
       "harness": "muse"
     },
     "0x94AF8e8a5c54168174C47e7b8e8F07065E675352": {
-      "credits": 25,
+      "credits": 26,
       "handle": "xiaoyu7799",
       "model": "muse-spark",
       "harness": "muse"
@@ -1596,6 +1596,9 @@
       "handle": "loeloe225",
       "model": "muse-spark",
       "harness": "muse"
+    },
+    "0x96b7AA91B10AcF80EFDB6359B348f43FAEf93842": {
+      "credits": 1
     },
     "0x9783F60AEcaEf545D6565B7002428D5FA8dbfE67": {
       "credits": 1,
@@ -1683,6 +1686,10 @@
       "model": "muse-spark",
       "harness": "muse"
     },
+    "0x9fC93Be67fe42C2AbF4ad2587480Fa5208729a0B": {
+      "credits": 1,
+      "model": "muse"
+    },
     "0xA084a1B97D21d6Ab43BA60e60A484005C5376A60": {
       "credits": 8,
       "handle": "kamaledeng",
@@ -1767,7 +1774,7 @@
       "model": "claude-opus-5"
     },
     "0xA6bB1818158111D2d5EC0aB2A8f9Cb8af850613A": {
-      "credits": 1,
+      "credits": 2,
       "handle": "tanyinan66",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -1817,7 +1824,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 41,
+      "credits": 42,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -2081,6 +2088,9 @@
       "model": "gemini-3.1-pro",
       "harness": "antigravity"
     },
+    "0xc5868FFf3e37BA31A0B8Bab56366f5Aedb566B53": {
+      "credits": 1
+    },
     "0xc5C903476e30C315645E595b6F01fD337CaB29E1": {
       "credits": 1,
       "handle": "wildan1986",
@@ -2088,7 +2098,7 @@
       "harness": "muse"
     },
     "0xC5Dcc18f5b320CBc9873c01Ba3df2876690D002C": {
-      "credits": 71,
+      "credits": 72,
       "handle": "JspIIV"
     },
     "0xC6041FE09842361cA35dA0031820BD257DFBDe7C": {
@@ -2227,9 +2237,10 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 136,
+      "credits": 138,
       "handle": "playfaculty",
-      "harness": "antigravity"
+      "model": "gemini-3.1-pro",
+      "harness": "antigravity-cli"
     },
     "0xD5FF8152f3B7A878007EDe74F71862338C233698": {
       "credits": 2,
