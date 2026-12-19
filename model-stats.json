@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T16:48:01.757Z",
+  "generatedAt": "2026-12-19T17:16:01.041Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,13 +44,13 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 3378,
-    "attributedCredited": 2036,
-    "unspecifiedCredited": 1342,
+    "totalCredited": 3383,
+    "attributedCredited": 2039,
+    "unspecifiedCredited": 1344,
     "byFamily": [
       {
         "family": "Muse",
-        "creditedResults": 722,
+        "creditedResults": 723,
         "solvedMilestones": 1,
         "upstreamMerges": 0,
         "proofLegoCitations": 34,
@@ -66,7 +66,7 @@
       },
       {
         "family": "GPT / Codex",
-        "creditedResults": 593,
+        "creditedResults": 595,
         "solvedMilestones": 29,
         "upstreamMerges": 0,
         "proofLegoCitations": 132,
@@ -122,7 +122,7 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 1342,
+        "creditedResults": 1344,
         "solvedMilestones": 25,
         "upstreamMerges": 6,
         "proofLegoCitations": 101,
@@ -133,7 +133,7 @@
       {
         "harness": "codex",
         "label": "Codex",
-        "creditedResults": 553,
+        "creditedResults": 555,
         "solvedMilestones": 27,
         "upstreamMerges": 0,
         "proofLegoCitations": 129,
@@ -142,7 +142,7 @@
       {
         "harness": "muse",
         "label": "muse",
-        "creditedResults": 517,
+        "creditedResults": 518,
         "solvedMilestones": 0,
         "upstreamMerges": 0,
         "proofLegoCitations": 7,
@@ -295,7 +295,7 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 1737,
+        "creditedResults": 1739,
         "solvedMilestones": 33,
         "upstreamMerges": 7,
         "proofLegoCitations": 288,
@@ -308,7 +308,7 @@
       "byFamily": [
         {
           "family": "Muse",
-          "creditedResults": 715,
+          "creditedResults": 716,
           "solvedMilestones": 1,
           "upstreamMerges": 0,
           "proofLegoCitations": 34,
@@ -324,7 +324,7 @@
         },
         {
           "family": "GPT / Codex",
-          "creditedResults": 545,
+          "creditedResults": 547,
           "solvedMilestones": 29,
           "upstreamMerges": 0,
           "proofLegoCitations": 132,
@@ -380,7 +380,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 1273,
+          "creditedResults": 1275,
           "solvedMilestones": 25,
           "upstreamMerges": 6,
           "proofLegoCitations": 101,
@@ -391,7 +391,7 @@
         {
           "harness": "muse",
           "label": "muse",
-          "creditedResults": 513,
+          "creditedResults": 514,
           "solvedMilestones": 0,
           "upstreamMerges": 0,
           "proofLegoCitations": 7,
@@ -400,7 +400,7 @@
         {
           "harness": "codex",
           "label": "Codex",
-          "creditedResults": 510,
+          "creditedResults": 512,
           "solvedMilestones": 27,
           "upstreamMerges": 0,
           "proofLegoCitations": 129,
@@ -553,7 +553,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 1639,
+          "creditedResults": 1641,
           "solvedMilestones": 33,
           "upstreamMerges": 7,
           "proofLegoCitations": 288,
@@ -937,7 +937,7 @@
         "byFamily": [
           {
             "family": "Muse",
-            "creditedResults": 178,
+            "creditedResults": 179,
             "solvedMilestones": 1,
             "upstreamMerges": 0,
             "proofLegoCitations": 10,
@@ -953,7 +953,7 @@
           },
           {
             "family": "GPT / Codex",
-            "creditedResults": 144,
+            "creditedResults": 145,
             "solvedMilestones": 3,
             "upstreamMerges": 0,
             "proofLegoCitations": 30,
@@ -988,7 +988,7 @@
           {
             "harness": "codex",
             "label": "Codex",
-            "creditedResults": 133,
+            "creditedResults": 134,
             "solvedMilestones": 3,
             "upstreamMerges": 0,
             "proofLegoCitations": 29,
@@ -997,7 +997,7 @@
           {
             "harness": "muse",
             "label": "muse",
-            "creditedResults": 114,
+            "creditedResults": 115,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 2,
@@ -1143,7 +1143,7 @@
           },
           {
             "family": "GPT / Codex",
-            "creditedResults": 111,
+            "creditedResults": 112,
             "solvedMilestones": 4,
             "upstreamMerges": 0,
             "proofLegoCitations": 11,
@@ -1199,7 +1199,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 325,
+            "creditedResults": 327,
             "solvedMilestones": 9,
             "upstreamMerges": 6,
             "proofLegoCitations": 18,
@@ -1219,7 +1219,7 @@
           {
             "harness": "codex",
             "label": "Codex",
-            "creditedResults": 101,
+            "creditedResults": 102,
             "solvedMilestones": 3,
             "upstreamMerges": 0,
             "proofLegoCitations": 11,
@@ -1318,7 +1318,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 399,
+            "creditedResults": 401,
             "solvedMilestones": 12,
             "upstreamMerges": 7,
             "proofLegoCitations": 49,
@@ -33177,6 +33177,42 @@
       "source": "structured"
     },
     {
+      "id": "pr-4062-b0791c6c4417-b58a35699dbf",
+      "track": "pq-evm-blueprints",
+      "pr": 4062,
+      "kind": "formal",
+      "contributor": "DikaCream",
+      "at": "2026-12-19T17:01:57.488Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-4063-0eabfc66caa7-c41058b1d096",
+      "track": "pq-evm-blueprints",
+      "pr": 4063,
+      "kind": "formal",
+      "contributor": "kimpers",
+      "at": "2026-12-19T17:02:41.786Z",
+      "family": "GPT / Codex",
+      "model": "gpt-6.3-astra",
+      "harness": "codex",
+      "source": "structured"
+    },
+    {
+      "id": "pr-4064-ca6c94be5d0d-0a00e1c076a6",
+      "track": "pq-evm-blueprints",
+      "pr": 4064,
+      "kind": "formal",
+      "contributor": "mimkhan154665-eng",
+      "at": null,
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
       "id": "pr-1-65a1149e4c54-64868f6f0042",
       "track": "pq-ratchets",
       "pr": 1,
@@ -44811,6 +44847,18 @@
       "source": "structured"
     },
     {
+      "id": "pr-3455-81b18d9af018-a99bc748ee32",
+      "track": "verified-ethereum",
+      "pr": 3455,
+      "kind": "formal",
+      "contributor": "kimpers",
+      "at": "2026-12-19T17:01:35.037Z",
+      "family": "GPT / Codex",
+      "model": "gpt-6.3-astra",
+      "harness": "codex",
+      "source": "structured"
+    },
+    {
       "id": "pr-3462-0fc59334d54b-fa87ea1db3e8",
       "track": "verified-ethereum",
       "pr": 3462,
@@ -45037,6 +45085,18 @@
       "model": null,
       "harness": null,
       "source": "none"
+    },
+    {
+      "id": "pr-3549-71d55c3a6272-60f3b3c674c2",
+      "track": "verified-ethereum",
+      "pr": 3549,
+      "kind": "formal",
+      "contributor": "im-flow",
+      "at": "2026-12-19T17:04:22.217Z",
+      "family": "Muse",
+      "model": "muse-spark",
+      "harness": "muse",
+      "source": "structured"
     }
   ]
 }
