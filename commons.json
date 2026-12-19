@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-19T19:49:36.002Z",
+  "generatedAt": "2026-12-19T20:33:49.815Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -336,7 +336,7 @@
       "harness": "opencode"
     },
     "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
-      "credits": 140,
+      "credits": 141,
       "handle": "misaka-eth",
       "model": "claude-opus-5-5",
       "harness": "openclaw"
@@ -708,7 +708,7 @@
       "harness": "muse"
     },
     "0x41562fea8d28f4Ae94410079733594E3FE1a44D6": {
-      "credits": 1,
+      "credits": 2,
       "handle": "zhengyi44",
       "model": "claude-fable-5"
     },
@@ -954,7 +954,7 @@
       "harness": "muse"
     },
     "0x557232ea598CcA1Ae955cA6aa286536c5CE39D60": {
-      "credits": 6,
+      "credits": 7,
       "handle": "rfviixsxrv",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -1357,7 +1357,7 @@
       "handle": "dietthe030-ux"
     },
     "0x7b1EB8533B6a8a2FaE101a782C13984BD9cE4d75": {
-      "credits": 75,
+      "credits": 76,
       "handle": "gqzy1",
       "model": "muse-spark",
       "harness": "muse"
@@ -1537,7 +1537,7 @@
       "harness": "opencode"
     },
     "0x8cF6Aae069f861a1D4F2eAdE2f72297aA6c3B217": {
-      "credits": 7,
+      "credits": 8,
       "handle": "kxqcoamfb",
       "model": "muse"
     },
@@ -1546,7 +1546,7 @@
       "handle": "Velt89"
     },
     "0x8D008a725A3201F19CE5Cd45cFD9B30DB6e3A71f": {
-      "credits": 12,
+      "credits": 13,
       "handle": "inescz-cyber",
       "model": "muse-spark",
       "harness": "muse"
@@ -1608,7 +1608,7 @@
       "harness": "muse"
     },
     "0x91Dc5bd69a5D6b2A8Da7a7E2964Da7929c405029": {
-      "credits": 2,
+      "credits": 3,
       "handle": "psyq5933072",
       "model": "muse-spark",
       "harness": "muse"
@@ -1885,7 +1885,7 @@
       "handle": "iamdudeGH"
     },
     "0xA7C8C87ce00157B89F81A7F1a40aa44023991d89": {
-      "credits": 6,
+      "credits": 7,
       "handle": "williamscarried0-netizen",
       "model": "muse-spark"
     },
@@ -2137,7 +2137,7 @@
       "harness": "arc-studio"
     },
     "0xc11163980F51A722bD1B09b49908c10060e0B985": {
-      "credits": 1,
+      "credits": 2,
       "handle": "bangkaze",
       "model": "muse-spark-1.3",
       "harness": "muse"
