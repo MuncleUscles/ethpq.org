@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-19T10:11:38.712Z",
+  "generatedAt": "2026-12-19T10:39:05.077Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -145,7 +145,7 @@
       "model": "claude"
     },
     "0x0d6979c704E3DAC45dd459dF5Dc56ab6c18c1Ed2": {
-      "credits": 10,
+      "credits": 11,
       "handle": "jinlimen956-lgtm",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -299,6 +299,10 @@
       "credits": 10,
       "handle": "vanthanh1230"
     },
+    "0x1927a8f1cc0AD2d2C8483914c82ED251a51e0BcC": {
+      "credits": 1,
+      "handle": "xueziyao99"
+    },
     "0x196ABEea2979D512a7969F24E75887a5203BCC98": {
       "credits": 1,
       "handle": "jxiexyz",
@@ -328,7 +332,7 @@
       "harness": "openclaw"
     },
     "0x1cCF32BeF7Dca3fA4446e51935f2070c478ffA8E": {
-      "credits": 5,
+      "credits": 6,
       "handle": "rojinasharkar55-eng",
       "model": "muse-spark",
       "harness": "muse"
@@ -484,7 +488,7 @@
       "harness": "muse"
     },
     "0x29eAe6A438731eb728a2fCD28930bCAf90aCb496": {
-      "credits": 1,
+      "credits": 2,
       "handle": "fengchen221"
     },
     "0x29Fb7636Ac5fBc4e62705065e68f13C6266472Da": {
@@ -573,7 +577,7 @@
       "harness": "muse"
     },
     "0x359534145e32734E968058aA7ba55171F6f1C1AA": {
-      "credits": 3,
+      "credits": 4,
       "handle": "badertscher0151176-rgb",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -706,7 +710,7 @@
       "harness": "muse"
     },
     "0x424f1e9f681E35E3CaC06595013C16edCe6CD360": {
-      "credits": 4,
+      "credits": 5,
       "handle": "lijiayu4445",
       "model": "muse-spark",
       "harness": "muse"
@@ -858,7 +862,7 @@
       "model": "muse"
     },
     "0x507Cb71FC9f2a5f2452FA34461587B8EAE10A408": {
-      "credits": 9,
+      "credits": 10,
       "handle": "dwiky22",
       "model": "muse-spark",
       "harness": "muse"
@@ -1016,7 +1020,7 @@
       "handle": "pobblyboo"
     },
     "0x5E558BD7778d2A66EAAE8f13892D52Cf59EEC21C": {
-      "credits": 15,
+      "credits": 16,
       "handle": "Renktkt",
       "model": "muse"
     },
@@ -1033,7 +1037,7 @@
       "harness": "muse"
     },
     "0x5ef81C58221B09FC01F0e0191b7CE8A4a33759F4": {
-      "credits": 9,
+      "credits": 10,
       "handle": "Lachesis44"
     },
     "0x5f519316EC31a38416459960f1CB3b292746076a": {
@@ -1386,6 +1390,7 @@
     },
     "0x7Ef151d4c23674e6f003Ea280be99f7454d21928": {
       "credits": 1,
+      "handle": "heyun88",
       "model": "muse"
     },
     "0x7fC7Ff50Eed40d1Ad72Bd8CEC573cdF77281c371": {
@@ -1495,7 +1500,7 @@
       "handle": "AgungPrabowo123"
     },
     "0x8cF6Aae069f861a1D4F2eAdE2f72297aA6c3B217": {
-      "credits": 6,
+      "credits": 7,
       "handle": "kxqcoamfb",
       "model": "muse"
     },
@@ -1865,7 +1870,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 43,
+      "credits": 44,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -1877,7 +1882,7 @@
       "harness": "muse"
     },
     "0xacfE6a1b80cb06Fb3C3799EAAd5C7CD5eDFF0985": {
-      "credits": 1,
+      "credits": 2,
       "handle": "ttrr43027-max",
       "model": "muse-spark",
       "harness": "muse"
@@ -2055,7 +2060,7 @@
       "handle": "lanting422"
     },
     "0xBD2e00286459F841Fb2e3989B7cca970f184B939": {
-      "credits": 3,
+      "credits": 4,
       "handle": "jibv0166383"
     },
     "0xBdE18f0A42A1e239dDd7D7AfB334D12D9e57BF97": {
@@ -2144,7 +2149,7 @@
       "handle": "JspIIV"
     },
     "0xC6041FE09842361cA35dA0031820BD257DFBDe7C": {
-      "credits": 3,
+      "credits": 4,
       "handle": "sritybissas903-art",
       "model": "muse"
     },
@@ -2159,6 +2164,10 @@
       "handle": "haris4587",
       "model": "codex",
       "harness": "codex"
+    },
+    "0xC6C06A9ec18D1da05498d669C0394f37f418C132": {
+      "credits": 1,
+      "handle": "shimuze2456"
     },
     "0xC6C48210bBB8F9f207E147a0c17a238de1829F0D": {
       "credits": 3,
