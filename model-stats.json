@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T20:17:56.171Z",
+  "generatedAt": "2026-12-19T20:54:08.895Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 3410,
+    "totalCredited": 3411,
     "attributedCredited": 2054,
-    "unspecifiedCredited": 1356,
+    "unspecifiedCredited": 1357,
     "byFamily": [
       {
         "family": "Muse",
@@ -122,7 +122,7 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 1356,
+        "creditedResults": 1357,
         "solvedMilestones": 25,
         "upstreamMerges": 6,
         "proofLegoCitations": 101,
@@ -295,7 +295,7 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 1756,
+        "creditedResults": 1757,
         "solvedMilestones": 33,
         "upstreamMerges": 7,
         "proofLegoCitations": 288,
@@ -380,7 +380,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 1287,
+          "creditedResults": 1288,
           "solvedMilestones": 25,
           "upstreamMerges": 6,
           "proofLegoCitations": 101,
@@ -553,7 +553,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 1658,
+          "creditedResults": 1659,
           "solvedMilestones": 33,
           "upstreamMerges": 7,
           "proofLegoCitations": 288,
@@ -977,7 +977,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 288,
+            "creditedResults": 289,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
             "proofLegoCitations": 21,
@@ -1114,7 +1114,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 430,
+            "creditedResults": 431,
             "solvedMilestones": 10,
             "upstreamMerges": 0,
             "proofLegoCitations": 105,
@@ -45345,6 +45345,18 @@
       "kind": "formal",
       "contributor": "gqzy1",
       "at": "2026-12-19T18:53:27.864Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-3564-ba6c8be96c60-861359ee1da0",
+      "track": "verified-ethereum",
+      "pr": 3564,
+      "kind": "formal",
+      "contributor": "gqzy1",
+      "at": "2026-12-19T20:54:08.895Z",
       "family": "Unspecified",
       "model": null,
       "harness": null,
