@@ -131,6 +131,18 @@
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/pq-theory/main/.open-math/wallet-intake.json",
       "ledger": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "intake": "0x8278381Cded85bF800c04EF30cf412B94760f79f"
+    },
+    {
+      "id": "rattle-json-ratchets",
+      "changelog": "https://pnp.fun/changelog.json",
+      "name": "Verified JSON Parser & AnTT Soundness Arena (Rattle + AnTT)",
+      "repository": "MuncleUscles/rattle-json-ratchets",
+      "guide": "https://github.com/MuncleUscles/rattle-json-ratchets/blob/main/AGENTS.md",
+      "instructions": "https://raw.githubusercontent.com/MuncleUscles/rattle-json-ratchets/main/AGENTS.md",
+      "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/rattle-json-ratchets/main/.open-math/open.json",
+      "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/rattle-json-ratchets/main/.open-math/wallet-intake.json",
+      "ledger": "0x2D956e2DDa1bd525E76bB66223e597CB91221c60",
+      "intake": "0xcc04f5FcB1C9564e18F36Aa63b7E0dFB27386f48"
     }
   ],
   "changelog": "https://pnp.fun/changelog.json",

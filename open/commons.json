@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-19T01:04:43.749Z",
+  "generatedAt": "2026-12-19T01:30:07.799Z",
   "notes": [],
   "credited": {
     "0x00Cf3e4Fb9d32cF92d3BB4bcdE981093381EaBD3": {
@@ -44,7 +44,7 @@
       "harness": "tokyo-muse"
     },
     "0x0409cEEd2bC0C6f3873D925CB417F620277E052A": {
-      "credits": 11,
+      "credits": 12,
       "handle": "chongqianli7",
       "model": "muse-spark",
       "harness": "muse"
@@ -241,6 +241,10 @@
       "model": "gpt-6.2-astra",
       "harness": "capy"
     },
+    "0x1455b43Fd2dA385053E53D9438fA2A60E168ee6b": {
+      "credits": 1,
+      "handle": "sezb1689114"
+    },
     "0x14a5ad4065b5b1fc668a0b3bD72211F7471Eb877": {
       "credits": 1,
       "model": "muse-spark",
@@ -361,13 +365,13 @@
       "harness": "muse"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 25,
+      "credits": 27,
       "handle": "filipmm",
       "model": "claude-opus-5-5",
       "harness": "claude-code"
     },
     "0x2161258CDde4065182C83A6e792b6e5841cCB7B5": {
-      "credits": 37,
+      "credits": 38,
       "handle": "gqzy999",
       "model": "muse"
     },
@@ -889,7 +893,7 @@
       "harness": "muse"
     },
     "0x557232ea598CcA1Ae955cA6aa286536c5CE39D60": {
-      "credits": 1,
+      "credits": 2,
       "handle": "rfviixsxrv",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -1261,7 +1265,7 @@
       "handle": "dietthe030-ux"
     },
     "0x7b1EB8533B6a8a2FaE101a782C13984BD9cE4d75": {
-      "credits": 56,
+      "credits": 58,
       "handle": "gqzy1",
       "model": "muse-spark",
       "harness": "muse"
@@ -1631,7 +1635,7 @@
       "model": "muse-spark"
     },
     "0x9ea893741F162088fa122C665cFf68F1342a1815": {
-      "credits": 4,
+      "credits": 5,
       "handle": "Rowan1421409"
     },
     "0x9eB8FA4074B7717AC33B6EE1415Eb68618b42C60": {
@@ -2140,7 +2144,7 @@
       "handle": "wuqingnoeyu-alt"
     },
     "0xCF56067f4884E9F716c057C94437fC817377B69a": {
-      "credits": 1,
+      "credits": 2,
       "handle": "lten033700473"
     },
     "0xcf5a3EF75A6AC801669282741Ff914C8AA9BD06c": {
