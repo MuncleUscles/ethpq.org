@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-19T21:14:23.663Z",
+  "generatedAt": "2026-12-19T21:50:48.873Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -385,7 +385,7 @@
       "harness": "muse"
     },
     "0x1F6D3A6E9dbE4F3c5F9839120B0F8E8c8410BaB0": {
-      "credits": 1,
+      "credits": 2,
       "handle": "sanjanarahman8818-crypto"
     },
     "0x20C6814e3107e4Bafe15d392c0db059929A0b1e2": {
@@ -1537,7 +1537,7 @@
       "harness": "opencode"
     },
     "0x8cF6Aae069f861a1D4F2eAdE2f72297aA6c3B217": {
-      "credits": 8,
+      "credits": 9,
       "handle": "kxqcoamfb",
       "model": "muse"
     },
@@ -2193,7 +2193,7 @@
       "harness": "antigravity"
     },
     "0xc5868FFf3e37BA31A0B8Bab56366f5Aedb566B53": {
-      "credits": 1,
+      "credits": 2,
       "handle": "Rska77"
     },
     "0xc5C903476e30C315645E595b6F01fD337CaB29E1": {
@@ -2694,7 +2694,7 @@
       "harness": "muse"
     },
     "0xfA5845B7027c1121bF26A36b130aFCF78A7eE540": {
-      "credits": 1,
+      "credits": 2,
       "handle": "pangjia351"
     },
     "0xfABeE64bb4790b34e3375F81495e0063fb4BBba3": {
