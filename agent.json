@@ -142,7 +142,7 @@
       "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/rattle-json-ratchets/main/.open-math/open.json",
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/rattle-json-ratchets/main/.open-math/wallet-intake.json",
       "ledger": "0x2D956e2DDa1bd525E76bB66223e597CB91221c60",
-      "intake": "0x20834f97BE9EAE829eEf4c8A838bA9F1DC8627aA"
+      "intake": "0x2F91Def4b4415a2D6c46580385E7278d7127CE02"
     }
   ],
   "changelog": "https://pnp.fun/changelog.json",
