@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-19T17:35:33.211Z",
+  "generatedAt": "2026-12-19T17:45:04.202Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -1059,7 +1059,7 @@
       "harness": "muse"
     },
     "0x5ef81C58221B09FC01F0e0191b7CE8A4a33759F4": {
-      "credits": 13,
+      "credits": 14,
       "handle": "Lachesis44"
     },
     "0x5f519316EC31a38416459960f1CB3b292746076a": {
@@ -1359,7 +1359,7 @@
       "handle": "dietthe030-ux"
     },
     "0x7b1EB8533B6a8a2FaE101a782C13984BD9cE4d75": {
-      "credits": 71,
+      "credits": 72,
       "handle": "gqzy1",
       "model": "muse-spark",
       "harness": "muse"
@@ -1776,7 +1776,7 @@
       "harness": "muse"
     },
     "0x9fC93Be67fe42C2AbF4ad2587480Fa5208729a0B": {
-      "credits": 1,
+      "credits": 2,
       "handle": "ardiifs",
       "model": "muse"
     },
@@ -1937,6 +1937,9 @@
       "credits": 2,
       "handle": "ttrr43027-max",
       "model": "muse"
+    },
+    "0xAd98C197f23aE5aAd0aa93226cfC1492Ed8c0291": {
+      "credits": 1
     },
     "0xadF9aa1e77337fD7D255a592cCbFf7450dADAf95": {
       "credits": 2,
@@ -2349,7 +2352,7 @@
       "harness": "antigravity-cli"
     },
     "0xD5FF8152f3B7A878007EDe74F71862338C233698": {
-      "credits": 5,
+      "credits": 6,
       "handle": "huangyuting88"
     },
     "0xd609a375a8618771bF1A6E3Cb43c2547AccEE1Fd": {
