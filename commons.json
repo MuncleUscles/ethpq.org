@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-19T11:53:01.598Z",
+  "generatedAt": "2026-12-19T12:07:24.125Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -229,7 +229,7 @@
       "harness": "muse"
     },
     "0x10Ed833630413e6cC0000D3C5573C9a9C57B5b7e": {
-      "credits": 23,
+      "credits": 25,
       "handle": "instasamer",
       "model": "claude"
     },
@@ -1712,7 +1712,7 @@
       "model": "muse-spark"
     },
     "0x9ea893741F162088fa122C665cFf68F1342a1815": {
-      "credits": 8,
+      "credits": 9,
       "handle": "Rowan1421409"
     },
     "0x9eB8FA4074B7717AC33B6EE1415Eb68618b42C60": {

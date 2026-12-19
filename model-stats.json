@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T11:33:41.297Z",
+  "generatedAt": "2026-12-19T11:49:44.949Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 3301,
+    "totalCredited": 3302,
     "attributedCredited": 2003,
-    "unspecifiedCredited": 1298,
+    "unspecifiedCredited": 1299,
     "byFamily": [
       {
         "family": "Muse",
@@ -122,7 +122,7 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 1298,
+        "creditedResults": 1299,
         "solvedMilestones": 25,
         "upstreamMerges": 6,
         "proofLegoCitations": 100,
@@ -295,7 +295,7 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 1682,
+        "creditedResults": 1683,
         "solvedMilestones": 33,
         "upstreamMerges": 7,
         "proofLegoCitations": 287,
@@ -380,7 +380,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 1229,
+          "creditedResults": 1230,
           "solvedMilestones": 25,
           "upstreamMerges": 6,
           "proofLegoCitations": 100,
@@ -553,7 +553,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 1584,
+          "creditedResults": 1585,
           "solvedMilestones": 33,
           "upstreamMerges": 7,
           "proofLegoCitations": 287,
@@ -607,7 +607,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 381,
+            "creditedResults": 382,
             "solvedMilestones": 6,
             "upstreamMerges": 0,
             "proofLegoCitations": 48,
@@ -735,7 +735,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 492,
+            "creditedResults": 493,
             "solvedMilestones": 6,
             "upstreamMerges": 0,
             "proofLegoCitations": 92,
@@ -13429,7 +13429,7 @@
       "pr": 518,
       "kind": "formal",
       "contributor": "playfaculty",
-      "at": "2026-12-10T02:15:21Z",
+      "at": "2026-12-10T02:49:40.464Z",
       "family": "Gemini",
       "model": "gemini-4-hydrogen-high",
       "harness": "antigravity",
@@ -22394,6 +22394,18 @@
       "kind": "formal",
       "contributor": "jvkr352341",
       "at": "2026-12-19T11:21:37.694Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-2935-56e5bc8f1d95-7c9d7abfe1cd",
+      "track": "post-quantum-signatures",
+      "pr": 2935,
+      "kind": "formal",
+      "contributor": "Rowan1421409",
+      "at": "2026-12-19T11:49:44.949Z",
       "family": "Unspecified",
       "model": null,
       "harness": null,
@@ -32549,7 +32561,7 @@
       "pr": 3959,
       "kind": "formal",
       "contributor": "jvkr352341",
-      "at": null,
+      "at": "2026-12-19T11:32:02.779Z",
       "family": "Muse",
       "model": "muse-spark",
       "harness": null,
