@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-20T21:17:17.622Z",
+  "generatedAt": "2026-12-20T22:27:19.173Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -295,7 +295,7 @@
       "handle": "gans888"
     },
     "0x183D76A7882334550E80f3A09E54b27306e800F6": {
-      "credits": 8,
+      "credits": 9,
       "handle": "ezmlpbarjrej",
       "model": "muse-spark",
       "harness": "muse"
@@ -378,7 +378,7 @@
       "harness": "muse"
     },
     "0x1F6D3A6E9dbE4F3c5F9839120B0F8E8c8410BaB0": {
-      "credits": 3,
+      "credits": 4,
       "handle": "sanjanarahman8818-crypto"
     },
     "0x20C6814e3107e4Bafe15d392c0db059929A0b1e2": {
@@ -387,7 +387,7 @@
       "harness": "muse"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 47,
+      "credits": 48,
       "handle": "filipmm",
       "model": "claude-opus-5-5",
       "harness": "claude-code"
@@ -408,11 +408,11 @@
       "handle": "webski101"
     },
     "0x21Ec313ec0fcD2E91593f5F2Eae9577e12c0112F": {
-      "credits": 6,
+      "credits": 7,
       "handle": "gqcrtjeyqkof"
     },
     "0x228cB5c79Ec05a39590f0B3Db097EB365a0373ae": {
-      "credits": 2,
+      "credits": 3,
       "handle": "matian33"
     },
     "0x22e76E791C964748EF1ce679205aB6eDC8f0d02A": {
@@ -439,7 +439,7 @@
       "handle": "ryssroad"
     },
     "0x258C5D5a7C0Cc4d8bF1cBdD43749360edE154049": {
-      "credits": 2,
+      "credits": 3,
       "handle": "Mrcl1998"
     },
     "0x25A928DBf631e3dE4487b6CaAdcE9c81702418Ba": {
@@ -524,7 +524,7 @@
       "harness": "genlayer-portal"
     },
     "0x2E45d546F96a43bCb7Fe1aDb66846cFf5bE197Cc": {
-      "credits": 31,
+      "credits": 32,
       "handle": "zuotu295",
       "model": "codex",
       "harness": "codex"
@@ -971,7 +971,7 @@
       "harness": "muse"
     },
     "0x56b98004B7236BF1190D47c1418018283fc2DA09": {
-      "credits": 4,
+      "credits": 5,
       "handle": "bder23041500"
     },
     "0x57470cDEae33A1C29A8dc8b496be30559c4ceCC2": {
@@ -1285,7 +1285,7 @@
       "model": "muse"
     },
     "0x70d121A8BD9edd50D7446Ac7465d81897e9E9329": {
-      "credits": 2,
+      "credits": 3,
       "handle": "xueziyao665"
     },
     "0x7106D7698fFeee0eC40F1368ac957295AFF713A1": {
@@ -1358,7 +1358,7 @@
       "handle": "dietthe030-ux"
     },
     "0x7b1EB8533B6a8a2FaE101a782C13984BD9cE4d75": {
-      "credits": 85,
+      "credits": 86,
       "handle": "gqzy1",
       "model": "muse-spark",
       "harness": "muse"
@@ -1582,7 +1582,7 @@
       "handle": "chitrakhi554-hub"
     },
     "0x8E1c15F099CD4Ad1Ae93d7467911023f446414C3": {
-      "credits": 12,
+      "credits": 13,
       "handle": "jvkr352341",
       "model": "muse-spark"
     },
@@ -2209,7 +2209,7 @@
       "model": "muse"
     },
     "0xc63021383cBCe556b5241804A5D1875b0e05627B": {
-      "credits": 3,
+      "credits": 4,
       "handle": "masfiyakhatun81-maker",
       "model": "muse-spark",
       "harness": "muse"
@@ -2285,7 +2285,7 @@
       "harness": "claude-code"
     },
     "0xCD9EF000DfB722CB541477c578F1E854F1d35a4E": {
-      "credits": 92,
+      "credits": 93,
       "handle": "halihalibt",
       "model": "muse"
     },
@@ -2345,7 +2345,7 @@
       "handle": "tanmu1145"
     },
     "0xD56F4FF59aDc02f38B6C28fA769EDBbc23607D37": {
-      "credits": 10,
+      "credits": 12,
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
@@ -2479,7 +2479,7 @@
       "handle": "mahafuzamun943-design"
     },
     "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05": {
-      "credits": 16,
+      "credits": 17,
       "handle": "kimpers",
       "model": "gpt-6.3-astra",
       "harness": "codex"

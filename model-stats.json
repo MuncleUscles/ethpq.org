@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T20:51:40.354Z",
+  "generatedAt": "2026-12-20T22:03:21.187Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 3639,
+    "totalCredited": 3646,
     "attributedCredited": 2147,
-    "unspecifiedCredited": 1492,
+    "unspecifiedCredited": 1499,
     "byFamily": [
       {
         "family": "Muse",
@@ -122,7 +122,7 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 1492,
+        "creditedResults": 1499,
         "solvedMilestones": 25,
         "upstreamMerges": 6,
         "proofLegoCitations": 163,
@@ -304,7 +304,7 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 1904,
+        "creditedResults": 1911,
         "solvedMilestones": 33,
         "upstreamMerges": 7,
         "proofLegoCitations": 348,
@@ -389,7 +389,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 1421,
+          "creditedResults": 1428,
           "solvedMilestones": 25,
           "upstreamMerges": 6,
           "proofLegoCitations": 163,
@@ -562,7 +562,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 1805,
+          "creditedResults": 1812,
           "solvedMilestones": 33,
           "upstreamMerges": 7,
           "proofLegoCitations": 348,
@@ -805,7 +805,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 290,
+            "creditedResults": 296,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
             "proofLegoCitations": 14,
@@ -933,7 +933,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 324,
+            "creditedResults": 330,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
             "proofLegoCitations": 45,
@@ -1208,7 +1208,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 358,
+            "creditedResults": 359,
             "solvedMilestones": 9,
             "upstreamMerges": 6,
             "proofLegoCitations": 18,
@@ -1327,7 +1327,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 444,
+            "creditedResults": 445,
             "solvedMilestones": 12,
             "upstreamMerges": 7,
             "proofLegoCitations": 49,
@@ -10497,6 +10497,78 @@
       "model": "muse-spark",
       "harness": "muse",
       "source": "structured"
+    },
+    {
+      "id": "pr-2755-d5363b2a70ca-1f0b97f149f8",
+      "track": "keccak-proving",
+      "pr": 2755,
+      "kind": "formal",
+      "contributor": "matian33",
+      "at": "2026-12-20T21:20:06.529Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-2757-60644986aed2-f272456c936a",
+      "track": "keccak-proving",
+      "pr": 2757,
+      "kind": "formal",
+      "contributor": "bder23041500",
+      "at": "2026-12-20T21:20:50.007Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-2759-aaf39ba69792-661b260299fd",
+      "track": "keccak-proving",
+      "pr": 2759,
+      "kind": "formal",
+      "contributor": "zuotu295",
+      "at": "2026-12-20T21:21:33.116Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-2772-d71974b126d5-576aefd8029e",
+      "track": "keccak-proving",
+      "pr": 2772,
+      "kind": "formal",
+      "contributor": "masfiyakhatun81-maker",
+      "at": "2026-12-20T21:38:07.499Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-2786-28d22a2731a1-9e0248bf141a",
+      "track": "keccak-proving",
+      "pr": 2786,
+      "kind": "formal",
+      "contributor": "halihalibt",
+      "at": "2026-12-20T21:57:49.197Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-2787-48a4d39e5573-288f71a13a2a",
+      "track": "keccak-proving",
+      "pr": 2787,
+      "kind": "formal",
+      "contributor": "gqzy1",
+      "at": "2026-12-20T21:58:34.229Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
     },
     {
       "id": "pr-7-44ae19c2bf86-e7c37fb31c45",
@@ -35580,6 +35652,18 @@
       "kind": "formal",
       "contributor": "jvkr352341",
       "at": "2026-12-20T20:47:37.567Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-4244-90f1bcd7d61b-bb1df59409f0",
+      "track": "pq-evm-blueprints",
+      "pr": 4244,
+      "kind": "formal",
+      "contributor": "xueziyao665",
+      "at": "2026-12-20T21:29:54.955Z",
       "family": "Unspecified",
       "model": null,
       "harness": null,
