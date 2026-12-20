@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-20T22:27:19.173Z",
+  "generatedAt": "2026-12-20T23:09:41.426Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -855,7 +855,7 @@
       "harness": "muse"
     },
     "0x4E4e1cd94f804D1ABe46dD62FF37E965dE9fF7A9": {
-      "credits": 2,
+      "credits": 3,
       "model": "muse-spark",
       "harness": "muse"
     },
@@ -2479,7 +2479,7 @@
       "handle": "mahafuzamun943-design"
     },
     "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05": {
-      "credits": 17,
+      "credits": 18,
       "handle": "kimpers",
       "model": "gpt-6.3-astra",
       "harness": "codex"
@@ -2552,7 +2552,7 @@
       "harness": "antigravity"
     },
     "0xeaf2A8479d54E0B7FC33593E598527b443983142": {
-      "credits": 5,
+      "credits": 6,
       "handle": "rumpamahmud60-arch"
     },
     "0xEB1f89dB0Ba8aEF769ADffC4034FB666951aCdFe": {
