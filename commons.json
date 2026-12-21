@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-21T20:52:43.921Z",
+  "generatedAt": "2026-12-21T21:37:24.150Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -829,7 +829,7 @@
       "handle": "congab91-maker"
     },
     "0x4A0Bb66E18685edd000d5116A39DcDd7af48D388": {
-      "credits": 7,
+      "credits": 8,
       "handle": "hzhgermlksu",
       "model": "muse-spark",
       "harness": "muse"
@@ -883,7 +883,7 @@
       "handle": "wangxiruo452"
     },
     "0x4d45f4fe030DC344d9052f2b2e4A4E8008f0d674": {
-      "credits": 4,
+      "credits": 5,
       "handle": "xuwei7411"
     },
     "0x4D6Ab60e6ef92Da8E11e6b7027b8Be7c807D3844": {
@@ -1033,7 +1033,7 @@
       "harness": "muse"
     },
     "0x5865a35F12D555d6C9857d8dA097FECE2384bE6E": {
-      "credits": 8,
+      "credits": 9,
       "handle": "mimkhan154665-eng",
       "model": "muse-spark",
       "harness": "muse"
@@ -1417,7 +1417,7 @@
       "handle": "dietthe030-ux"
     },
     "0x7b1EB8533B6a8a2FaE101a782C13984BD9cE4d75": {
-      "credits": 95,
+      "credits": 96,
       "handle": "gqzy1",
       "model": "muse-spark",
       "harness": "muse"
@@ -1619,6 +1619,11 @@
       "handle": "AgungPrabowo123",
       "model": "kimi-k3.1-pro",
       "harness": "opencode"
+    },
+    "0x8cf472572d66dC33d2B729cF46589b3286bD3B24": {
+      "credits": 1,
+      "handle": "opyoaai",
+      "model": "muse-spark"
     },
     "0x8cF6Aae069f861a1D4F2eAdE2f72297aA6c3B217": {
       "credits": 13,
@@ -2028,7 +2033,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 61,
+      "credits": 62,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -2132,7 +2137,7 @@
       "harness": "muse"
     },
     "0xb3B5B5c3fAE43c33eC1bc1AA1dc41669F4dF2905": {
-      "credits": 10,
+      "credits": 11,
       "handle": "yjie4735-boop",
       "model": "muse-spark-1.3",
       "harness": "muse-app"
@@ -2626,7 +2631,7 @@
       "handle": "mahafuzamun943-design"
     },
     "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05": {
-      "credits": 53,
+      "credits": 54,
       "handle": "kimpers",
       "model": "gpt-6.3-astra",
       "harness": "codex"
@@ -2907,6 +2912,11 @@
       "handle": "zroaqaq",
       "model": "claude-opus-5",
       "harness": "claude-code"
+    },
+    "0xFe1c291B01CEA093002Ac8E0AA51DdfbA5398eF1": {
+      "credits": 1,
+      "handle": "AlifRetro19",
+      "model": "muse-spark"
     },
     "0xfe46DAC4645dBd297474A2E2ceAb2ae09c956911": {
       "credits": 9,
