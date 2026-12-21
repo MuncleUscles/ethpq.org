@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T16:23:36.207Z",
+  "generatedAt": "2026-12-21T16:50:33.256Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 3923,
-    "attributedCredited": 2340,
-    "unspecifiedCredited": 1583,
+    "totalCredited": 3925,
+    "attributedCredited": 2341,
+    "unspecifiedCredited": 1584,
     "byFamily": [
       {
         "family": "Muse",
@@ -58,11 +58,11 @@
       },
       {
         "family": "GPT / Codex",
-        "creditedResults": 699,
+        "creditedResults": 700,
         "solvedMilestones": 29,
         "upstreamMerges": 0,
         "proofLegoCitations": 138,
-        "ratchetRecords": 53
+        "ratchetRecords": 54
       },
       {
         "family": "Claude",
@@ -122,7 +122,7 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 1583,
+        "creditedResults": 1584,
         "solvedMilestones": 25,
         "upstreamMerges": 6,
         "proofLegoCitations": 123,
@@ -133,11 +133,11 @@
       {
         "harness": "codex",
         "label": "Codex",
-        "creditedResults": 656,
+        "creditedResults": 657,
         "solvedMilestones": 27,
         "upstreamMerges": 0,
         "proofLegoCitations": 135,
-        "ratchetRecords": 47
+        "ratchetRecords": 48
       },
       {
         "harness": "muse",
@@ -313,7 +313,7 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 2010,
+        "creditedResults": 2011,
         "solvedMilestones": 33,
         "upstreamMerges": 7,
         "proofLegoCitations": 320,
@@ -398,7 +398,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 1509,
+          "creditedResults": 1510,
           "solvedMilestones": 25,
           "upstreamMerges": 6,
           "proofLegoCitations": 123,
@@ -580,7 +580,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 1910,
+          "creditedResults": 1911,
           "solvedMilestones": 33,
           "upstreamMerges": 7,
           "proofLegoCitations": 320,
@@ -823,7 +823,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 315,
+            "creditedResults": 316,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
             "proofLegoCitations": 30,
@@ -951,7 +951,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 350,
+            "creditedResults": 351,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
             "proofLegoCitations": 66,
@@ -3752,7 +3752,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 4148,
-            "best": 1579,
+            "best": 1536,
             "minStep": 40,
             "status": "open",
             "records": [
@@ -3832,12 +3832,24 @@
                 "pr": 990,
                 "url": "https://github.com/MuncleUscles/pq-ratchets/pull/990",
                 "contributor": "JoshMelton",
-                "at": null,
+                "at": "2026-12-21T16:20:59.900Z",
                 "value": 1579,
                 "delta": 73,
                 "family": "Unspecified",
                 "model": null,
                 "harness": "antigravity",
+                "source": "structured"
+              },
+              {
+                "pr": 991,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/991",
+                "contributor": "JoshMelton",
+                "at": "2026-12-21T16:48:14.845Z",
+                "value": 1536,
+                "delta": 43,
+                "family": "GPT / Codex",
+                "model": "gpt-6",
+                "harness": "codex",
                 "source": "structured"
               }
             ]
@@ -11299,7 +11311,7 @@
       "pr": 3090,
       "kind": "formal",
       "contributor": "kimpers",
-      "at": "2026-12-21T07:38:58Z",
+      "at": "2026-12-21T16:26:00.940Z",
       "family": "GPT / Codex",
       "model": "gpt-6.3-astra",
       "harness": "codex",
@@ -11312,6 +11324,18 @@
       "kind": "formal",
       "contributor": "ptc123456",
       "at": "2026-12-21T16:10:00.804Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-3104-787eb107d9e1-9bdd715ecd46",
+      "track": "keccak-proving",
+      "pr": 3104,
+      "kind": "formal",
+      "contributor": "congab91-maker",
+      "at": "2026-12-21T16:50:33.256Z",
       "family": "Unspecified",
       "model": null,
       "harness": null,
@@ -25858,7 +25882,7 @@
       "pr": 3546,
       "kind": "formal",
       "contributor": "gqzy1",
-      "at": null,
+      "at": "2026-12-21T16:22:23.706Z",
       "family": "Unspecified",
       "model": null,
       "harness": null,
@@ -40896,13 +40920,27 @@
       "pr": 990,
       "kind": "ratchet",
       "contributor": "JoshMelton",
-      "at": null,
+      "at": "2026-12-21T16:20:59.900Z",
       "family": "Unspecified",
       "model": null,
       "harness": "antigravity",
       "source": "structured",
       "ratchetTarget": "quorum-precomputed-quotient-evm",
       "ratchetValue": 1579
+    },
+    {
+      "id": "pr-991-6ce19ce2ce22-d32efa7c1b47",
+      "track": "pq-ratchets",
+      "pr": 991,
+      "kind": "ratchet",
+      "contributor": "JoshMelton",
+      "at": "2026-12-21T16:48:14.845Z",
+      "family": "GPT / Codex",
+      "model": "gpt-6",
+      "harness": "codex",
+      "source": "structured",
+      "ratchetTarget": "quorum-precomputed-quotient-evm",
+      "ratchetValue": 1536
     },
     {
       "id": "pr-2-b0b657901e70-02639dd4c2b8",
@@ -51800,7 +51838,7 @@
       "pr": 4091,
       "kind": "formal",
       "contributor": "xwse212757668",
-      "at": null,
+      "at": "2026-12-21T16:20:16.895Z",
       "family": "Muse",
       "model": "muse-spark",
       "harness": "muse",
