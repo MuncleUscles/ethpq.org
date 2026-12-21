@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T22:14:30.742Z",
+  "generatedAt": "2026-12-21T22:36:07.649Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,13 +44,13 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 3960,
-    "attributedCredited": 2365,
+    "totalCredited": 3962,
+    "attributedCredited": 2367,
     "unspecifiedCredited": 1595,
     "byFamily": [
       {
         "family": "Muse",
-        "creditedResults": 887,
+        "creditedResults": 888,
         "solvedMilestones": 1,
         "upstreamMerges": 0,
         "proofLegoCitations": 43,
@@ -58,11 +58,11 @@
       },
       {
         "family": "GPT / Codex",
-        "creditedResults": 715,
+        "creditedResults": 716,
         "solvedMilestones": 29,
         "upstreamMerges": 0,
         "proofLegoCitations": 140,
-        "ratchetRecords": 58
+        "ratchetRecords": 59
       },
       {
         "family": "Claude",
@@ -133,16 +133,16 @@
       {
         "harness": "codex",
         "label": "Codex",
-        "creditedResults": 672,
+        "creditedResults": 673,
         "solvedMilestones": 27,
         "upstreamMerges": 0,
         "proofLegoCitations": 137,
-        "ratchetRecords": 52
+        "ratchetRecords": 53
       },
       {
         "harness": "muse",
         "label": "muse",
-        "creditedResults": 638,
+        "creditedResults": 639,
         "solvedMilestones": 0,
         "upstreamMerges": 0,
         "proofLegoCitations": 9,
@@ -326,7 +326,7 @@
       "byFamily": [
         {
           "family": "Muse",
-          "creditedResults": 878,
+          "creditedResults": 879,
           "solvedMilestones": 1,
           "upstreamMerges": 0,
           "proofLegoCitations": 43,
@@ -409,7 +409,7 @@
         {
           "harness": "muse",
           "label": "muse",
-          "creditedResults": 632,
+          "creditedResults": 633,
           "solvedMilestones": 0,
           "upstreamMerges": 0,
           "proofLegoCitations": 9,
@@ -783,7 +783,7 @@
           },
           {
             "family": "Muse",
-            "creditedResults": 86,
+            "creditedResults": 87,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 9,
@@ -843,7 +843,7 @@
           {
             "harness": "muse",
             "label": "muse",
-            "creditedResults": 66,
+            "creditedResults": 67,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 0,
@@ -3638,7 +3638,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 62699,
-            "best": 3811,
+            "best": 3162,
             "minStep": 630,
             "status": "open",
             "records": [
@@ -3737,6 +3737,18 @@
                 "model": null,
                 "harness": null,
                 "source": "none"
+              },
+              {
+                "pr": 998,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/998",
+                "contributor": "kethcode",
+                "at": "2026-12-21T22:31:45.998Z",
+                "value": 3162,
+                "delta": 649,
+                "family": "GPT / Codex",
+                "model": "gpt-6",
+                "harness": "codex",
+                "source": "structured"
               }
             ]
           },
@@ -11552,6 +11564,18 @@
       "kind": "formal",
       "contributor": "ospwebiaxnd",
       "at": "2026-12-21T22:14:30.742Z",
+      "family": "Muse",
+      "model": "muse-spark",
+      "harness": "muse",
+      "source": "structured"
+    },
+    {
+      "id": "pr-3188-117e4954b682-9d41155c032e",
+      "track": "keccak-proving",
+      "pr": 3188,
+      "kind": "formal",
+      "contributor": "harklessallegretta88113-oss",
+      "at": "2026-12-21T22:36:07.649Z",
       "family": "Muse",
       "model": "muse-spark",
       "harness": "muse",
@@ -41249,6 +41273,20 @@
       "source": "structured",
       "ratchetTarget": "ethdilithium-nttfw256-evm",
       "ratchetValue": 22738
+    },
+    {
+      "id": "pr-998-8d15c337c75c-88cc30334b12",
+      "track": "pq-ratchets",
+      "pr": 998,
+      "kind": "ratchet",
+      "contributor": "kethcode",
+      "at": "2026-12-21T22:31:45.998Z",
+      "family": "GPT / Codex",
+      "model": "gpt-6",
+      "harness": "codex",
+      "source": "structured",
+      "ratchetTarget": "whir-johnson128-coset8-evm",
+      "ratchetValue": 3162
     },
     {
       "id": "pr-2-b0b657901e70-02639dd4c2b8",
