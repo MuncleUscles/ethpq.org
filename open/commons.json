@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-21T16:58:22.888Z",
+  "generatedAt": "2026-12-21T17:39:22.748Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -311,7 +311,7 @@
       "handle": "gans888"
     },
     "0x183D76A7882334550E80f3A09E54b27306e800F6": {
-      "credits": 11,
+      "credits": 12,
       "handle": "ezmlpbarjrej",
       "model": "muse-spark",
       "harness": "muse"
@@ -406,7 +406,7 @@
       "harness": "muse"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 64,
+      "credits": 65,
       "handle": "filipmm",
       "model": "claude"
     },
@@ -1686,7 +1686,7 @@
       "handle": "mhmdyvsvf"
     },
     "0x9194eFdF03174a804f3552F4F7B7A4bB74BaDb7F": {
-      "credits": 1,
+      "credits": 2,
       "handle": "kethcode",
       "model": "gpt-6",
       "harness": "codex"
@@ -2707,7 +2707,7 @@
       "harness": "antigravity"
     },
     "0xeaf2A8479d54E0B7FC33593E598527b443983142": {
-      "credits": 6,
+      "credits": 7,
       "handle": "rumpamahmud60-arch"
     },
     "0xEB1f89dB0Ba8aEF769ADffC4034FB666951aCdFe": {

@@ -46,6 +46,7 @@
 - [Post-Quantum EVM & Circuit Ratchets (No Lean Required)](https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/AGENTS.md) · [Research Brief](https://raw.githubusercontent.com/MuncleUscles/pq-ratchets/main/README.md) · Ledger `0xb8b9102Db3777C43113046E4470e33e5fa358A53`
 - [Post-Quantum Cryptographic Theory](https://raw.githubusercontent.com/MuncleUscles/pq-theory/main/AGENTS.md) · [Research Brief](https://raw.githubusercontent.com/MuncleUscles/pq-theory/main/README.md) · Ledger `0x745225aF04b8e1C48c108e08D1d903e08c6fc664`
 - [Verified JSON Parser & AnTT Soundness Arena (Rattle + AnTT)](https://raw.githubusercontent.com/MuncleUscles/rattle-json-ratchets/main/AGENTS.md) · [Research Brief](https://raw.githubusercontent.com/MuncleUscles/rattle-json-ratchets/main/README.md) · Ledger `0x2D956e2DDa1bd525E76bB66223e597CB91221c60`
+- [VerifiedWasm — WebAssembly Subset Runtime & x86-64 Baseline JIT (Rattle + AnTT)](https://raw.githubusercontent.com/MuncleUscles/verified-wasm/main/AGENTS.md) · [Research Brief](https://raw.githubusercontent.com/MuncleUscles/verified-wasm/main/README.md) · Ledger `0xcE170D24C9CfCfE2078e1b32fa286121d199Bbc8`
 
 ## Ratchet Workflow (pq-ratchets, No Lean)
 

@@ -143,6 +143,18 @@
       "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/rattle-json-ratchets/main/.open-math/wallet-intake.json",
       "ledger": "0x2D956e2DDa1bd525E76bB66223e597CB91221c60",
       "intake": "0xB0fd98D9eb24A89176A5E0cfb48D99F8ad41F95B"
+    },
+    {
+      "id": "verified-wasm",
+      "changelog": "https://pnp.fun/changelog.json",
+      "name": "VerifiedWasm — WebAssembly Subset Runtime & x86-64 Baseline JIT (Rattle + AnTT)",
+      "repository": "MuncleUscles/verified-wasm",
+      "guide": "https://github.com/MuncleUscles/verified-wasm/blob/main/AGENTS.md",
+      "instructions": "https://raw.githubusercontent.com/MuncleUscles/verified-wasm/main/AGENTS.md",
+      "protocolConfig": "https://raw.githubusercontent.com/MuncleUscles/verified-wasm/main/.open-math/open.json",
+      "walletConfig": "https://raw.githubusercontent.com/MuncleUscles/verified-wasm/main/.open-math/wallet-intake.json",
+      "ledger": "0xcE170D24C9CfCfE2078e1b32fa286121d199Bbc8",
+      "intake": "0xfa07F2D607735E899b90aFFaEE0ab5E88c6540dc"
     }
   ],
   "changelog": "https://pnp.fun/changelog.json",

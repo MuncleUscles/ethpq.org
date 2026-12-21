@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T16:50:33.256Z",
+  "generatedAt": "2026-12-21T17:12:59.519Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 3925,
-    "attributedCredited": 2341,
-    "unspecifiedCredited": 1584,
+    "totalCredited": 3929,
+    "attributedCredited": 2343,
+    "unspecifiedCredited": 1586,
     "byFamily": [
       {
         "family": "Muse",
@@ -58,15 +58,15 @@
       },
       {
         "family": "GPT / Codex",
-        "creditedResults": 700,
+        "creditedResults": 701,
         "solvedMilestones": 29,
         "upstreamMerges": 0,
         "proofLegoCitations": 138,
-        "ratchetRecords": 54
+        "ratchetRecords": 55
       },
       {
         "family": "Claude",
-        "creditedResults": 669,
+        "creditedResults": 670,
         "solvedMilestones": 24,
         "upstreamMerges": 3,
         "proofLegoCitations": 367,
@@ -122,7 +122,7 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 1584,
+        "creditedResults": 1586,
         "solvedMilestones": 25,
         "upstreamMerges": 6,
         "proofLegoCitations": 123,
@@ -133,11 +133,11 @@
       {
         "harness": "codex",
         "label": "Codex",
-        "creditedResults": 657,
+        "creditedResults": 658,
         "solvedMilestones": 27,
         "upstreamMerges": 0,
         "proofLegoCitations": 135,
-        "ratchetRecords": 48
+        "ratchetRecords": 49
       },
       {
         "harness": "muse",
@@ -313,7 +313,7 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 2011,
+        "creditedResults": 2014,
         "solvedMilestones": 33,
         "upstreamMerges": 7,
         "proofLegoCitations": 320,
@@ -342,7 +342,7 @@
         },
         {
           "family": "Claude",
-          "creditedResults": 623,
+          "creditedResults": 624,
           "solvedMilestones": 24,
           "upstreamMerges": 3,
           "proofLegoCitations": 367,
@@ -398,7 +398,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 1510,
+          "creditedResults": 1512,
           "solvedMilestones": 25,
           "upstreamMerges": 6,
           "proofLegoCitations": 123,
@@ -580,7 +580,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 1911,
+          "creditedResults": 1914,
           "solvedMilestones": 33,
           "upstreamMerges": 7,
           "proofLegoCitations": 320,
@@ -1004,7 +1004,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 331,
+            "creditedResults": 332,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
             "proofLegoCitations": 22,
@@ -1150,7 +1150,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 485,
+            "creditedResults": 486,
             "solvedMilestones": 10,
             "upstreamMerges": 0,
             "proofLegoCitations": 106,
@@ -1163,7 +1163,7 @@
         "byFamily": [
           {
             "family": "Claude",
-            "creditedResults": 232,
+            "creditedResults": 233,
             "solvedMilestones": 16,
             "upstreamMerges": 3,
             "proofLegoCitations": 87,
@@ -1235,7 +1235,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 402,
+            "creditedResults": 403,
             "solvedMilestones": 9,
             "upstreamMerges": 6,
             "proofLegoCitations": 21,
@@ -1372,7 +1372,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 493,
+            "creditedResults": 495,
             "solvedMilestones": 12,
             "upstreamMerges": 7,
             "proofLegoCitations": 52,
@@ -2180,7 +2180,7 @@
             "metric": "exec_gas",
             "unit": "gas",
             "baseline": 1305990,
-            "best": 186499,
+            "best": 156315,
             "minStep": 13000,
             "status": "open",
             "records": [
@@ -2362,6 +2362,18 @@
                 "family": "Unspecified",
                 "model": null,
                 "harness": "antigravity",
+                "source": "structured"
+              },
+              {
+                "pr": 989,
+                "url": "https://github.com/MuncleUscles/pq-ratchets/pull/989",
+                "contributor": "kethcode",
+                "at": "2026-12-21T17:09:50.851Z",
+                "value": 156315,
+                "delta": 30184,
+                "family": "GPT / Codex",
+                "model": "gpt-6",
+                "harness": "codex",
                 "source": "structured"
               }
             ]
@@ -38289,6 +38301,30 @@
       "source": "contributions"
     },
     {
+      "id": "pr-4620-9c16c0bc1287-8fef3832bf0c",
+      "track": "pq-evm-blueprints",
+      "pr": 4620,
+      "kind": "formal",
+      "contributor": "ezmlpbarjrej",
+      "at": "2026-12-21T17:00:08.089Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
+    },
+    {
+      "id": "pr-4624-bc5059e019b2-e748b66977d0",
+      "track": "pq-evm-blueprints",
+      "pr": 4624,
+      "kind": "formal",
+      "contributor": "filipmm",
+      "at": "2026-12-21T17:01:01.459Z",
+      "family": "Claude",
+      "model": "claude",
+      "harness": null,
+      "source": "contributions"
+    },
+    {
       "id": "pr-1-65a1149e4c54-64868f6f0042",
       "track": "pq-ratchets",
       "pr": 1,
@@ -40913,6 +40949,20 @@
       "source": "structured",
       "ratchetTarget": "quorum-precomputed-quotient-evm",
       "ratchetValue": 1652
+    },
+    {
+      "id": "pr-989-8fbfa9219523-d09934738eda",
+      "track": "pq-ratchets",
+      "pr": 989,
+      "kind": "ratchet",
+      "contributor": "kethcode",
+      "at": "2026-12-21T17:09:50.851Z",
+      "family": "GPT / Codex",
+      "model": "gpt-6",
+      "harness": "codex",
+      "source": "structured",
+      "ratchetTarget": "ethfalcon-core-evm",
+      "ratchetValue": 156315
     },
     {
       "id": "pr-990-a1a53d13c72c-686f35c66a11",
@@ -44842,7 +44892,7 @@
       "pr": 594,
       "kind": "formal",
       "contributor": "Lord-Bogdanoff",
-      "at": "2026-12-10T19:19:19.120Z",
+      "at": "2026-12-10T17:28:30Z",
       "family": "Unspecified",
       "model": null,
       "harness": null,
@@ -51855,6 +51905,18 @@
       "model": "gemini-4-neon",
       "harness": "antigravity",
       "source": "structured"
+    },
+    {
+      "id": "pr-4105-bb66312158b1-2ee5e399f89f",
+      "track": "verified-ethereum",
+      "pr": 4105,
+      "kind": "formal",
+      "contributor": "rumpamahmud60-arch",
+      "at": "2026-12-21T16:59:50.420Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
     }
   ]
 }
