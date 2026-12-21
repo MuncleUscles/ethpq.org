@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-21T14:46:07.847Z",
+  "generatedAt": "2026-12-21T14:54:00.851Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -406,7 +406,7 @@
       "harness": "muse"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 59,
+      "credits": 60,
       "handle": "filipmm",
       "model": "claude"
     },
@@ -1416,7 +1416,7 @@
       "handle": "dietthe030-ux"
     },
     "0x7b1EB8533B6a8a2FaE101a782C13984BD9cE4d75": {
-      "credits": 92,
+      "credits": 93,
       "handle": "gqzy1",
       "model": "muse-spark",
       "harness": "muse"
@@ -2069,6 +2069,10 @@
       "model": "muse-spark",
       "harness": "muse"
     },
+    "0xaf04E1cC649f8b56d98263ef752547784232008E": {
+      "credits": 1,
+      "harness": "cursor"
+    },
     "0xAF070ddA24c646Ba2C56317490Ab49BcBE52bd7E": {
       "credits": 2,
       "handle": "harklessallegretta88113-oss",
@@ -2313,7 +2317,7 @@
       "harness": "muse"
     },
     "0xC5Dcc18f5b320CBc9873c01Ba3df2876690D002C": {
-      "credits": 80,
+      "credits": 81,
       "handle": "JspIIV",
       "model": "codex",
       "harness": "codex"
