@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T22:36:07.649Z",
+  "generatedAt": "2026-12-21T23:08:58.095Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,8 +44,8 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 3962,
-    "attributedCredited": 2367,
+    "totalCredited": 3963,
+    "attributedCredited": 2368,
     "unspecifiedCredited": 1595,
     "byFamily": [
       {
@@ -58,7 +58,7 @@
       },
       {
         "family": "GPT / Codex",
-        "creditedResults": 716,
+        "creditedResults": 717,
         "solvedMilestones": 29,
         "upstreamMerges": 0,
         "proofLegoCitations": 140,
@@ -133,7 +133,7 @@
       {
         "harness": "codex",
         "label": "Codex",
-        "creditedResults": 673,
+        "creditedResults": 674,
         "solvedMilestones": 27,
         "upstreamMerges": 0,
         "proofLegoCitations": 137,
@@ -334,7 +334,7 @@
         },
         {
           "family": "GPT / Codex",
-          "creditedResults": 657,
+          "creditedResults": 658,
           "solvedMilestones": 29,
           "upstreamMerges": 0,
           "proofLegoCitations": 140,
@@ -418,7 +418,7 @@
         {
           "harness": "codex",
           "label": "Codex",
-          "creditedResults": 620,
+          "creditedResults": 621,
           "solvedMilestones": 27,
           "upstreamMerges": 0,
           "proofLegoCitations": 137,
@@ -775,7 +775,7 @@
         "byFamily": [
           {
             "family": "GPT / Codex",
-            "creditedResults": 162,
+            "creditedResults": 163,
             "solvedMilestones": 14,
             "upstreamMerges": 0,
             "proofLegoCitations": 79,
@@ -834,7 +834,7 @@
           {
             "harness": "codex",
             "label": "Codex",
-            "creditedResults": 159,
+            "creditedResults": 160,
             "solvedMilestones": 14,
             "upstreamMerges": 0,
             "proofLegoCitations": 77,
@@ -11580,6 +11580,18 @@
       "model": "muse-spark",
       "harness": "muse",
       "source": "structured"
+    },
+    {
+      "id": "pr-3197-a598863341dd-2539eaa1d821",
+      "track": "keccak-proving",
+      "pr": 3197,
+      "kind": "formal",
+      "contributor": "alaminvyn",
+      "at": "2026-12-21T23:08:58.095Z",
+      "family": "GPT / Codex",
+      "model": "codex",
+      "harness": "codex",
+      "source": "contributions"
     },
     {
       "id": "pr-7-44ae19c2bf86-e7c37fb31c45",
