@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T22:46:55.605Z",
+  "generatedAt": "2026-12-22T23:09:26.733Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,9 +44,9 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 4240,
+    "totalCredited": 4241,
     "attributedCredited": 2524,
-    "unspecifiedCredited": 1716,
+    "unspecifiedCredited": 1717,
     "byFamily": [
       {
         "family": "Muse",
@@ -122,7 +122,7 @@
       },
       {
         "family": "Unspecified",
-        "creditedResults": 1716,
+        "creditedResults": 1717,
         "solvedMilestones": 25,
         "upstreamMerges": 6,
         "proofLegoCitations": 155,
@@ -313,7 +313,7 @@
       {
         "harness": "unspecified",
         "label": "Unspecified",
-        "creditedResults": 2170,
+        "creditedResults": 2171,
         "solvedMilestones": 33,
         "upstreamMerges": 7,
         "proofLegoCitations": 368,
@@ -398,7 +398,7 @@
         },
         {
           "family": "Unspecified",
-          "creditedResults": 1642,
+          "creditedResults": 1643,
           "solvedMilestones": 25,
           "upstreamMerges": 6,
           "proofLegoCitations": 155,
@@ -580,7 +580,7 @@
         {
           "harness": "unspecified",
           "label": "Unspecified",
-          "creditedResults": 2070,
+          "creditedResults": 2071,
           "solvedMilestones": 33,
           "upstreamMerges": 7,
           "proofLegoCitations": 368,
@@ -823,7 +823,7 @@
           },
           {
             "family": "Unspecified",
-            "creditedResults": 342,
+            "creditedResults": 343,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
             "proofLegoCitations": 56,
@@ -951,7 +951,7 @@
           {
             "harness": "unspecified",
             "label": "Unspecified",
-            "creditedResults": 379,
+            "creditedResults": 380,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
             "proofLegoCitations": 108,
@@ -12312,6 +12312,18 @@
       "model": "muse-spark",
       "harness": "muse",
       "source": "structured"
+    },
+    {
+      "id": "pr-3461-54237b468156-814369367f6d",
+      "track": "keccak-proving",
+      "pr": 3461,
+      "kind": "formal",
+      "contributor": "ptc123456",
+      "at": "2026-12-22T23:09:26.733Z",
+      "family": "Unspecified",
+      "model": null,
+      "harness": null,
+      "source": "none"
     },
     {
       "id": "pr-3487-6984a57a129e-53bf8861a6a2",
