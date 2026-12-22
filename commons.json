@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-22T10:30:30.612Z",
+  "generatedAt": "2026-12-22T11:09:05.001Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -104,7 +104,7 @@
       "harness": "muse"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 95,
+      "credits": 96,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -761,7 +761,7 @@
       "harness": "muse"
     },
     "0x424f1e9f681E35E3CaC06595013C16edCe6CD360": {
-      "credits": 7,
+      "credits": 8,
       "handle": "lijiayu4445",
       "model": "muse-spark",
       "harness": "muse"
@@ -1430,7 +1430,7 @@
       "handle": "dietthe030-ux"
     },
     "0x7b1EB8533B6a8a2FaE101a782C13984BD9cE4d75": {
-      "credits": 97,
+      "credits": 98,
       "handle": "gqzy1",
       "model": "muse-spark",
       "harness": "muse"
@@ -1477,7 +1477,7 @@
       "handle": "itenev"
     },
     "0x7de76c3407C7f6Cc84D608Ef08e036635946FfC2": {
-      "credits": 4,
+      "credits": 5,
       "handle": "rmib593193352",
       "model": "muse-spark",
       "harness": "muse"
@@ -1856,7 +1856,7 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 150,
+      "credits": 151,
       "handle": "PowerVANO",
       "model": "claude",
       "harness": "claude-code"
@@ -2177,7 +2177,7 @@
       "handle": "Duniakinky"
     },
     "0xB47757Fb0dcEA0F153866A02077776153C14aa25": {
-      "credits": 2,
+      "credits": 3,
       "handle": "zengjingsi",
       "model": "ai-assistant",
       "harness": "workbuddy"
@@ -2599,7 +2599,7 @@
       "handle": "KubtheBeast"
     },
     "0xdf951C890dC37866a752306B5164924cae3334B7": {
-      "credits": 11,
+      "credits": 12,
       "handle": "pao2c1",
       "model": "muse",
       "harness": "codex"
@@ -2646,11 +2646,11 @@
       "harness": "claude-code"
     },
     "0xE45819947B9888B023696C915321B9370bc695e2": {
-      "credits": 4,
+      "credits": 5,
       "handle": "mahafuzamun943-design"
     },
     "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05": {
-      "credits": 83,
+      "credits": 84,
       "handle": "kimpers",
       "model": "codex",
       "harness": "codex"
