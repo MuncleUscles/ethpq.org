@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T20:13:24.505Z",
+  "generatedAt": "2026-12-22T21:10:33.805Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,13 +44,13 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 4239,
-    "attributedCredited": 2523,
+    "totalCredited": 4240,
+    "attributedCredited": 2524,
     "unspecifiedCredited": 1716,
     "byFamily": [
       {
         "family": "Muse",
-        "creditedResults": 948,
+        "creditedResults": 949,
         "solvedMilestones": 1,
         "upstreamMerges": 0,
         "proofLegoCitations": 59,
@@ -142,7 +142,7 @@
       {
         "harness": "muse",
         "label": "muse",
-        "creditedResults": 677,
+        "creditedResults": 678,
         "solvedMilestones": 0,
         "upstreamMerges": 0,
         "proofLegoCitations": 12,
@@ -326,7 +326,7 @@
       "byFamily": [
         {
           "family": "Muse",
-          "creditedResults": 939,
+          "creditedResults": 940,
           "solvedMilestones": 1,
           "upstreamMerges": 0,
           "proofLegoCitations": 59,
@@ -418,7 +418,7 @@
         {
           "harness": "muse",
           "label": "muse",
-          "creditedResults": 671,
+          "creditedResults": 672,
           "solvedMilestones": 0,
           "upstreamMerges": 0,
           "proofLegoCitations": 12,
@@ -783,7 +783,7 @@
           },
           {
             "family": "Muse",
-            "creditedResults": 97,
+            "creditedResults": 98,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 21,
@@ -843,7 +843,7 @@
           {
             "harness": "muse",
             "label": "muse",
-            "creditedResults": 75,
+            "creditedResults": 76,
             "solvedMilestones": 0,
             "upstreamMerges": 0,
             "proofLegoCitations": 0,
@@ -12299,6 +12299,18 @@
       "family": "GPT / Codex",
       "model": "gpt-6.3-astra",
       "harness": "codex",
+      "source": "structured"
+    },
+    {
+      "id": "pr-3454-b6907b26d8b5-4cb96fe0d6a2",
+      "track": "keccak-proving",
+      "pr": 3454,
+      "kind": "formal",
+      "contributor": "lingjiu556-ui",
+      "at": "2026-12-22T21:10:33.805Z",
+      "family": "Muse",
+      "model": "muse-spark",
+      "harness": "muse",
       "source": "structured"
     },
     {
