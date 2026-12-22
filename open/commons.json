@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-22T17:25:35.135Z",
+  "generatedAt": "2026-12-22T18:31:34.806Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -1295,7 +1295,7 @@
       "harness": "muse"
     },
     "0x6d5eb96f15452fA0Ca0cd86A807be63e1cb4fF52": {
-      "credits": 3,
+      "credits": 4,
       "handle": "cevdiqgfreaaw",
       "model": "muse",
       "harness": "muse"
@@ -1533,7 +1533,7 @@
       "handle": "yujuhao"
     },
     "0x84E033762a0386dF7F2434aA27ad071Bb03ba708": {
-      "credits": 7,
+      "credits": 8,
       "handle": "chenmoyan77",
       "model": "muse-spark",
       "harness": "muse"
@@ -2650,7 +2650,7 @@
       "handle": "mahafuzamun943-design"
     },
     "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05": {
-      "credits": 92,
+      "credits": 93,
       "handle": "kimpers",
       "model": "gpt-6.3-astra",
       "harness": "codex"
@@ -2852,7 +2852,7 @@
       "harness": "genlayer-portal"
     },
     "0xF7BfAEcfFAF7414236231a2701Df8c192311900A": {
-      "credits": 1,
+      "credits": 2,
       "handle": "vlomgrytsert",
       "model": "muse-spark",
       "harness": "muse"
