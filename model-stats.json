@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T21:10:33.805Z",
+  "generatedAt": "2026-12-22T22:46:55.605Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -125,7 +125,7 @@
         "creditedResults": 1716,
         "solvedMilestones": 25,
         "upstreamMerges": 6,
-        "proofLegoCitations": 152,
+        "proofLegoCitations": 155,
         "ratchetRecords": 72
       }
     ],
@@ -316,7 +316,7 @@
         "creditedResults": 2170,
         "solvedMilestones": 33,
         "upstreamMerges": 7,
-        "proofLegoCitations": 365,
+        "proofLegoCitations": 368,
         "ratchetRecords": 98
       }
     ]
@@ -401,7 +401,7 @@
           "creditedResults": 1642,
           "solvedMilestones": 25,
           "upstreamMerges": 6,
-          "proofLegoCitations": 152,
+          "proofLegoCitations": 155,
           "ratchetRecords": 0
         }
       ],
@@ -583,7 +583,7 @@
           "creditedResults": 2070,
           "solvedMilestones": 33,
           "upstreamMerges": 7,
-          "proofLegoCitations": 365,
+          "proofLegoCitations": 368,
           "ratchetRecords": 0
         }
       ]
@@ -826,7 +826,7 @@
             "creditedResults": 342,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
-            "proofLegoCitations": 53,
+            "proofLegoCitations": 56,
             "ratchetRecords": 0
           }
         ],
@@ -954,7 +954,7 @@
             "creditedResults": 379,
             "solvedMilestones": 5,
             "upstreamMerges": 0,
-            "proofLegoCitations": 105,
+            "proofLegoCitations": 108,
             "ratchetRecords": 0
           }
         ]
