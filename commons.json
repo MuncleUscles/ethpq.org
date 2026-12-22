@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-22T08:41:36.378Z",
+  "generatedAt": "2026-12-22T09:31:05.790Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -104,7 +104,7 @@
       "harness": "muse"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 91,
+      "credits": 93,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -359,7 +359,7 @@
       "harness": "openclaw"
     },
     "0x1cCF32BeF7Dca3fA4446e51935f2070c478ffA8E": {
-      "credits": 17,
+      "credits": 18,
       "handle": "rojinasharkar55-eng",
       "model": "muse-spark",
       "harness": "muse"
@@ -432,7 +432,7 @@
       "handle": "webski101"
     },
     "0x21Ec313ec0fcD2E91593f5F2Eae9577e12c0112F": {
-      "credits": 8,
+      "credits": 9,
       "handle": "gqcrtjeyqkof"
     },
     "0x228cB5c79Ec05a39590f0B3Db097EB365a0373ae": {
@@ -1156,7 +1156,7 @@
       "handle": "tenkzhee"
     },
     "0x61A20910667331e7507e2c3B7442816D82446601": {
-      "credits": 42,
+      "credits": 43,
       "handle": "brilliantnodes",
       "model": "claude-fable-5-2",
       "harness": "claude-code"
@@ -1635,7 +1635,7 @@
       "model": "muse-spark"
     },
     "0x8cF6Aae069f861a1D4F2eAdE2f72297aA6c3B217": {
-      "credits": 13,
+      "credits": 14,
       "handle": "kxqcoamfb",
       "model": "muse"
     },
@@ -1670,7 +1670,7 @@
       "handle": "chitrakhi554-hub"
     },
     "0x8E1c15F099CD4Ad1Ae93d7467911023f446414C3": {
-      "credits": 16,
+      "credits": 17,
       "handle": "jvkr352341",
       "model": "muse-spark"
     },
@@ -1851,7 +1851,7 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 148,
+      "credits": 149,
       "handle": "PowerVANO",
       "model": "claude",
       "harness": "claude-code"
@@ -1884,7 +1884,7 @@
       "harness": "muse"
     },
     "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb": {
-      "credits": 45,
+      "credits": 46,
       "handle": "Evernode1",
       "model": "muse-spark",
       "harness": "muse"
@@ -2645,7 +2645,7 @@
       "handle": "mahafuzamun943-design"
     },
     "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05": {
-      "credits": 78,
+      "credits": 79,
       "handle": "kimpers",
       "model": "gpt-6.3-astra",
       "harness": "codex"
@@ -2973,7 +2973,7 @@
       "model": "muse"
     },
     "0xFFc4dF0699432CE147477b188a207EA393Cb4CF9": {
-      "credits": 12,
+      "credits": 13,
       "handle": "mariyakho35-bot"
     }
   }
