@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-23T14:15:57.514Z",
+  "generatedAt": "2026-12-23T14:37:43.823Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -110,7 +110,7 @@
       "harness": "muse"
     },
     "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3": {
-      "credits": 120,
+      "credits": 121,
       "handle": "kirilaa",
       "model": "codex",
       "harness": "codex"
@@ -755,7 +755,7 @@
       "harness": "muse"
     },
     "0x41562fea8d28f4Ae94410079733594E3FE1a44D6": {
-      "credits": 6,
+      "credits": 7,
       "handle": "zhengyi44",
       "model": "claude-fable-5"
     },
@@ -2043,7 +2043,7 @@
       "harness": "muse"
     },
     "0xa9BD42CA48F06e317d5c84D3AD515C87C86dEa3C": {
-      "credits": 6,
+      "credits": 7,
       "handle": "ckxr5019290",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -2525,11 +2525,11 @@
       "handle": "tanmu1145"
     },
     "0xD56F4FF59aDc02f38B6C28fA769EDBbc23607D37": {
-      "credits": 26,
+      "credits": 27,
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 179,
+      "credits": 181,
       "handle": "playfaculty",
       "model": "gpt-6.3-astra",
       "harness": "pi"
