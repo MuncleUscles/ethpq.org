@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-23T14:37:43.823Z",
+  "generatedAt": "2026-12-23T16:51:43.240Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -322,7 +322,7 @@
       "handle": "gans888"
     },
     "0x183D76A7882334550E80f3A09E54b27306e800F6": {
-      "credits": 21,
+      "credits": 22,
       "handle": "ezmlpbarjrej",
       "model": "muse-spark",
       "harness": "muse"
@@ -364,7 +364,7 @@
       "harness": "openclaw"
     },
     "0x1cCF32BeF7Dca3fA4446e51935f2070c478ffA8E": {
-      "credits": 20,
+      "credits": 21,
       "handle": "rojinasharkar55-eng",
       "model": "muse-spark",
       "harness": "muse"
@@ -407,7 +407,7 @@
       "harness": "muse"
     },
     "0x1F6D3A6E9dbE4F3c5F9839120B0F8E8c8410BaB0": {
-      "credits": 5,
+      "credits": 6,
       "handle": "sanjanarahman8818-crypto"
     },
     "0x20C6814e3107e4Bafe15d392c0db059929A0b1e2": {
@@ -1103,7 +1103,7 @@
       "harness": "muse"
     },
     "0x5ec86ff8f90f8f4EaADA553c4c8A5FC5189fcaf8": {
-      "credits": 2,
+      "credits": 3,
       "handle": "Afnandevp",
       "harness": "antigravity"
     },
@@ -1334,7 +1334,7 @@
       "handle": "Xanthe58"
     },
     "0x6Ec81A108BB9244F7e972d354502E70BD7d25EA2": {
-      "credits": 18,
+      "credits": 19,
       "handle": "mhnfaenenrdrg",
       "model": "muse"
     },
@@ -2238,7 +2238,7 @@
       "handle": "yuww369"
     },
     "0xB9ad71895bd22E280C43d15171D4E4A336a45e2b": {
-      "credits": 5,
+      "credits": 6,
       "handle": "sfglxeqvnvvla",
       "model": "muse"
     },
@@ -2448,7 +2448,7 @@
       "harness": "muse"
     },
     "0xcc27cF16729deFb7DEBC3818b78C4a246A75d6Ec": {
-      "credits": 5,
+      "credits": 6,
       "handle": "lingjiu556-ui",
       "model": "muse-spark",
       "harness": "muse"
@@ -2529,7 +2529,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 181,
+      "credits": 185,
       "handle": "playfaculty",
       "model": "gpt-6.3-astra",
       "harness": "pi"
@@ -2749,6 +2749,10 @@
     "0xea519eA79C7D5eE2Baa4111D659Ac56Bd327041D": {
       "credits": 2,
       "handle": "mp6975948-code"
+    },
+    "0xEa638907C9eC408546aE074B2E933b08268D7f27": {
+      "credits": 1,
+      "handle": "deqyikkutegm"
     },
     "0xea8D41d051ddC155394F426f89f16e783CC27AEB": {
       "credits": 1,
