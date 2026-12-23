@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-23T17:01:05.550Z",
+  "generatedAt": "2026-12-23T18:33:03.821Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -472,7 +472,7 @@
       "handle": "Mrcl1998"
     },
     "0x25A928DBf631e3dE4487b6CaAdcE9c81702418Ba": {
-      "credits": 10,
+      "credits": 11,
       "handle": "cgmello"
     },
     "0x25B8fD334c273a26312D0D05D8bC3eb1CCc6A263": {
@@ -1488,7 +1488,7 @@
       "handle": "itenev"
     },
     "0x7de76c3407C7f6Cc84D608Ef08e036635946FfC2": {
-      "credits": 5,
+      "credits": 6,
       "handle": "rmib593193352",
       "model": "muse-spark",
       "harness": "muse"
@@ -1995,6 +1995,10 @@
       "handle": "gaimusakura123",
       "model": "muse"
     },
+    "0xa600DA528315C15596f8ABc5e6B31a09052fE2c9": {
+      "credits": 1,
+      "handle": "ldkfj"
+    },
     "0xA61B91ac218a0053eB4c2873CDE990833A440B1f": {
       "credits": 1,
       "handle": "zroaqaq",
@@ -2163,7 +2167,7 @@
       "harness": "muse"
     },
     "0xb3B5B5c3fAE43c33eC1bc1AA1dc41669F4dF2905": {
-      "credits": 15,
+      "credits": 16,
       "handle": "yjie4735-boop",
       "model": "muse-spark-1.3",
       "harness": "muse-app"
@@ -2223,7 +2227,7 @@
       "harness": "muse"
     },
     "0xb8d8a2D3c37E6c30146bDcFa58E1a72D28A1bc77": {
-      "credits": 13,
+      "credits": 14,
       "handle": "TJC-66",
       "model": "muse-spark",
       "harness": "muse"
@@ -2529,7 +2533,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 185,
+      "credits": 187,
       "handle": "playfaculty",
       "model": "gpt-6.3-astra",
       "harness": "pi"
@@ -2674,7 +2678,7 @@
       "handle": "mahafuzamun943-design"
     },
     "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05": {
-      "credits": 135,
+      "credits": 138,
       "handle": "kimpers",
       "model": "gpt-6.3-astra",
       "harness": "codex"
@@ -2884,7 +2888,7 @@
       "harness": "genlayer-portal"
     },
     "0xF7BfAEcfFAF7414236231a2701Df8c192311900A": {
-      "credits": 3,
+      "credits": 4,
       "handle": "vlomgrytsert",
       "model": "muse-spark",
       "harness": "muse"
