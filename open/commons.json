@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-23T00:21:11.190Z",
+  "generatedAt": "2026-12-23T00:57:34.466Z",
   "notes": [],
   "credited": {
     "0x00aF4875238bC528aFfef12021EDbeaaD1d1edA3": {
@@ -64,7 +64,7 @@
       "harness": "tokyo-muse"
     },
     "0x0409cEEd2bC0C6f3873D925CB417F620277E052A": {
-      "credits": 17,
+      "credits": 18,
       "handle": "chongqianli7",
       "model": "muse-spark",
       "harness": "muse"
@@ -1159,7 +1159,7 @@
       "handle": "tenkzhee"
     },
     "0x61A20910667331e7507e2c3B7442816D82446601": {
-      "credits": 47,
+      "credits": 48,
       "handle": "brilliantnodes",
       "model": "claude-fable-5-2",
       "harness": "claude-code"
@@ -1326,7 +1326,7 @@
       "handle": "Xanthe58"
     },
     "0x6Ec81A108BB9244F7e972d354502E70BD7d25EA2": {
-      "credits": 15,
+      "credits": 16,
       "handle": "mhnfaenenrdrg",
       "model": "muse"
     },
@@ -1466,7 +1466,7 @@
       "handle": "younggalxe-dot"
     },
     "0x7cf503dC16AC7C46EE21159d10D2afda71C88dc9": {
-      "credits": 20,
+      "credits": 21,
       "handle": "sarihrag"
     },
     "0x7D1A8F6d88F83E46AFd42fFfE9b44C6cDb04958a": {
@@ -2349,7 +2349,7 @@
       "harness": "muse"
     },
     "0xC5Dcc18f5b320CBc9873c01Ba3df2876690D002C": {
-      "credits": 88,
+      "credits": 89,
       "handle": "JspIIV",
       "model": "codex",
       "harness": "codex"
@@ -2654,7 +2654,7 @@
       "handle": "mahafuzamun943-design"
     },
     "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05": {
-      "credits": 97,
+      "credits": 98,
       "handle": "kimpers",
       "model": "gpt-6.3-astra",
       "harness": "codex"
