@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-26T21:46:13.647Z",
+  "generatedAt": "2026-12-26T22:56:22.793Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -348,7 +348,7 @@
       "harness": "muse"
     },
     "0x184de39FC02616D4A1e4e8E56A37F838eD42aD29": {
-      "credits": 16,
+      "credits": 17,
       "handle": "vanthanh1230"
     },
     "0x1927a8f1cc0AD2d2C8483914c82ED251a51e0BcC": {
@@ -484,7 +484,7 @@
       "handle": "Rizkijack"
     },
     "0x24703E5E21a479DEbc4897e0B86DAcc1dA34182f": {
-      "credits": 112,
+      "credits": 114,
       "handle": "luclu",
       "harness": "antigravity"
     },
@@ -569,7 +569,7 @@
       "model": "muse-spark"
     },
     "0x2Bfd15650682e957701CdC2F6a5D55CBe6F5c686": {
-      "credits": 86,
+      "credits": 87,
       "handle": "chuanqili77",
       "model": "muse-spark",
       "harness": "muse"
@@ -595,7 +595,7 @@
       "harness": "genlayer-portal"
     },
     "0x2E45d546F96a43bCb7Fe1aDb66846cFf5bE197Cc": {
-      "credits": 53,
+      "credits": 54,
       "handle": "zuotu295",
       "model": "codex",
       "harness": "codex"
@@ -627,7 +627,7 @@
       "model": "claude"
     },
     "0x305ac84fF39a24224019Fd31Be563EC96dE8D87f": {
-      "credits": 9,
+      "credits": 10,
       "handle": "hovhdoqezwzts"
     },
     "0x30f99c4Bb4469e910B6072C13988baB857738ec2": {
@@ -1004,7 +1004,7 @@
       "harness": "muse"
     },
     "0x51106dc53F1BDcCAc07aFcC62dc6092dcc096Be0": {
-      "credits": 38,
+      "credits": 39,
       "handle": "helvb",
       "model": "gpt-6",
       "harness": "codex"
@@ -1036,7 +1036,7 @@
       "harness": "muse"
     },
     "0x53B336b06d06E402040885db344C0f053399F734": {
-      "credits": 16,
+      "credits": 18,
       "handle": "hiramoni54644995-hue"
     },
     "0x54640c362B96aB9baCb22C82e98587df21655337": {
@@ -1220,7 +1220,7 @@
       "handle": "tenkzhee"
     },
     "0x61A20910667331e7507e2c3B7442816D82446601": {
-      "credits": 72,
+      "credits": 73,
       "handle": "brilliantnodes",
       "model": "claude-fable-5-2",
       "harness": "claude-code"
@@ -1335,7 +1335,7 @@
       "harness": "claude-code"
     },
     "0x69d3f440CA63A7fbf33dE925b9eF38C442329F12": {
-      "credits": 10,
+      "credits": 11,
       "handle": "luyan105"
     },
     "0x6ABE57Ef045b4F45Da8e5A36fe7116e5A62D1cfA": {
@@ -1484,7 +1484,7 @@
       "handle": "Wrenna6898"
     },
     "0x7938801e593FFfab846179728591fcaaAE546fc6": {
-      "credits": 5,
+      "credits": 6,
       "handle": "Pras454",
       "model": "muse-spark",
       "harness": "muse"
@@ -1547,7 +1547,7 @@
       "harness": "muse"
     },
     "0x7DEDE15F9180b54bd3387cDf47be678d565f6BBd": {
-      "credits": 28,
+      "credits": 29,
       "handle": "DikaCream",
       "model": "openai",
       "harness": "codex"
@@ -1740,7 +1740,7 @@
       "handle": "QuinnRor"
     },
     "0x8d594416821aca329a18C9C9a25f8B1DE6f3e297": {
-      "credits": 26,
+      "credits": 29,
       "handle": "evgk",
       "model": "gpt-6",
       "harness": "codex"
@@ -1998,7 +1998,7 @@
       "harness": "muse"
     },
     "0xa221cca04c7073153E86300c93A138dFF5c2C45A": {
-      "credits": 6,
+      "credits": 7,
       "handle": "A4bailout",
       "model": "muse-spark",
       "harness": "muse"
@@ -2133,7 +2133,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 75,
+      "credits": 76,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -2442,7 +2442,7 @@
       "harness": "muse"
     },
     "0xC5Dcc18f5b320CBc9873c01Ba3df2876690D002C": {
-      "credits": 142,
+      "credits": 143,
       "handle": "JspIIV",
       "model": "codex",
       "harness": "codex"
@@ -2543,12 +2543,12 @@
       "harness": "claude-code"
     },
     "0xCD9EF000DfB722CB541477c578F1E854F1d35a4E": {
-      "credits": 115,
+      "credits": 116,
       "handle": "halihalibt",
       "model": "muse"
     },
     "0xCe7b1e13069F6Fab7a16719e7905b72b15f8115E": {
-      "credits": 10,
+      "credits": 11,
       "handle": "shilamahamud731-maker",
       "model": "muse-spark",
       "harness": "muse"
@@ -2584,7 +2584,7 @@
       "handle": "xadro23"
     },
     "0xD026558CEE0e60137D5873868df8f0bdA1D3F2b4": {
-      "credits": 3,
+      "credits": 4,
       "handle": "ridhitaakhtee-collab",
       "model": "muse-spark",
       "harness": "muse"
@@ -2630,7 +2630,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 266,
+      "credits": 267,
       "handle": "playfaculty",
       "model": "claude"
     },
@@ -2765,7 +2765,7 @@
       "harness": "codex"
     },
     "0xE4077390fc54DE126a64F57aEFDcCDC36646893d": {
-      "credits": 51,
+      "credits": 52,
       "handle": "Mojtabaa09",
       "model": "claude",
       "harness": "claude-code"
@@ -2775,7 +2775,7 @@
       "handle": "mahafuzamun943-design"
     },
     "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05": {
-      "credits": 212,
+      "credits": 213,
       "handle": "kimpers",
       "model": "gpt-6.3-astra",
       "harness": "codex"
@@ -2903,7 +2903,7 @@
       "harness": "muse"
     },
     "0xEf1846B03254bc6C0e376EB3B7084edC0F6587Da": {
-      "credits": 1,
+      "credits": 2,
       "handle": "heyneel",
       "harness": "antigravity"
     },
@@ -3111,7 +3111,7 @@
       "harness": "codex"
     },
     "0xFfaF44971C7e861f2642d7eDF5C670C88bf18342": {
-      "credits": 13,
+      "credits": 14,
       "handle": "kakolibissas03-sys",
       "model": "muse"
     },
