@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "source": "Enrolled policy milestones from each deployed track .open-math/open-policy.json, plus planned pq-theory.",
   "tracks": {
     "post-quantum-signatures": {
