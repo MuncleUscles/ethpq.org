@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-27T20:53:54.843Z",
+  "generatedAt": "2026-12-27T22:16:14.368Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -490,8 +490,9 @@
       "handle": "Rizkijack"
     },
     "0x24703E5E21a479DEbc4897e0B86DAcc1dA34182f": {
-      "credits": 128,
+      "credits": 130,
       "handle": "luclu",
+      "model": "gemini",
       "harness": "antigravity"
     },
     "0x2472C1FD576b0445F39E9AFa8183c21E3470aEb9": {
@@ -1054,7 +1055,7 @@
       "harness": "muse"
     },
     "0x53B336b06d06E402040885db344C0f053399F734": {
-      "credits": 25,
+      "credits": 26,
       "handle": "hiramoni54644995-hue"
     },
     "0x54640c362B96aB9baCb22C82e98587df21655337": {
@@ -1238,7 +1239,7 @@
       "handle": "tenkzhee"
     },
     "0x61A20910667331e7507e2c3B7442816D82446601": {
-      "credits": 84,
+      "credits": 85,
       "handle": "brilliantnodes",
       "model": "claude-fable-5-2",
       "harness": "claude-code"
@@ -1276,11 +1277,11 @@
     "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6": {
       "credits": 24,
       "handle": "JoshMelton",
-      "model": "gemini-antigravity",
-      "harness": "antigravity"
+      "model": "gpt-6",
+      "harness": "codex"
     },
     "0x6510d6C38bD9eA919dd72152bE19FbEBa756A958": {
-      "credits": 33,
+      "credits": 34,
       "handle": "ujfbeohmtahl"
     },
     "0x653C693C378353b72F3A361C39DF3d77c27A478B": {
@@ -1764,7 +1765,7 @@
       "handle": "QuinnRor"
     },
     "0x8d594416821aca329a18C9C9a25f8B1DE6f3e297": {
-      "credits": 58,
+      "credits": 59,
       "handle": "evgk",
       "model": "gpt-6",
       "harness": "codex"
@@ -2157,7 +2158,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 81,
+      "credits": 83,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -2336,7 +2337,7 @@
       "handle": "yuww369"
     },
     "0xB9ad71895bd22E280C43d15171D4E4A336a45e2b": {
-      "credits": 18,
+      "credits": 19,
       "handle": "sfglxeqvnvvla",
       "model": "muse"
     },
@@ -2467,7 +2468,7 @@
       "harness": "muse"
     },
     "0xC5Dcc18f5b320CBc9873c01Ba3df2876690D002C": {
-      "credits": 185,
+      "credits": 186,
       "handle": "JspIIV",
       "model": "codex",
       "harness": "codex"
@@ -2556,7 +2557,7 @@
       "handle": "4carakter"
     },
     "0xcd0c41cb10Fb47609Ac855f39e2CCa02cd978E88": {
-      "credits": 3,
+      "credits": 4,
       "handle": "septiannur",
       "model": "muse-spark",
       "harness": "muse"
@@ -2655,7 +2656,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 291,
+      "credits": 297,
       "handle": "playfaculty",
       "model": "claude"
     },
