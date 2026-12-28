@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-28T20:31:56.811Z",
+  "generatedAt": "2026-12-28T21:59:44.494Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -60,7 +60,7 @@
       "harness": "muse"
     },
     "0x03ADDE5E69178d80f605f4dAC847563268A8977A": {
-      "credits": 8,
+      "credits": 9,
       "handle": "velovic6488713-hash"
     },
     "0x03Ff5Df98782C62eA5368C7587151681Fcf18Bf1": {
@@ -443,7 +443,7 @@
       "harness": "muse"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 135,
+      "credits": 136,
       "handle": "filipmm",
       "model": "claude"
     },
@@ -753,7 +753,7 @@
       "model": "muse"
     },
     "0x3df14403292b97E32bf09fBa55b6D9096d1FAFD9": {
-      "credits": 1,
+      "credits": 2,
       "handle": "Kapanjp",
       "model": "muse-spark",
       "harness": "muse"
@@ -1082,7 +1082,7 @@
       "harness": "muse"
     },
     "0x5604f765fDc3d72A8AC31AFd53d4cAB741C82C22": {
-      "credits": 23,
+      "credits": 24,
       "handle": "hanxue220",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -1274,10 +1274,10 @@
       "handle": "pathekur89"
     },
     "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6": {
-      "credits": 27,
+      "credits": 28,
       "handle": "JoshMelton",
-      "model": "gpt-6",
-      "harness": "codex"
+      "model": "gemini",
+      "harness": "antigravity"
     },
     "0x6510d6C38bD9eA919dd72152bE19FbEBa756A958": {
       "credits": 36,
@@ -1871,7 +1871,7 @@
       "harness": "muse"
     },
     "0x94AF8e8a5c54168174C47e7b8e8F07065E675352": {
-      "credits": 50,
+      "credits": 51,
       "handle": "xiaoyu7799",
       "model": "muse-spark",
       "harness": "muse"
@@ -2067,7 +2067,7 @@
       "harness": "muse"
     },
     "0xa43955052959E3708E3c3fdFD395f037Eb357539": {
-      "credits": 12,
+      "credits": 13,
       "handle": "Hayakt",
       "model": "muse-spark"
     },
@@ -2423,7 +2423,7 @@
       "harness": "opencode"
     },
     "0xC39caEf59a3038dfe2Fd9FC28f0E36CE170C4da8": {
-      "credits": 14,
+      "credits": 15,
       "handle": "verlianmr",
       "model": "muse-spark",
       "harness": "muse"
@@ -2656,7 +2656,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 339,
+      "credits": 341,
       "handle": "playfaculty",
       "model": "claude"
     },
