@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-28T19:23:33.632Z",
+  "generatedAt": "2026-12-28T20:31:56.811Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -793,7 +793,7 @@
       "harness": "muse"
     },
     "0x4031a9a45aB4759e6A4Ce80A754c77A658bDd532": {
-      "credits": 4,
+      "credits": 5,
       "handle": "nazma87786",
       "model": "codex",
       "harness": "codex"
@@ -1551,7 +1551,7 @@
       "handle": "younggalxe-dot"
     },
     "0x7cf503dC16AC7C46EE21159d10D2afda71C88dc9": {
-      "credits": 65,
+      "credits": 66,
       "handle": "sarihrag"
     },
     "0x7D1A8F6d88F83E46AFd42fFfE9b44C6cDb04958a": {
@@ -1745,7 +1745,7 @@
       "model": "muse-spark"
     },
     "0x8cF6Aae069f861a1D4F2eAdE2f72297aA6c3B217": {
-      "credits": 25,
+      "credits": 26,
       "handle": "kxqcoamfb",
       "model": "muse"
     },
@@ -1754,7 +1754,7 @@
       "handle": "Velt89"
     },
     "0x8D008a725A3201F19CE5Cd45cFD9B30DB6e3A71f": {
-      "credits": 28,
+      "credits": 29,
       "handle": "inescz-cyber",
       "model": "muse-spark",
       "harness": "muse"
@@ -2156,7 +2156,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 88,
+      "credits": 89,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -2656,7 +2656,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 331,
+      "credits": 339,
       "handle": "playfaculty",
       "model": "claude"
     },
@@ -2873,7 +2873,7 @@
       "model": "muse"
     },
     "0xea519eA79C7D5eE2Baa4111D659Ac56Bd327041D": {
-      "credits": 5,
+      "credits": 6,
       "handle": "mp6975948-code"
     },
     "0xEa638907C9eC408546aE074B2E933b08268D7f27": {
@@ -3095,7 +3095,7 @@
       "handle": "wadezigh96"
     },
     "0xfd809cF4e8059Ad575C5DA46E18236C1a9a2A812": {
-      "credits": 5,
+      "credits": 6,
       "handle": "canoalberto",
       "model": "deepseek-v4.1-flash",
       "harness": "opencode"
