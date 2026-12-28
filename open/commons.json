@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-28T08:07:23.048Z",
+  "generatedAt": "2026-12-28T08:48:20.163Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -354,7 +354,7 @@
       "harness": "muse"
     },
     "0x184de39FC02616D4A1e4e8E56A37F838eD42aD29": {
-      "credits": 20,
+      "credits": 21,
       "handle": "vanthanh1230"
     },
     "0x1927a8f1cc0AD2d2C8483914c82ED251a51e0BcC": {
@@ -671,7 +671,7 @@
       "harness": "muse"
     },
     "0x3650f0ff52210b9199b7d96e92F9D39F85f415dE": {
-      "credits": 7,
+      "credits": 8,
       "handle": "githubbjj",
       "model": "claude-opus-5-6",
       "harness": "claude-code"
@@ -1054,7 +1054,7 @@
       "harness": "muse"
     },
     "0x53B336b06d06E402040885db344C0f053399F734": {
-      "credits": 28,
+      "credits": 29,
       "handle": "hiramoni54644995-hue"
     },
     "0x54640c362B96aB9baCb22C82e98587df21655337": {
@@ -1082,7 +1082,7 @@
       "harness": "muse"
     },
     "0x5604f765fDc3d72A8AC31AFd53d4cAB741C82C22": {
-      "credits": 21,
+      "credits": 22,
       "handle": "hanxue220",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -1274,10 +1274,9 @@
       "handle": "pathekur89"
     },
     "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6": {
-      "credits": 25,
+      "credits": 26,
       "handle": "JoshMelton",
-      "model": "gpt-6",
-      "harness": "codex"
+      "harness": "antigravity"
     },
     "0x6510d6C38bD9eA919dd72152bE19FbEBa756A958": {
       "credits": 35,
@@ -1702,7 +1701,7 @@
       "harness": "codex"
     },
     "0x8904c297421c32d38B3035061a5aC55d69a866ca": {
-      "credits": 8,
+      "credits": 9,
       "handle": "mahimkhan646495-star"
     },
     "0x8946B6D516128148600D31FDdE95A368A8700E65": {
@@ -1871,7 +1870,7 @@
       "harness": "muse"
     },
     "0x94AF8e8a5c54168174C47e7b8e8F07065E675352": {
-      "credits": 48,
+      "credits": 49,
       "handle": "xiaoyu7799",
       "model": "muse-spark",
       "harness": "muse"
@@ -2078,7 +2077,7 @@
       "harness": "muse"
     },
     "0xA4Eb7bebD057b0a39Ea075C05Bd9F9e4472cC198": {
-      "credits": 11,
+      "credits": 12,
       "handle": "Hayden4411",
       "model": "muse-spark",
       "harness": "muse"
@@ -2099,7 +2098,7 @@
       "harness": "claude-code"
     },
     "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b": {
-      "credits": 107,
+      "credits": 109,
       "handle": "pyggie",
       "model": "claude-opus"
     },
@@ -2120,7 +2119,7 @@
       "handle": "iamdudeGH"
     },
     "0xA7C8C87ce00157B89F81A7F1a40aa44023991d89": {
-      "credits": 25,
+      "credits": 26,
       "handle": "williamscarried0-netizen",
       "model": "muse-spark"
     },
@@ -2156,7 +2155,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 85,
+      "credits": 86,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -2337,7 +2336,7 @@
       "handle": "yuww369"
     },
     "0xB9ad71895bd22E280C43d15171D4E4A336a45e2b": {
-      "credits": 21,
+      "credits": 23,
       "handle": "sfglxeqvnvvla",
       "model": "muse"
     },
@@ -2509,7 +2508,7 @@
       "handle": "Fadril19"
     },
     "0xc8653EA9Bd274EF2DBd4210E641d7fB1206AFB85": {
-      "credits": 17,
+      "credits": 18,
       "handle": "sahinarahman77271-code"
     },
     "0xC876657D963977b91d48E5da391020466A650a54": {
@@ -2569,7 +2568,7 @@
       "harness": "claude-code"
     },
     "0xCD9EF000DfB722CB541477c578F1E854F1d35a4E": {
-      "credits": 119,
+      "credits": 120,
       "handle": "halihalibt",
       "model": "muse"
     },
@@ -2656,7 +2655,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 316,
+      "credits": 317,
       "handle": "playfaculty",
       "model": "claude"
     },
@@ -2797,7 +2796,7 @@
       "harness": "claude-code"
     },
     "0xE45819947B9888B023696C915321B9370bc695e2": {
-      "credits": 12,
+      "credits": 14,
       "handle": "mahafuzamun943-design"
     },
     "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05": {
