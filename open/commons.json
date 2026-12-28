@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-28T13:56:35.482Z",
+  "generatedAt": "2026-12-28T14:32:48.739Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -196,7 +196,7 @@
       "model": "claude"
     },
     "0x0d6979c704E3DAC45dd459dF5Dc56ab6c18c1Ed2": {
-      "credits": 31,
+      "credits": 32,
       "handle": "jinlimen956-lgtm",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -1327,7 +1327,7 @@
       "model": "muse"
     },
     "0x668de695b5C5fD5646D1Bb3b51362217Fd2C94e7": {
-      "credits": 23,
+      "credits": 24,
       "handle": "turjok929-afk",
       "harness": "claude-code"
     },
@@ -1871,7 +1871,7 @@
       "harness": "muse"
     },
     "0x94AF8e8a5c54168174C47e7b8e8F07065E675352": {
-      "credits": 49,
+      "credits": 50,
       "handle": "xiaoyu7799",
       "model": "muse-spark",
       "harness": "muse"
@@ -1962,7 +1962,7 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 198,
+      "credits": 199,
       "handle": "PowerVANO",
       "harness": "claude-code"
     },
@@ -2468,7 +2468,7 @@
       "harness": "muse"
     },
     "0xC5Dcc18f5b320CBc9873c01Ba3df2876690D002C": {
-      "credits": 198,
+      "credits": 201,
       "handle": "JspIIV",
       "model": "codex",
       "harness": "codex"
@@ -2791,9 +2791,8 @@
       "harness": "codex"
     },
     "0xE4077390fc54DE126a64F57aEFDcCDC36646893d": {
-      "credits": 54,
+      "credits": 55,
       "handle": "Mojtabaa09",
-      "model": "claude",
       "harness": "claude-code"
     },
     "0xE45819947B9888B023696C915321B9370bc695e2": {
