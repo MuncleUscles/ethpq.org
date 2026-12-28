@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-28T19:11:18.736Z",
+  "generatedAt": "2026-12-28T19:23:33.632Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -354,7 +354,7 @@
       "harness": "muse"
     },
     "0x184de39FC02616D4A1e4e8E56A37F838eD42aD29": {
-      "credits": 24,
+      "credits": 25,
       "handle": "vanthanh1230"
     },
     "0x1927a8f1cc0AD2d2C8483914c82ED251a51e0BcC": {
@@ -443,7 +443,7 @@
       "harness": "muse"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 134,
+      "credits": 135,
       "handle": "filipmm",
       "model": "claude"
     },
@@ -507,7 +507,7 @@
       "handle": "Mrcl1998"
     },
     "0x25A928DBf631e3dE4487b6CaAdcE9c81702418Ba": {
-      "credits": 17,
+      "credits": 18,
       "handle": "cgmello"
     },
     "0x25B8fD334c273a26312D0D05D8bC3eb1CCc6A263": {
@@ -600,7 +600,7 @@
       "harness": "genlayer-portal"
     },
     "0x2E45d546F96a43bCb7Fe1aDb66846cFf5bE197Cc": {
-      "credits": 62,
+      "credits": 63,
       "handle": "zuotu295",
       "model": "codex",
       "harness": "codex"
@@ -1441,7 +1441,7 @@
       "handle": "pcong5239"
     },
     "0x711baf02226d5b6e61170B680C4bfD115EE523F7": {
-      "credits": 15,
+      "credits": 16,
       "handle": "metaremover",
       "model": "codex",
       "harness": "codex"
@@ -2656,7 +2656,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 329,
+      "credits": 331,
       "handle": "playfaculty",
       "model": "claude"
     },
