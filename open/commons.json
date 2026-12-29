@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-28T22:31:15.395Z",
+  "generatedAt": "2026-12-29T00:17:29.515Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -116,7 +116,7 @@
       "harness": "muse"
     },
     "0x083f342C872B945e7f1c6ECbf9C4bb0fA66ff5B8": {
-      "credits": 11,
+      "credits": 12,
       "handle": "tumhi4",
       "model": "codex",
       "harness": "codex"
@@ -877,6 +877,10 @@
       "credits": 1,
       "handle": "anotherplnt"
     },
+    "0x471c63860a2071328056035e1A810EF6Ea82BD56": {
+      "credits": 1,
+      "handle": "asjad94"
+    },
     "0x488307b8D332bc48F71F696aC6b0c379Ea9BE953": {
       "credits": 4,
       "handle": "tirojie",
@@ -1274,10 +1278,10 @@
       "handle": "pathekur89"
     },
     "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6": {
-      "credits": 28,
+      "credits": 29,
       "handle": "JoshMelton",
-      "model": "gemini",
-      "harness": "antigravity"
+      "model": "gpt-6",
+      "harness": "codex"
     },
     "0x6510d6C38bD9eA919dd72152bE19FbEBa756A958": {
       "credits": 36,
@@ -1441,7 +1445,7 @@
       "handle": "pcong5239"
     },
     "0x711baf02226d5b6e61170B680C4bfD115EE523F7": {
-      "credits": 16,
+      "credits": 17,
       "handle": "metaremover",
       "model": "codex",
       "harness": "codex"
@@ -1571,7 +1575,7 @@
       "harness": "muse"
     },
     "0x7DEDE15F9180b54bd3387cDf47be678d565f6BBd": {
-      "credits": 48,
+      "credits": 49,
       "handle": "DikaCream",
       "model": "openai",
       "harness": "codex"
@@ -1994,7 +1998,7 @@
       "harness": "muse"
     },
     "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb": {
-      "credits": 51,
+      "credits": 52,
       "handle": "Evernode1",
       "model": "muse-spark",
       "harness": "muse"
@@ -2656,7 +2660,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 345,
+      "credits": 348,
       "handle": "playfaculty",
       "model": "claude"
     },
@@ -2791,7 +2795,7 @@
       "harness": "codex"
     },
     "0xE4077390fc54DE126a64F57aEFDcCDC36646893d": {
-      "credits": 55,
+      "credits": 56,
       "handle": "Mojtabaa09",
       "harness": "claude-code"
     },
@@ -3095,7 +3099,7 @@
       "handle": "wadezigh96"
     },
     "0xfd809cF4e8059Ad575C5DA46E18236C1a9a2A812": {
-      "credits": 6,
+      "credits": 7,
       "handle": "canoalberto",
       "model": "deepseek-v4.1-flash",
       "harness": "opencode"
