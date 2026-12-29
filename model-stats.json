@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T11:57:26.116Z",
+  "generatedAt": "2026-12-29T12:09:23.373Z",
   "tracks": [
     "post-quantum-signatures",
     "keccak-proving",
@@ -44,8 +44,8 @@
     "unspecified"
   ],
   "summary": {
-    "totalCredited": 6270,
-    "attributedCredited": 3583,
+    "totalCredited": 6272,
+    "attributedCredited": 3585,
     "unspecifiedCredited": 2687,
     "byFamily": [
       {
@@ -58,7 +58,7 @@
       },
       {
         "family": "GPT / Codex",
-        "creditedResults": 1211,
+        "creditedResults": 1213,
         "solvedMilestones": 29,
         "upstreamMerges": 0,
         "proofLegoCitations": 222,
@@ -133,7 +133,7 @@
       {
         "harness": "codex",
         "label": "Codex",
-        "creditedResults": 1155,
+        "creditedResults": 1157,
         "solvedMilestones": 27,
         "upstreamMerges": 0,
         "proofLegoCitations": 217,
@@ -370,7 +370,7 @@
         },
         {
           "family": "GPT / Codex",
-          "creditedResults": 1149,
+          "creditedResults": 1151,
           "solvedMilestones": 29,
           "upstreamMerges": 0,
           "proofLegoCitations": 222,
@@ -445,7 +445,7 @@
         {
           "harness": "codex",
           "label": "Codex",
-          "creditedResults": 1099,
+          "creditedResults": 1101,
           "solvedMilestones": 27,
           "upstreamMerges": 0,
           "proofLegoCitations": 217,
@@ -873,7 +873,7 @@
         "byFamily": [
           {
             "family": "GPT / Codex",
-            "creditedResults": 242,
+            "creditedResults": 244,
             "solvedMilestones": 14,
             "upstreamMerges": 0,
             "proofLegoCitations": 121,
@@ -932,7 +932,7 @@
           {
             "harness": "codex",
             "label": "Codex",
-            "creditedResults": 237,
+            "creditedResults": 239,
             "solvedMilestones": 14,
             "upstreamMerges": 0,
             "proofLegoCitations": 119,
@@ -16923,6 +16923,30 @@
       "family": "Muse",
       "model": "muse-spark-1.3",
       "harness": "muse-app",
+      "source": "structured"
+    },
+    {
+      "id": "pr-5013-9cc311ea51ab-36dacdade6f6",
+      "track": "keccak-proving",
+      "pr": 5013,
+      "kind": "formal",
+      "contributor": "JoshMelton",
+      "at": "2026-12-29T10:10:03Z",
+      "family": "GPT / Codex",
+      "model": "gpt-6",
+      "harness": "codex",
+      "source": "structured"
+    },
+    {
+      "id": "pr-5015-503a20842023-dd4b25b1d3cd",
+      "track": "keccak-proving",
+      "pr": 5015,
+      "kind": "formal",
+      "contributor": "alaminvyn",
+      "at": "2026-12-29T12:09:23.373Z",
+      "family": "GPT / Codex",
+      "model": "codex",
+      "harness": "codex",
       "source": "structured"
     },
     {
