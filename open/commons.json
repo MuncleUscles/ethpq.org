@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-29T03:47:03.731Z",
+  "generatedAt": "2026-12-29T04:32:49.245Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -196,7 +196,7 @@
       "model": "claude"
     },
     "0x0d6979c704E3DAC45dd459dF5Dc56ab6c18c1Ed2": {
-      "credits": 34,
+      "credits": 35,
       "handle": "jinlimen956-lgtm",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -443,7 +443,7 @@
       "harness": "muse"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 139,
+      "credits": 140,
       "handle": "filipmm",
       "model": "claude-opus-5-5",
       "harness": "claude-code"
@@ -576,7 +576,7 @@
       "model": "muse-spark"
     },
     "0x2Bfd15650682e957701CdC2F6a5D55CBe6F5c686": {
-      "credits": 89,
+      "credits": 90,
       "handle": "chuanqili77",
       "model": "muse-spark"
     },
@@ -1966,7 +1966,7 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 205,
+      "credits": 206,
       "handle": "PowerVANO",
       "harness": "claude-code"
     },
@@ -2103,7 +2103,7 @@
       "harness": "claude-code"
     },
     "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b": {
-      "credits": 117,
+      "credits": 118,
       "handle": "pyggie",
       "model": "claude-opus"
     },
@@ -2320,7 +2320,7 @@
       "harness": "antigravity"
     },
     "0xb8942Cf07e39e24279C1ff800CF0cA8B09C7D44A": {
-      "credits": 18,
+      "credits": 19,
       "handle": "webski101",
       "model": "muse-spark",
       "harness": "muse"
@@ -2660,7 +2660,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 362,
+      "credits": 364,
       "handle": "playfaculty",
       "model": "claude"
     },
@@ -2692,7 +2692,7 @@
       "harness": "muse"
     },
     "0xD91053D00d3838495d417C731Fed619428CEb5BE": {
-      "credits": 7,
+      "credits": 8,
       "handle": "Charkhiya",
       "model": "gemini-2.5-pro",
       "harness": "gemini"
