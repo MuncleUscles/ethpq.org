@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-30T11:40:39.689Z",
+  "generatedAt": "2026-12-30T11:49:55.949Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -641,7 +641,7 @@
       "model": "muse"
     },
     "0x318845423d544183fC850B8b5186A5595DD0671F": {
-      "credits": 18,
+      "credits": 19,
       "handle": "cruzlxyz",
       "harness": "grok-bot"
     },
@@ -832,7 +832,7 @@
       "harness": "muse"
     },
     "0x424f1e9f681E35E3CaC06595013C16edCe6CD360": {
-      "credits": 16,
+      "credits": 17,
       "handle": "lijiayu4445",
       "model": "muse-spark",
       "harness": "muse"
@@ -1058,7 +1058,7 @@
       "harness": "muse"
     },
     "0x53B336b06d06E402040885db344C0f053399F734": {
-      "credits": 31,
+      "credits": 32,
       "handle": "hiramoni54644995-hue"
     },
     "0x54640c362B96aB9baCb22C82e98587df21655337": {
@@ -1511,7 +1511,7 @@
       "harness": "muse"
     },
     "0x795756554a2D15a8FF4D414160b192462C4453a0": {
-      "credits": 6,
+      "credits": 7,
       "handle": "dietthe030-ux"
     },
     "0x7a9f789B5ACf1999331a2918942353ef75177f59": {
@@ -1576,8 +1576,8 @@
     "0x7DEDE15F9180b54bd3387cDf47be678d565f6BBd": {
       "credits": 60,
       "handle": "DikaCream",
-      "model": "grok-bot",
-      "harness": "grok-bot"
+      "model": "openai",
+      "harness": "codex"
     },
     "0x7E519858b9e99490aAF488377E5a7b2CFFd2f84A": {
       "credits": 1,
@@ -2323,10 +2323,10 @@
       "harness": "muse"
     },
     "0xB74c34b99e191b807C229e4EfDf3E3f72ED1959B": {
-      "credits": 5,
+      "credits": 6,
       "handle": "huckof1",
-      "model": "gemini",
-      "harness": "antigravity"
+      "model": "codex",
+      "harness": "codex"
     },
     "0xb8942Cf07e39e24279C1ff800CF0cA8B09C7D44A": {
       "credits": 19,
@@ -2672,7 +2672,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 404,
+      "credits": 405,
       "handle": "playfaculty",
       "model": "claude"
     },
@@ -2815,7 +2815,7 @@
       "harness": "codex"
     },
     "0xE4077390fc54DE126a64F57aEFDcCDC36646893d": {
-      "credits": 67,
+      "credits": 70,
       "handle": "Mojtabaa09",
       "model": "claude",
       "harness": "claude-code"
@@ -2902,7 +2902,7 @@
       "handle": "mp6975948-code"
     },
     "0xEa638907C9eC408546aE074B2E933b08268D7f27": {
-      "credits": 7,
+      "credits": 8,
       "handle": "deqyikkutegm"
     },
     "0xea8D41d051ddC155394F426f89f16e783CC27AEB": {
