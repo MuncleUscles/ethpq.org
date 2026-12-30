@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-30T07:20:03.650Z",
+  "generatedAt": "2026-12-30T08:59:27.542Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -54,7 +54,7 @@
       "harness": "codex"
     },
     "0x03799f7f0536222Cbbad2C861135a46553e3601f": {
-      "credits": 1,
+      "credits": 2,
       "handle": "cruzlxyz",
       "model": "muse-spark",
       "harness": "muse"
@@ -1086,7 +1086,7 @@
       "harness": "muse"
     },
     "0x5604f765fDc3d72A8AC31AFd53d4cAB741C82C22": {
-      "credits": 27,
+      "credits": 28,
       "handle": "hanxue220",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -1711,7 +1711,7 @@
       "harness": "codex"
     },
     "0x8904c297421c32d38B3035061a5aC55d69a866ca": {
-      "credits": 9,
+      "credits": 10,
       "handle": "mahimkhan646495-star"
     },
     "0x8946B6D516128148600D31FDdE95A368A8700E65": {
@@ -2165,7 +2165,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 107,
+      "credits": 109,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -2484,7 +2484,7 @@
       "harness": "muse"
     },
     "0xC5Dcc18f5b320CBc9873c01Ba3df2876690D002C": {
-      "credits": 235,
+      "credits": 236,
       "handle": "JspIIV",
       "model": "codex",
       "harness": "codex"
@@ -2672,7 +2672,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 393,
+      "credits": 398,
       "handle": "playfaculty",
       "model": "claude"
     },
@@ -2784,7 +2784,7 @@
       "handle": "rimakhatun5393783-sys"
     },
     "0xdFe22784E10dD65Abd40F4f82C619D360bff5467": {
-      "credits": 4,
+      "credits": 5,
       "handle": "an8442780-debug"
     },
     "0xe029aA613b1d449d3612289e061953ecEBeC95F7": {
@@ -2815,7 +2815,7 @@
       "harness": "codex"
     },
     "0xE4077390fc54DE126a64F57aEFDcCDC36646893d": {
-      "credits": 64,
+      "credits": 65,
       "handle": "Mojtabaa09",
       "model": "claude",
       "harness": "claude-code"
@@ -2898,7 +2898,7 @@
       "model": "muse"
     },
     "0xea519eA79C7D5eE2Baa4111D659Ac56Bd327041D": {
-      "credits": 9,
+      "credits": 10,
       "handle": "mp6975948-code"
     },
     "0xEa638907C9eC408546aE074B2E933b08268D7f27": {
