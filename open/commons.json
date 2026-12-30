@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-30T08:59:27.542Z",
+  "generatedAt": "2026-12-30T09:11:30.640Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -489,7 +489,7 @@
       "handle": "Rizkijack"
     },
     "0x24703E5E21a479DEbc4897e0B86DAcc1dA34182f": {
-      "credits": 164,
+      "credits": 165,
       "handle": "luclu",
       "model": "gemini",
       "harness": "antigravity"
@@ -646,7 +646,7 @@
       "harness": "grok-bot"
     },
     "0x33455e66A9072A680c89c99fd6B466dCA124120e": {
-      "credits": 31,
+      "credits": 32,
       "handle": "fretheimkariotis340387-hash"
     },
     "0x340C3d02cc9fd88B0F72AA82a540181F17799087": {
@@ -1025,7 +1025,7 @@
       "harness": "muse"
     },
     "0x51106dc53F1BDcCAc07aFcC62dc6092dcc096Be0": {
-      "credits": 85,
+      "credits": 86,
       "handle": "helvb",
       "model": "gpt-6",
       "harness": "codex"
@@ -1971,7 +1971,7 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 212,
+      "credits": 213,
       "handle": "PowerVANO",
       "harness": "claude-code"
     },
@@ -2672,7 +2672,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 398,
+      "credits": 401,
       "handle": "playfaculty",
       "model": "claude"
     },
