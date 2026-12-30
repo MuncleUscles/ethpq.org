@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-29T23:43:10.355Z",
+  "generatedAt": "2026-12-30T01:15:33.652Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -96,7 +96,7 @@
       "handle": "YFiN99"
     },
     "0x064155D1fAAb3c353B975bAFB5CC8a6012F2ce23": {
-      "credits": 5,
+      "credits": 6,
       "handle": "songyu776"
     },
     "0x065C68ad5d9265A53d6C6F41588B9571AAF8dE35": {
@@ -2478,7 +2478,7 @@
       "harness": "muse"
     },
     "0xC5Dcc18f5b320CBc9873c01Ba3df2876690D002C": {
-      "credits": 225,
+      "credits": 227,
       "handle": "JspIIV",
       "model": "codex",
       "harness": "codex"
