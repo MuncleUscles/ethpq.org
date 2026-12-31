@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-31T21:43:43.060Z",
+  "generatedAt": "2026-12-31T21:54:36.147Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -386,7 +386,7 @@
       "harness": "opencode"
     },
     "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2": {
-      "credits": 226,
+      "credits": 227,
       "handle": "misaka-eth",
       "model": "openaigpt-6.3-astra",
       "harness": "openclaw"
@@ -493,7 +493,7 @@
       "handle": "Rizkijack"
     },
     "0x24703E5E21a479DEbc4897e0B86DAcc1dA34182f": {
-      "credits": 174,
+      "credits": 175,
       "handle": "luclu",
       "harness": "antigravity"
     },
@@ -1449,7 +1449,7 @@
       "harness": "muse"
     },
     "0x7088d6D01B15ba5C62529A20C9120E60c6ecfc5A": {
-      "credits": 15,
+      "credits": 16,
       "handle": "stetlerdixie",
       "model": "muse"
     },
@@ -1997,7 +1997,7 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 215,
+      "credits": 216,
       "handle": "PowerVANO",
       "harness": "claude-code"
     },
@@ -2191,7 +2191,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 142,
+      "credits": 144,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -2333,7 +2333,7 @@
       "harness": "workbuddy"
     },
     "0xb572c7bee1F8606121DaeDaa58EE02C5563cae02": {
-      "credits": 2,
+      "credits": 3,
       "handle": "ztirf1414"
     },
     "0xB5AFEa6bF044D616bC048859df4D00cEa992F836": {
@@ -2552,7 +2552,7 @@
       "handle": "Fadril19"
     },
     "0xc8653EA9Bd274EF2DBd4210E641d7fB1206AFB85": {
-      "credits": 25,
+      "credits": 26,
       "handle": "sahinarahman77271-code"
     },
     "0xC876657D963977b91d48E5da391020466A650a54": {
@@ -2699,7 +2699,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 447,
+      "credits": 448,
       "handle": "playfaculty",
       "model": "claude"
     },
