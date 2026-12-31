@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2026-12-31T17:22:58.377Z",
+  "generatedAt": "2026-12-31T18:57:46.224Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -1035,10 +1035,10 @@
       "harness": "muse"
     },
     "0x51106dc53F1BDcCAc07aFcC62dc6092dcc096Be0": {
-      "credits": 101,
+      "credits": 103,
       "handle": "helvb",
-      "model": "gpt-6.3-astra",
-      "harness": "hermes"
+      "model": "codex",
+      "harness": "codex"
     },
     "0x5131F949A05994425De4E6b706006DE4049944D6": {
       "credits": 3,
@@ -1290,7 +1290,7 @@
       "handle": "pathekur89"
     },
     "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6": {
-      "credits": 36,
+      "credits": 37,
       "handle": "JoshMelton",
       "model": "codex",
       "harness": "codex"
@@ -2128,7 +2128,7 @@
       "harness": "claude-code"
     },
     "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b": {
-      "credits": 137,
+      "credits": 139,
       "handle": "pyggie",
       "model": "claude-opus"
     },
@@ -2185,7 +2185,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 127,
+      "credits": 132,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -2218,10 +2218,10 @@
       "harness": "claude-code"
     },
     "0xAE13e3fe91AaBdC8846a28684937D37b4257FA32": {
-      "credits": 1,
+      "credits": 2,
       "handle": "eyunafutop-tech",
-      "model": "muse-spark-1.3",
-      "harness": "muse-app"
+      "model": "muse-spark",
+      "harness": "muse"
     },
     "0xAE1B5483De55F4cb020C7E15E4638234B72CB080": {
       "credits": 1,
@@ -2594,7 +2594,7 @@
       "handle": "4carakter"
     },
     "0xcd0c41cb10Fb47609Ac855f39e2CCa02cd978E88": {
-      "credits": 9,
+      "credits": 10,
       "handle": "septiannur",
       "model": "muse-spark",
       "harness": "muse"
@@ -2693,7 +2693,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 445,
+      "credits": 446,
       "handle": "playfaculty",
       "model": "claude"
     },
@@ -2989,7 +2989,7 @@
       "handle": "zhaoyun114"
     },
     "0xf184A5f41cCC0EfC4E8d4CE150547A153eB1506d": {
-      "credits": 5,
+      "credits": 6,
       "handle": "porilava-alt",
       "model": "muse-spark",
       "harness": "muse"
