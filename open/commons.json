@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2027-01-01T21:43:52.815Z",
+  "generatedAt": "2027-01-01T22:33:00.795Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -1012,7 +1012,7 @@
       "model": "muse"
     },
     "0x507Cb71FC9f2a5f2452FA34461587B8EAE10A408": {
-      "credits": 68,
+      "credits": 70,
       "handle": "dwiky22",
       "model": "muse-spark",
       "harness": "muse"
@@ -1035,10 +1035,10 @@
       "harness": "muse"
     },
     "0x51106dc53F1BDcCAc07aFcC62dc6092dcc096Be0": {
-      "credits": 116,
+      "credits": 119,
       "handle": "helvb",
-      "model": "codex",
-      "harness": "codex"
+      "model": "gpt-6.3-astra",
+      "harness": "hermes"
     },
     "0x5131F949A05994425De4E6b706006DE4049944D6": {
       "credits": 3,
@@ -1296,7 +1296,7 @@
       "handle": "pathekur89"
     },
     "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6": {
-      "credits": 45,
+      "credits": 46,
       "handle": "JoshMelton",
       "model": "gpt-6",
       "harness": "codex"
@@ -1805,7 +1805,7 @@
       "handle": "QuinnRor"
     },
     "0x8d594416821aca329a18C9C9a25f8B1DE6f3e297": {
-      "credits": 91,
+      "credits": 92,
       "handle": "evgk",
       "model": "gpt-6",
       "harness": "codex"
@@ -2003,7 +2003,7 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 218,
+      "credits": 219,
       "handle": "PowerVANO",
       "harness": "claude-code"
     },
@@ -2197,7 +2197,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 151,
+      "credits": 153,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -2382,7 +2382,7 @@
       "handle": "yuww369"
     },
     "0xB9ad71895bd22E280C43d15171D4E4A336a45e2b": {
-      "credits": 28,
+      "credits": 29,
       "handle": "sfglxeqvnvvla",
       "model": "muse"
     },
@@ -2523,7 +2523,7 @@
       "harness": "muse"
     },
     "0xC5Dcc18f5b320CBc9873c01Ba3df2876690D002C": {
-      "credits": 253,
+      "credits": 255,
       "handle": "JspIIV",
       "model": "codex",
       "harness": "codex"
@@ -2590,7 +2590,7 @@
       "harness": "antigravity"
     },
     "0xcB6d342a87A38Fb19a81CB71f4b366003682a402": {
-      "credits": 3,
+      "credits": 4,
       "handle": "im-flow",
       "model": "muse-spark",
       "harness": "muse"
