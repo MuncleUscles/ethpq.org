@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2027-01-01T00:23:04.463Z",
+  "generatedAt": "2027-01-01T00:32:10.788Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -278,7 +278,7 @@
       "harness": "muse"
     },
     "0x10Ed833630413e6cC0000D3C5573C9a9C57B5b7e": {
-      "credits": 40,
+      "credits": 41,
       "handle": "instasamer",
       "model": "claude-fable-5-2",
       "harness": "claude-code"
@@ -445,7 +445,7 @@
       "harness": "muse"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 170,
+      "credits": 171,
       "handle": "filipmm",
       "model": "claude-opus-5-5",
       "harness": "claude-code"
@@ -774,7 +774,7 @@
       "harness": "muse"
     },
     "0x3E4c7057bFa098db267Ea5a4B8223e57B261626F": {
-      "credits": 3,
+      "credits": 4,
       "handle": "buanakeling12",
       "model": "muse-spark-1.3",
       "harness": "muse"
@@ -1068,7 +1068,7 @@
       "harness": "muse"
     },
     "0x53B336b06d06E402040885db344C0f053399F734": {
-      "credits": 36,
+      "credits": 37,
       "handle": "hiramoni54644995-hue"
     },
     "0x54640c362B96aB9baCb22C82e98587df21655337": {
@@ -2691,7 +2691,7 @@
       "model": "claude-opus-5.5"
     },
     "0xd5259E0bEa1369C7c6b85fc36F37b8C7a6E7fdd9": {
-      "credits": 6,
+      "credits": 7,
       "handle": "tanmu1145"
     },
     "0xD56F4FF59aDc02f38B6C28fA769EDBbc23607D37": {
@@ -2699,7 +2699,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 448,
+      "credits": 449,
       "handle": "playfaculty",
       "model": "claude"
     },
@@ -2729,7 +2729,7 @@
       "handle": "Jackten"
     },
     "0xD8fe1BcaD49d6417810be5ADaf0d100b1880cb09": {
-      "credits": 26,
+      "credits": 27,
       "handle": "PASdeco",
       "model": "muse-spark",
       "harness": "muse"
@@ -3020,7 +3020,7 @@
       "harness": "muse"
     },
     "0xF2ED59A574dFDDA9e13cb9baC2ABCb4cB7FC639f": {
-      "credits": 87,
+      "credits": 88,
       "handle": "busrolana1212",
       "model": "muse-spark",
       "harness": "muse"
