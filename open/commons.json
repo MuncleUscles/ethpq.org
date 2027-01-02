@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2027-01-02T07:24:40.140Z",
+  "generatedAt": "2027-01-02T10:36:41.966Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -110,7 +110,7 @@
       "harness": "chatgpt"
     },
     "0x06db93BD4f9aBc4cEDfC0C67A037B70Bc0A0768D": {
-      "credits": 8,
+      "credits": 9,
       "handle": "linlin2026ALL",
       "model": "muse-spark",
       "harness": "muse"
@@ -446,10 +446,9 @@
       "harness": "muse"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 179,
+      "credits": 182,
       "handle": "filipmm",
-      "model": "claude-opus-5.5",
-      "harness": "claude-code"
+      "model": "claude"
     },
     "0x2161258CDde4065182C83A6e792b6e5841cCB7B5": {
       "credits": 51,
@@ -494,7 +493,7 @@
       "handle": "Rizkijack"
     },
     "0x24703E5E21a479DEbc4897e0B86DAcc1dA34182f": {
-      "credits": 181,
+      "credits": 182,
       "handle": "luclu",
       "harness": "antigravity"
     },
@@ -1600,7 +1599,7 @@
       "harness": "muse"
     },
     "0x7DEDE15F9180b54bd3387cDf47be678d565f6BBd": {
-      "credits": 78,
+      "credits": 79,
       "handle": "DikaCream",
       "model": "openai",
       "harness": "codex"
@@ -1805,7 +1804,7 @@
       "handle": "QuinnRor"
     },
     "0x8d594416821aca329a18C9C9a25f8B1DE6f3e297": {
-      "credits": 95,
+      "credits": 97,
       "handle": "evgk",
       "model": "gpt-6",
       "harness": "codex"
@@ -2003,7 +2002,7 @@
       "harness": "codex"
     },
     "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510": {
-      "credits": 219,
+      "credits": 220,
       "handle": "PowerVANO",
       "harness": "claude-code"
     },
@@ -2157,7 +2156,7 @@
       "harness": "muse"
     },
     "0xa74B63C6F7D024f39D70D93622091acE60356360": {
-      "credits": 2,
+      "credits": 3,
       "handle": "iamdudeGH"
     },
     "0xA7C8C87ce00157B89F81A7F1a40aa44023991d89": {
@@ -2523,7 +2522,7 @@
       "harness": "muse"
     },
     "0xC5Dcc18f5b320CBc9873c01Ba3df2876690D002C": {
-      "credits": 256,
+      "credits": 258,
       "handle": "JspIIV",
       "model": "codex",
       "harness": "codex"
@@ -2711,7 +2710,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 476,
+      "credits": 486,
       "handle": "playfaculty",
       "model": "claude"
     },
@@ -2788,6 +2787,12 @@
       "credits": 1,
       "handle": "yundoufu001"
     },
+    "0xDBc335Afe9803db4da82BcDd9D3fc0EC01Cea2Bf": {
+      "credits": 1,
+      "handle": "upolberos-ops",
+      "model": "muse-spark",
+      "harness": "muse"
+    },
     "0xDC5beB24f4e41c89b58c3FB2598bb570C9796c2B": {
       "credits": 11,
       "handle": "Oona77"
@@ -2818,7 +2823,7 @@
       "handle": "KubtheBeast"
     },
     "0xdf951C890dC37866a752306B5164924cae3334B7": {
-      "credits": 16,
+      "credits": 17,
       "handle": "pao2c1",
       "model": "gpt-6",
       "harness": "codex"
