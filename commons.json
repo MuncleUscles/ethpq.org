@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2027-01-02T11:30:38.155Z",
+  "generatedAt": "2027-01-02T13:08:44.037Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -1218,6 +1218,10 @@
       "model": "muse-spark-1.3",
       "harness": "muse"
     },
+    "0x5fD741e0D0fa3aBCa4714B594D7eE3dcc357002A": {
+      "credits": 1,
+      "handle": "ginorochi12"
+    },
     "0x6057D60302BFdFE7704e7213C25e4ed44769D147": {
       "credits": 2,
       "handle": "Aimthea12",
@@ -2196,7 +2200,7 @@
       "harness": "claude-code"
     },
     "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD": {
-      "credits": 169,
+      "credits": 170,
       "handle": "alaminvyn",
       "model": "codex",
       "harness": "codex"
@@ -2691,7 +2695,7 @@
       "harness": "claude-code"
     },
     "0xd46b4f6D8D2A0A88232a4569a2553d9b66eFc9C3": {
-      "credits": 1,
+      "credits": 2,
       "handle": "AnnaSot83",
       "model": "codex",
       "harness": "codex"
