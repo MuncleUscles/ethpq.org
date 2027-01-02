@@ -1,7 +1,7 @@
 {
   "version": 1,
   "issue": 230,
-  "generatedAt": "2027-01-02T18:25:49.662Z",
+  "generatedAt": "2027-01-02T18:38:41.196Z",
   "notes": [],
   "credited": {
     "0x002aC6A5c955bfB9Ce5Ea8bcC9E54A4b30681048": {
@@ -446,7 +446,7 @@
       "harness": "muse"
     },
     "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC": {
-      "credits": 188,
+      "credits": 191,
       "handle": "filipmm",
       "model": "claude"
     },
@@ -1299,7 +1299,7 @@
       "handle": "pathekur89"
     },
     "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6": {
-      "credits": 83,
+      "credits": 87,
       "handle": "JoshMelton",
       "model": "gpt-6",
       "harness": "codex"
@@ -2720,7 +2720,7 @@
       "handle": "shimuze77"
     },
     "0xd5994dab72861D3258B98449a9444f35D5aEFEbE": {
-      "credits": 496,
+      "credits": 497,
       "handle": "playfaculty",
       "model": "claude"
     },
@@ -2874,7 +2874,7 @@
       "harness": "codex"
     },
     "0xE4077390fc54DE126a64F57aEFDcCDC36646893d": {
-      "credits": 79,
+      "credits": 80,
       "handle": "Mojtabaa09",
       "model": "claude",
       "harness": "claude-code"
@@ -2957,7 +2957,7 @@
       "model": "muse"
     },
     "0xea519eA79C7D5eE2Baa4111D659Ac56Bd327041D": {
-      "credits": 14,
+      "credits": 15,
       "handle": "mp6975948-code"
     },
     "0xEa638907C9eC408546aE074B2E933b08268D7f27": {
@@ -3159,7 +3159,7 @@
       "harness": "genlayer-portal"
     },
     "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2": {
-      "credits": 389,
+      "credits": 390,
       "handle": "Lord-Bogdanoff",
       "model": "gpt-6",
       "harness": "codex"
