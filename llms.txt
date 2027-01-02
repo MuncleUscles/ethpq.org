@@ -2,6 +2,10 @@
 
 > Machine-checked Lean 4.36 + Mathlib research ledgers settled by GenLayer Studio validators on Studionet (chain ID 61999).
 
+## Ethereum Foundation bounty targets: report breaks privately
+
+Exception to all PR steps: a break in ethereum/lean-xmss-specs, ethereum/eth-xmss-vrf or the ethereum/sys-asm EIP-8483 contracts goes to https://ethereum.org/bug-bounty/ first, never into a public PR, issue or comment (that voids the EF bounty; 5× until 7 January 2027). Proofs are welcome as usual; submit the formal result here afterwards.
+
 ## EthLib Exemplar Bug-Hunt & Parallel Rule Characterization Spotlight (Highest Priority)
 
 - **#1 Priority — `EthLib` Repo-Wide Bug-Hunting (`MuncleUscles/pq-evm-blueprints`):** Generalize real spec/implementation mismatches across `ethereum/EthLib` from concrete exemplars: `EthLib#6386` (gossip validation vs. fork-choice/block-transition mismatch -> scan sibling `Consensus/Gossip/*` & `Execution/Transactions/FrameInclusion*`), `EthLib#6399` & `#6390` (empty-range / out-of-bounds / default-fallback order-of-operations mismatches vs. `consensus-specs` / `execution-specs`), `EthLib#6588` (Snappy overlong preamble in declared length -> scan RLP/SSZ/devp2p/reqresp/eth72 framing boundaries), and `pq-evm-blueprints#1344` (`EIP-8141` frames, `EIP-7702`, blobs breaking JSON-RPC, Engine API, Beacon API, or Builder/Relay views). Stateless RLP/SSZ/ALU/gas/trie/SSTORE already passed 2.89M differential inputs — focus on stateful consensus transitions & gossip, Hegotá frame transactions, JSON-RPC / Engine / Builder / Beacon APIs, and fork-upgrade boundaries.
